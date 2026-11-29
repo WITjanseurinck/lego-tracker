@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// standaard: v1
+// standaard: v2
 // Controleert of deze repo de standaard voor de affiliate-sites volgt
 // (projectdocument "Standaard tech stack voor de vijf affiliate-sites").
 // Dit bestand is identiek in alle vijf de repo's. Pas het aan in buildthatset en kopieer het daarna naar de andere vier.
@@ -12,7 +12,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 
-const STANDARD_VERSION = 1;
+const STANDARD_VERSION = 2;
 const ASTRO_VERSION = '5.18.2';
 
 const root = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..');
@@ -32,7 +32,6 @@ const required = [
   'nginx.conf',
   'README.md',
   'data/products.json',
-  'data/amazon.json',
   'data/history.json',
   'scripts/refresh-bol.mjs',
   'scripts/refresh-amazon.mjs',
@@ -40,6 +39,13 @@ const required = [
   'scripts/check-standard.mjs',
 ];
 for (const f of required) if (!exists(f)) errors.push(`Ontbreekt: ${f}`);
+
+// Amazon-prijzen: in data/amazon.json, of als aanbiedingen in data/products.json (shop "amazon"),
+// zoals bij Maison Coquine, waar elk product zijn aanbiedingen per winkel en per markt draagt.
+if (!exists('data/amazon.json')) {
+  const inProducts = exists('data/products.json') && /"shop"\s*:\s*"amazon"/.test(read('data/products.json'));
+  if (!inProducts) errors.push('Ontbreekt: data/amazon.json (of Amazon-aanbiedingen in data/products.json)');
+}
 
 // 2. Oude plaatsen die weg moeten
 const oldPlaces = {

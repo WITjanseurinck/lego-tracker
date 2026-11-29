@@ -26,7 +26,7 @@ const limit = li > 0 ? +process.argv[li + 1] : Infinity;
 const DELAY_MS = Number(process.env.AMAZON_DELAY_MS ?? 1100);
 const MAX_ERROR_SHARE = Number(process.env.AMAZON_MAX_ERROR_SHARE ?? 0.1);
 const { AMAZON_CLIENT_ID, AMAZON_CLIENT_SECRET } = process.env;
-const TAG = process.env.AMAZON_PARTNER_TAG_BE || process.env.AMAZON_TAG || 'witaffiliate-21';
+const TAG = process.env.AMAZON_TAG_BE || process.env.AMAZON_PARTNER_TAG_BE || process.env.AMAZON_TAG || 'witaffiliate-21';
 if (!AMAZON_CLIENT_ID || !AMAZON_CLIENT_SECRET) {
   console.log('Amazon-sleutels ontbreken: Amazon-prijzen worden overgeslagen.');
   process.exit(0);

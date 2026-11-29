@@ -14,7 +14,7 @@ export interface AmazonDeal {
 }
 
 // Tracking-ID van het Belgische Associates-account, staat ook in elke publieke link.
-const TAG = process.env.AMAZON_TAG || 'witaffiliate-21';
+const TAG = process.env.AMAZON_TAG_BE || process.env.AMAZON_TAG || 'witaffiliate-21';
 
 export function amazonAffiliateUrl(asin: string): string {
   return `https://www.amazon.com.be/dp/${encodeURIComponent(asin)}?tag=${encodeURIComponent(TAG)}`;

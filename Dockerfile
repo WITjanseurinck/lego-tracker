@@ -1,5 +1,5 @@
 # Buildthatset: statische Astro-site, geserveerd door nginx. Klaar voor Coolify (build pack: Dockerfile, poort 80).
-# Build-variabelen (in Coolify als build variable aanvinken): SITE_URL, GTM_ID, NOINDEX.
+# Build-variabelen (in Coolify als build variable aanvinken): SITE_URL, GTM_ID, NOINDEX, AMAZON_TAG_BE.
 FROM node:22-alpine AS build
 WORKDIR /app
 COPY package.json package-lock.json ./
@@ -8,7 +8,8 @@ COPY . .
 ARG SITE_URL
 ARG GTM_ID
 ARG NOINDEX
-ENV SITE_URL=$SITE_URL GTM_ID=$GTM_ID NOINDEX=$NOINDEX
+ARG AMAZON_TAG_BE
+ENV SITE_URL=$SITE_URL GTM_ID=$GTM_ID NOINDEX=$NOINDEX AMAZON_TAG_BE=$AMAZON_TAG_BE
 RUN npm run build
 
 FROM nginx:1.27-alpine

@@ -3275,4 +3275,122 @@ export const ARTICLES: Article[] = [
       }
     }
   },
+  {
+    "id": "bol-below-rrp-2026-11-30",
+    "published": "2026-11-30T08:03:00.000Z",
+    "updated": "2026-11-30T08:03:00.000Z",
+    "text": {
+      "nl": {
+        "slug": "lego-sets-bij-bol-onder-de-adviesprijs-30-november",
+        "title": "Vier LEGO-sets die bij bol minstens 37 procent onder de adviesprijs staan",
+        "summary": "Vier LEGO-sets staan op 30 november bij bol.com/be minstens 37 procent onder de adviesprijs, van de Lepelplant tot het Klassiek piratenschip.",
+        "body": [
+          {
+            "p": "Op 30 november 2026 staan er weer LEGO-sets ruim onder de adviesprijs bij bol.com/be. Hieronder staan vier sets die bol zelf verkoopt en die minstens 37 procent onder de adviesprijs staan. Sets uit eerdere overzichten laten we weg, en sets die bij de controle niet op voorraad waren ook. De verzending is bij alle vier inbegrepen, want elke set kost meer dan € 25."
+          },
+          {
+            "h2": "De vier sets, van groot naar klein verschil"
+          },
+          {
+            "ul": [
+              "Lepelplant (11504): € 32,99 bij bol, adviesprijs € 59,99. Dat is € 27,00 lager, ongeveer 45 procent.",
+              "Disney Pixar WALL-E en EVE (43279): € 42,99 bij bol, adviesprijs € 69,99. Dat is € 27,00 lager, ongeveer 39 procent.",
+              "Burgemeestershuis: griezelig landhuis (11383): € 67,99 bij bol, adviesprijs € 109,99. Dat is € 42,00 lager, ongeveer 38 procent.",
+              "Creator Klassiek piratenschip (31387): € 62,99 bij bol, adviesprijs € 99,99. Dat is € 37,00 lager, ongeveer 37 procent."
+            ]
+          },
+          {
+            "h2": "Wat opvalt"
+          },
+          {
+            "ul": [
+              "De Lepelplant en WALL-E en EVE hebben allebei een verschil van € 27,00.",
+              "Het Burgemeestershuis heeft met € 42,00 het grootste verschil in euro, al is dat 38 procent en dus iets minder dan bij de Lepelplant.",
+              "Met het Klassiek piratenschip staat er ook een set voor kinderen vanaf 9 jaar in de lijst, de andere drie zijn voor bouwers van 18 jaar en ouder."
+            ]
+          },
+          {
+            "h2": "Zo lees je deze prijzen"
+          },
+          {
+            "p": "De adviesprijs is de prijs die LEGO aanbeveelt, zoals de productpagina hem toont. Een winkel mag zelf kiezen wat hij vraagt en past prijzen vaak van dag tot dag aan. Alle bedragen komen uit onze prijscontrole van 30 november 2026 bij bol.com/be. Kijk de actuele prijs dus altijd na bij de winkel voor je bestelt. Op buildthatset zie je per set de prijzen van de shops naast elkaar."
+          }
+        ]
+      },
+      "fr": {
+        "slug": "sets-lego-chez-bol-sous-le-prix-conseille-30-novembre",
+        "title": "Quatre sets LEGO au moins 37 % sous le prix conseillé chez bol",
+        "summary": "Le 30 novembre, quatre sets LEGO sont au moins 37 % sous le prix conseillé chez bol.com/be, de la Plante cuillère au Bateau pirate classique.",
+        "body": [
+          {
+            "p": "Le 30 novembre 2026, plusieurs sets LEGO sont de nouveau nettement sous le prix conseillé chez bol.com/be. Voici quatre sets que bol vend lui-même et qui sont au moins 37 % sous le prix conseillé. Nous avons écarté les sets d’aperçus précédents, ainsi que ceux qui n’étaient pas en stock lors du contrôle. La livraison est comprise pour les quatre, car chaque set coûte plus de 25 €."
+          },
+          {
+            "h2": "Les quatre sets, de l’écart le plus fort au plus faible"
+          },
+          {
+            "ul": [
+              "Plante cuillère (11504) : 32,99 € chez bol, prix conseillé 59,99 €. Soit 27,00 € de moins, environ 45 %.",
+              "Disney Pixar WALL-E et EVE (43279) : 42,99 € chez bol, prix conseillé 69,99 €. Soit 27,00 € de moins, environ 39 %.",
+              "Maison du maire : manoir hanté (11383) : 67,99 € chez bol, prix conseillé 109,99 €. Soit 42,00 € de moins, environ 38 %.",
+              "Creator Bateau pirate classique (31387) : 62,99 € chez bol, prix conseillé 99,99 €. Soit 37,00 € de moins, environ 37 %."
+            ]
+          },
+          {
+            "h2": "Ce qui ressort"
+          },
+          {
+            "ul": [
+              "La Plante cuillère et WALL-E et EVE affichent tous deux un écart de 27,00 €.",
+              "La Maison du maire a le plus grand écart en euros, 42,00 €, soit 38 %, un peu moins que la Plante cuillère.",
+              "Le Bateau pirate classique est un set pour enfants dès 9 ans, les trois autres s’adressent aux constructeurs de 18 ans et plus."
+            ]
+          },
+          {
+            "h2": "Comment lire ces prix"
+          },
+          {
+            "p": "Le prix conseillé est celui que LEGO recommande, tel que la fiche produit l’affiche. Un magasin fixe lui-même son prix et le modifie souvent d’un jour à l’autre. Tous les montants viennent de notre contrôle des prix du 30 novembre 2026 chez bol.com/be. Vérifiez donc toujours le prix actuel dans la boutique avant de commander. Sur buildthatset, vous voyez pour chaque set les prix des boutiques côte à côte."
+          }
+        ]
+      },
+      "en": {
+        "slug": "lego-sets-at-bol-below-the-recommended-price-30-november",
+        "title": "Four LEGO sets at least 37 percent below the recommended price at bol",
+        "summary": "On 30 November, four LEGO sets at bol.com/be sit at least 37 percent below the recommended price, from the Spoon Plant to the Classic Pirate Ship.",
+        "body": [
+          {
+            "p": "On 30 November 2026, more LEGO sets at bol.com/be sit well below the recommended price. Below are four sets that bol sells itself and that stand at least 37 percent below the recommended price. We left out sets from earlier overviews, and sets that were not in stock at the check. Shipping is included for all four, because every set costs more than €25."
+          },
+          {
+            "h2": "The four sets, from biggest to smallest difference"
+          },
+          {
+            "ul": [
+              "Spoon Plant (11504): €32.99 at bol, recommended price €59.99. That is €27.00 lower, about 45 percent.",
+              "Disney Pixar WALL-E and EVE (43279): €42.99 at bol, recommended price €69.99. That is €27.00 lower, about 39 percent.",
+              "Mayor’s House: spooky manor (11383): €67.99 at bol, recommended price €109.99. That is €42.00 lower, about 38 percent.",
+              "Creator Classic Pirate Ship (31387): €62.99 at bol, recommended price €99.99. That is €37.00 lower, about 37 percent."
+            ]
+          },
+          {
+            "h2": "What stands out"
+          },
+          {
+            "ul": [
+              "The Spoon Plant and WALL-E and EVE both show a difference of €27.00.",
+              "The Mayor’s House has the biggest difference in euros at €42.00, which is 38 percent and so a little less than the Spoon Plant.",
+              "The Classic Pirate Ship is a set for children from age 9, the other three are for builders aged 18 and up."
+            ]
+          },
+          {
+            "h2": "How to read these prices"
+          },
+          {
+            "p": "The recommended price is the one LEGO suggests, as the product page shows it. A shop is free to choose what it charges and often changes prices from one day to the next. All amounts come from our price check of 30 November 2026 at bol.com/be. Always check the current price at the shop before you order. On buildthatset you see the shop prices for each set side by side."
+          }
+        ]
+      }
+    }
+  },
 ];

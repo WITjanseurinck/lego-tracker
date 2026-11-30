@@ -1,0 +1,25 @@
+# Dagelijkse wacht op de prijsronde (standaard v4).
+# Faalt als de laatste commit "Prijzen ..." ouder is dan 26 uur of als de site niet antwoordt.
+# Een mislukte run geeft een mail van GitHub. De prijsronde zelf draait in Coolify (ops-prijsronde).
+name: Prijswacht
+
+on:
+  schedule:
+    - cron: '13 8 * * *' # 09:13 in Brussel in de winter, 10:13 in de zomer
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  wacht:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 200
+      - name: Prijsronde en site controleren
+        env:
+          SITE_URL: https://buildthatset.com
+        run: node scripts/prijswacht.mjs

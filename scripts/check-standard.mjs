@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// standaard: v3
+// standaard: v4
 // Controleert of deze repo de standaard voor de affiliate-sites volgt
 // (projectdocument "Standaard tech stack voor de vijf affiliate-sites").
 // Dit bestand is identiek in alle vijf de repo's. Pas het aan in buildthatset en kopieer het daarna naar de andere vier.
@@ -12,7 +12,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 
-const STANDARD_VERSION = 3;
+const STANDARD_VERSION = 4;
 const ASTRO_VERSION = '5.18.2';
 
 const root = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..');
@@ -37,6 +37,8 @@ const required = [
   'scripts/refresh-amazon.mjs',
   'scripts/prijsronde.sh',
   'scripts/check-standard.mjs',
+  'scripts/prijswacht.mjs',
+  '.github/workflows/prijswacht.yml',
 ];
 for (const f of required) if (!exists(f)) errors.push(`Ontbreekt: ${f}`);
 
@@ -45,6 +47,14 @@ for (const f of required) if (!exists(f)) errors.push(`Ontbreekt: ${f}`);
 if (!exists('data/amazon.json')) {
   const inProducts = exists('data/products.json') && /"shop"\s*:\s*"amazon"|"s"\s*:\s*"a(nl|be)"/.test(read('data/products.json'));
   if (!inProducts) errors.push('Ontbreekt: data/amazon.json (of Amazon-aanbiedingen in data/products.json)');
+}
+
+// Prijswacht (v4): elke ochtend een geplande run met het adres van de site.
+if (exists('.github/workflows/prijswacht.yml')) {
+  const wf = read('.github/workflows/prijswacht.yml');
+  if (!/cron:/.test(wf)) errors.push('prijswacht.yml: geen schema (cron)');
+  if (!/node scripts\/prijswacht\.mjs/.test(wf)) errors.push('prijswacht.yml: roept scripts/prijswacht.mjs niet aan');
+  if (!/SITE_URL:\s*https:\/\//.test(wf)) errors.push('prijswacht.yml: SITE_URL ontbreekt');
 }
 
 // 2. Oude plaatsen die weg moeten

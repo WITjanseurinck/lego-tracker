@@ -19,6 +19,8 @@ export const SOURCES = {
   BRICKFANATICS_OCT26: { label: 'Brick Fanatics: every LEGO set releasing in October 2026', url: 'https://www.brickfanatics.com/every-lego-set-releasing-in-october-2026-doomsday' },
   NEWELEMENTARY_OCT26: { label: 'New Elementary: new October 2026 LEGO sets and gifts', url: 'https://www.newelementary.com/2026/10/new-october-2026-lego-sets-and-gifts.html' },
   JAYS_OCT26: { label: 'Jay\'s Brick Blog: every new LEGO set releasing October 2026', url: 'https://jaysbrickblog.com/news/buying-guide-every-new-lego-set-releasing-october-2026/' },
+  STONEWARS_2026: { label: 'Stonewars: LEGO 2026 sets', url: 'https://stonewars.com/news/lego-2026/' },
+  NEWELEMENTARY_DEC26: { label: 'New Elementary: LEGO news, 2026', url: 'https://www.newelementary.com/2026/?m=0' },
   JAYS_NOV26: { label: 'Jay\'s Brick Blog: every new LEGO set releasing in November 2026', url: 'https://jaysbrickblog.com/lego-november-2026-sets/' },
 };
 
@@ -3388,6 +3390,181 @@ export const ARTICLES: Article[] = [
           },
           {
             "p": "The recommended price is the one LEGO suggests, as the product page shows it. A shop is free to choose what it charges and often changes prices from one day to the next. All amounts come from our price check of 30 November 2026 at bol.com/be. Always check the current price at the shop before you order. On buildthatset you see the shop prices for each set side by side."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "new-sets-december-2026",
+    "published": "2026-12-02T08:00:00.000Z",
+    "updated": "2026-12-02T08:00:00.000Z",
+    "text": {
+      "nl": {
+        "slug": "nieuwe-lego-sets-december-2026-chinees-nieuwjaar-en-cadeautjes",
+        "title": "Nieuwe LEGO-sets van december: Chinees Nieuwjaar, Mini Poinsettias en Godzilla",
+        "summary": "Wat er in december 2026 nieuw is bij LEGO volgens twee bronnen, en welke set er bij ons al in de prijslijst staat. Gelezen op 2 december 2026.",
+        "body": [
+          {
+            "p": "December is bij LEGO een rustige maand voor nieuwe sets. Volgens New Elementary kwamen er op 1 december geen gewone sets uit. We lazen op 2 december twee bronnen na, Stonewars en New Elementary. Geen van de sets hieronder staat in onze prijslijst, dus we noemen er geen bolprijs of leverstatus bij. Wil je er een, kijk dan zelf na wat bol of LEGO vraagt."
+          },
+          {
+            "h2": "Chinees Nieuwjaar: drie sets in december"
+          },
+          {
+            "p": "Stonewars noemt drie sets rond Chinees Nieuwjaar met december 2026 als releasemaand. Een exacte dag staat er niet bij. De prijzen hieronder zijn de Europese adviesprijzen volgens Stonewars."
+          },
+          {
+            "ul": [
+              "Auspicious Pixiu Under Fortune Tree (80122): 879 onderdelen, € 69,99.",
+              "Spring Festival Voyage (80123): 1.529 onderdelen, € 99,99.",
+              "Prosperity Lion (40976): 411 onderdelen, € 29,99."
+            ]
+          },
+          {
+            "h2": "Mini Poinsettias (40903) krijg je bij een aankoop"
+          },
+          {
+            "p": "Volgens New Elementary kwam Mini Poinsettias (40903) op 2 december uit als cadeau bij een aankoop. De set heeft 232 onderdelen. Welk bedrag je moet besteden en of de actie ook voor België geldt, staat er niet bij. Wie liever een grote poinsettia bouwt, vindt in onze lijst de Icons Kerstster Poinsettia (10370) met 608 onderdelen. Bij bol staat hij op € 49,99, volgens de prijzen van 2 december 2026."
+          },
+          {
+            "h2": "Godzilla (21375) is sinds 27 november uit"
+          },
+          {
+            "p": "In ons artikel van 11 november stond Godzilla nog als aankomend. New Elementary schrijft nu dat LEGO Ideas Godzilla op 27 november uitkwam, de dag van Black Friday, met 5.363 onderdelen. Een prijs in euro vonden we niet. Bij de eerste aankopen hoorde een cadeauset, Godzilla Logo & Footprint (40888). New Elementary meldt ook dat de cadeaus Retro Jukebox (40914) en Winter Snow Globe (40918) rond Black Friday terugkwamen."
+          },
+          {
+            "h2": "Wat dit voor jou betekent"
+          },
+          {
+            "p": "Nieuwe sets staan in het begin vaak enkel bij LEGO zelf te koop. Of en wanneer bol ze krijgt, weten we niet. Zodra een van deze sets in onze prijslijst staat, zie je de prijs van bol op de setpagina met de datum van de controle. Kijk de actuele prijs altijd na bij de winkel voor je bestelt."
+          },
+          {
+            "h2": "Bronnen"
+          },
+          {
+            "src": [
+              {
+                "label": "Stonewars: LEGO 2026 sets",
+                "url": "https://stonewars.com/news/lego-2026/"
+              },
+              {
+                "label": "New Elementary: LEGO-nieuws van 4, 25 en 26 november en 2 december 2026",
+                "url": "https://www.newelementary.com/2026/?m=0"
+              }
+            ]
+          }
+        ]
+      },
+      "fr": {
+        "slug": "nouveaux-sets-lego-decembre-2026-nouvel-an-chinois-et-cadeaux",
+        "title": "Nouveaux sets LEGO de décembre : Nouvel An chinois, Mini Poinsettias et Godzilla",
+        "summary": "Les nouveautés LEGO de décembre 2026 selon deux sources, et le set déjà présent dans notre liste de prix. Lu le 2 décembre 2026.",
+        "body": [
+          {
+            "p": "Décembre est un mois calme pour les nouveaux sets LEGO. Selon New Elementary, aucun set classique n’est sorti le 1er décembre. Le 2 décembre, nous avons relu deux sources, Stonewars et New Elementary. Aucun des sets ci-dessous ne figure dans notre liste de prix, nous n’indiquons donc ni prix chez bol ni statut de livraison. Si l’un d’eux vous intéresse, vérifiez vous-même le prix chez bol ou chez LEGO."
+          },
+          {
+            "h2": "Nouvel An chinois : trois sets en décembre"
+          },
+          {
+            "p": "Stonewars cite trois sets autour du Nouvel An chinois avec décembre 2026 comme mois de sortie. Le jour exact n’est pas indiqué. Les prix ci-dessous sont les prix conseillés européens selon Stonewars."
+          },
+          {
+            "ul": [
+              "Auspicious Pixiu Under Fortune Tree (80122) : 879 pièces, 69,99 €.",
+              "Spring Festival Voyage (80123) : 1 529 pièces, 99,99 €.",
+              "Prosperity Lion (40976) : 411 pièces, 29,99 €."
+            ]
+          },
+          {
+            "h2": "Mini Poinsettias (40903) s’obtient avec un achat"
+          },
+          {
+            "p": "Selon New Elementary, Mini Poinsettias (40903) est sorti le 2 décembre comme cadeau avec un achat. Le set compte 232 pièces. Le montant à dépenser et la validité de l’offre en Belgique ne sont pas précisés. Si vous préférez construire un grand poinsettia, notre liste contient l’Icons Étoile de Noël Poinsettia (10370) avec 608 pièces. Chez bol, il est à 49,99 € selon les prix du 2 décembre 2026."
+          },
+          {
+            "h2": "Godzilla (21375) est sorti le 27 novembre"
+          },
+          {
+            "p": "Dans notre article du 11 novembre, Godzilla était encore à venir. New Elementary écrit maintenant que LEGO Ideas Godzilla est sorti le 27 novembre, jour du Black Friday, avec 5 363 pièces. Nous n’avons pas trouvé de prix en euros. Les premiers achats s’accompagnaient d’un set cadeau, Godzilla Logo & Footprint (40888). New Elementary signale aussi que les cadeaux Retro Jukebox (40914) et Winter Snow Globe (40918) sont revenus autour du Black Friday."
+          },
+          {
+            "h2": "Ce que cela signifie pour vous"
+          },
+          {
+            "p": "Au début, les nouveaux sets ne se vendent souvent que chez LEGO. Nous ne savons pas si ni quand bol les proposera. Dès que l’un de ces sets figure dans notre liste de prix, vous voyez le prix de bol sur la page du set, avec la date du contrôle. Vérifiez toujours le prix actuel dans la boutique avant de commander."
+          },
+          {
+            "h2": "Sources"
+          },
+          {
+            "src": [
+              {
+                "label": "Stonewars : sets LEGO 2026",
+                "url": "https://stonewars.com/news/lego-2026/"
+              },
+              {
+                "label": "New Elementary : actualités LEGO des 4, 25 et 26 novembre et du 2 décembre 2026",
+                "url": "https://www.newelementary.com/2026/?m=0"
+              }
+            ]
+          }
+        ]
+      },
+      "en": {
+        "slug": "new-lego-sets-december-2026-lunar-new-year-and-gifts",
+        "title": "New LEGO sets of December: Lunar New Year, Mini Poinsettias and Godzilla",
+        "summary": "What is new from LEGO in December 2026 according to two sources, and which set is already in our price list. Read on 2 December 2026.",
+        "body": [
+          {
+            "p": "December is a quiet month for new LEGO sets. According to New Elementary, no regular sets came out on 1 December. On 2 December we read two sources, Stonewars and New Elementary. None of the sets below is in our price list, so we give no bol price or delivery status for them. If you want one, check for yourself what bol or LEGO charges."
+          },
+          {
+            "h2": "Lunar New Year: three sets in December"
+          },
+          {
+            "p": "Stonewars lists three Lunar New Year sets with December 2026 as the release month. No exact day is given. The prices below are the European recommended prices according to Stonewars."
+          },
+          {
+            "ul": [
+              "Auspicious Pixiu Under Fortune Tree (80122): 879 pieces, €69.99.",
+              "Spring Festival Voyage (80123): 1,529 pieces, €99.99.",
+              "Prosperity Lion (40976): 411 pieces, €29.99."
+            ]
+          },
+          {
+            "h2": "Mini Poinsettias (40903) comes with a purchase"
+          },
+          {
+            "p": "According to New Elementary, Mini Poinsettias (40903) came out on 2 December as a gift with purchase. The set has 232 pieces. It does not say how much you have to spend or whether the offer applies in Belgium. If you would rather build a large poinsettia, our list has the Icons Poinsettia (10370) with 608 pieces. At bol it is €49.99 according to the prices of 2 December 2026."
+          },
+          {
+            "h2": "Godzilla (21375) has been out since 27 November"
+          },
+          {
+            "p": "In our article of 11 November, Godzilla was still upcoming. New Elementary now writes that LEGO Ideas Godzilla came out on 27 November, Black Friday, with 5,363 pieces. We did not find a price in euros. The first purchases came with a gift set, Godzilla Logo & Footprint (40888). New Elementary also reports that the gifts Retro Jukebox (40914) and Winter Snow Globe (40918) returned around Black Friday."
+          },
+          {
+            "h2": "What this means for you"
+          },
+          {
+            "p": "New sets are often sold only by LEGO itself at first. We do not know if or when bol will carry them. As soon as one of these sets is in our price list, you will see bol’s price on the set page with the date of the check. Always check the current price at the shop before you order."
+          },
+          {
+            "h2": "Sources"
+          },
+          {
+            "src": [
+              {
+                "label": "Stonewars: LEGO 2026 sets",
+                "url": "https://stonewars.com/news/lego-2026/"
+              },
+              {
+                "label": "New Elementary: LEGO news of 4, 25 and 26 November and 2 December 2026",
+                "url": "https://www.newelementary.com/2026/?m=0"
+              }
+            ]
           }
         ]
       }

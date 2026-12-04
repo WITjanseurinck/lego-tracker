@@ -3570,4 +3570,167 @@ export const ARTICLES: Article[] = [
       }
     }
   },
+  {
+    "id": "star-wars-2026-12-04",
+    "published": "2026-12-04T07:55:00.000Z",
+    "updated": "2026-12-04T07:55:00.000Z",
+    "text": {
+      "nl": {
+        "slug": "lego-star-wars-bij-bol-prijs-per-steen-4-december",
+        "title": "LEGO Star Wars bij bol: zes sets van € 44,99 tot € 111,00 met prijs per steen",
+        "summary": "Zes LEGO Star Wars-sets bij bol.com/be van € 44,99 tot € 111,00, met stenen, leeftijd en prijs per steen. Prijzen van de controle van 4 december 2026.",
+        "body": [
+          {
+            "p": "Met Sinterklaas en kerst in zicht zetten we zes LEGO Star Wars-sets op een rij, van de laagste naar de hoogste prijs, met de leeftijd die LEGO erbij vermeldt. Bol.com/be verkoopt ze alle zes zelf. De prijs per steen is de setprijs gedeeld door het aantal stenen, zonder verzending. Sets uit onze eerdere artikels laten we weg."
+          },
+          {
+            "h2": "The Clone Wars: V-19 Torrent Starfighter (75432): ongeveer € 0,08 per steen"
+          },
+          {
+            "p": "Een sterrenjager van 567 stenen, vanaf 9 jaar. Hij kost € 44,99 bij bol, adviesprijs € 64,99. Dat is € 20,00 lager, ongeveer 31 procent."
+          },
+          {
+            "h2": "Andor: Rebel U-Wing Starfighter (75399): ongeveer € 0,08 per steen"
+          },
+          {
+            "p": "Een sterrenjager van 594 stenen, vanaf 8 jaar. Hij kost € 49,99 bij bol, adviesprijs € 69,99. Dat is € 20,00 lager, ongeveer 29 procent."
+          },
+          {
+            "h2": "Venator-klasse aanvalskruiser (75441): ongeveer € 0,10 per steen"
+          },
+          {
+            "p": "Een aanvalskruiser van 643 stenen, vanaf 18 jaar. Hij kost € 64,95 bij bol, adviesprijs € 79,99. Dat is € 15,04 lager, ongeveer 19 procent."
+          },
+          {
+            "h2": "The Razor Crest (75447): ongeveer € 0,11 per steen"
+          },
+          {
+            "p": "Een ruimteschip van 930 stenen, vanaf 10 jaar. Hij kost € 97,99 bij bol, adviesprijs € 149,99. Dat is € 52,00 lager, ongeveer 35 procent."
+          },
+          {
+            "h2": "Imperial Remnant AT-AT (75454): ongeveer € 0,08 per steen"
+          },
+          {
+            "p": "Een AT-AT van 1.453 stenen, vanaf 10 jaar. Hij kost € 110,87 bij bol, adviesprijs € 159,99. Dat is € 49,12 lager, ongeveer 31 procent."
+          },
+          {
+            "h2": "Boba Fett (75455): ongeveer € 0,07 per steen"
+          },
+          {
+            "p": "Een figuur van Boba Fett van 1.544 stenen, vanaf 18 jaar. Hij kost € 111,00 bij bol, adviesprijs € 169,99. Dat is € 58,99 lager, ongeveer 35 procent."
+          },
+          {
+            "h2": "Zo lees je deze prijzen"
+          },
+          {
+            "p": "We vergelijken met de adviesprijs die bol bij de set toont. Prijzen veranderen vaak, soms binnen een dag. Alle bedragen komen uit onze prijscontrole van 4 december 2026 bij bol.com/be. Boven € 25 is de verzending gratis. Kijk de actuele prijs altijd na bij de winkel voor je bestelt."
+          }
+        ]
+      },
+      "fr": {
+        "slug": "sets-lego-star-wars-chez-bol-prix-par-brique-4-decembre",
+        "title": "LEGO Star Wars chez bol : six sets de 44,99 € à 111,00 € avec prix par brique",
+        "summary": "Six sets LEGO Star Wars chez bol.com/be de 44,99 € à 111,00 €, avec briques, âge et prix par brique. Prix du contrôle du 4 décembre 2026.",
+        "body": [
+          {
+            "p": "Avec la Saint-Nicolas et Noël en vue, voici six sets LEGO Star Wars, du prix le plus bas au plus élevé, avec l’âge indiqué par LEGO. Bol.com/be les vend tous les six lui-même. Le prix par brique est le prix du set divisé par le nombre de briques, sans livraison. Nous laissons de côté les sets de nos articles précédents."
+          },
+          {
+            "h2": "Clone Wars : V-19 Torrent Starfighter (75432) : environ 0,08 € par brique"
+          },
+          {
+            "p": "Un chasseur stellaire de 567 briques, dès 9 ans. Il coûte 44,99 € chez bol, prix conseillé 64,99 €. C’est 20,00 € de moins, environ 31 %."
+          },
+          {
+            "h2": "Andor : Rebel U-Wing Starfighter (75399) : environ 0,08 € par brique"
+          },
+          {
+            "p": "Un chasseur stellaire de 594 briques, dès 8 ans. Il coûte 49,99 € chez bol, prix conseillé 69,99 €. C’est 20,00 € de moins, environ 29 %."
+          },
+          {
+            "h2": "Croiseur d’assaut de classe Venator (75441) : environ 0,10 € par brique"
+          },
+          {
+            "p": "Un croiseur d’assaut de 643 briques, dès 18 ans. Il coûte 64,95 € chez bol, prix conseillé 79,99 €. C’est 15,04 € de moins, environ 19 %."
+          },
+          {
+            "h2": "Le Razor Crest (75447) : environ 0,11 € par brique"
+          },
+          {
+            "p": "Un vaisseau de 930 briques, dès 10 ans. Il coûte 97,99 € chez bol, prix conseillé 149,99 €. C’est 52,00 € de moins, environ 35 %."
+          },
+          {
+            "h2": "AT-AT Imperial Remnant (75454) : environ 0,08 € par brique"
+          },
+          {
+            "p": "Un AT-AT de 1 453 briques, dès 10 ans. Il coûte 110,87 € chez bol, prix conseillé 159,99 €. C’est 49,12 € de moins, environ 31 %."
+          },
+          {
+            "h2": "Boba Fett (75455) : environ 0,07 € par brique"
+          },
+          {
+            "p": "Une figurine de Boba Fett de 1 544 briques, dès 18 ans. Il coûte 111,00 € chez bol, prix conseillé 169,99 €. C’est 58,99 € de moins, environ 35 %."
+          },
+          {
+            "h2": "Comment lire ces prix"
+          },
+          {
+            "p": "Nous comparons avec le prix conseillé que bol affiche pour le set. Les prix changent souvent, parfois en une journée. Tous les montants viennent de notre contrôle du 4 décembre 2026 chez bol.com/be. Au-dessus de 25 €, la livraison est gratuite. Vérifiez toujours le prix actuel en magasin avant de commander."
+          }
+        ]
+      },
+      "en": {
+        "slug": "lego-star-wars-at-bol-price-per-brick-4-december",
+        "title": "LEGO Star Wars at bol: six sets from €44.99 to €111.00 with price per brick",
+        "summary": "Six LEGO Star Wars sets at bol.com/be from €44.99 to €111.00, with bricks, age and price per brick. Prices from the check of 4 December 2026.",
+        "body": [
+          {
+            "p": "With Saint Nicholas and Christmas in sight, we line up six LEGO Star Wars sets, from lower to higher price, with the age LEGO lists. Bol.com/be sells all six itself. The price per brick is the set price divided by the number of bricks, without shipping. We leave out sets from our earlier articles."
+          },
+          {
+            "h2": "The Clone Wars: V-19 Torrent Starfighter (75432): about €0.08 per brick"
+          },
+          {
+            "p": "A starfighter of 567 bricks, from age 9. It costs €44.99 at bol, recommended price €64.99. That is €20.00 lower, about 31 percent."
+          },
+          {
+            "h2": "Andor: Rebel U-Wing Starfighter (75399): about €0.08 per brick"
+          },
+          {
+            "p": "A starfighter of 594 bricks, from age 8. It costs €49.99 at bol, recommended price €69.99. That is €20.00 lower, about 29 percent."
+          },
+          {
+            "h2": "Venator-class attack cruiser (75441): about €0.10 per brick"
+          },
+          {
+            "p": "An attack cruiser of 643 bricks, from age 18. It costs €64.95 at bol, recommended price €79.99. That is €15.04 lower, about 19 percent."
+          },
+          {
+            "h2": "The Razor Crest (75447): about €0.11 per brick"
+          },
+          {
+            "p": "A spaceship of 930 bricks, from age 10. It costs €97.99 at bol, recommended price €149.99. That is €52.00 lower, about 35 percent."
+          },
+          {
+            "h2": "Imperial Remnant AT-AT (75454): about €0.08 per brick"
+          },
+          {
+            "p": "An AT-AT walker of 1,453 bricks, from age 10. It costs €110.87 at bol, recommended price €159.99. That is €49.12 lower, about 31 percent."
+          },
+          {
+            "h2": "Boba Fett (75455): about €0.07 per brick"
+          },
+          {
+            "p": "A Boba Fett figure of 1,544 bricks, from age 18. It costs €111.00 at bol, recommended price €169.99. That is €58.99 lower, about 35 percent."
+          },
+          {
+            "h2": "How to read these prices"
+          },
+          {
+            "p": "We compare with the recommended price that bol shows for the set. Prices change often, sometimes within a day. All amounts come from our price check of 4 December 2026 at bol.com/be. Shipping is free above €25. Always check the current price at the shop before you order."
+          }
+        ]
+      }
+    }
+  },
 ];

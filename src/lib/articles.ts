@@ -56,6 +56,7 @@ const HERO_SET: Record<string, string> = {
   'saint-nicholas-gifts-by-age-2026-11-27': '42179',
   'bol-below-rrp-2026-11-30': '11504',
   'new-sets-december-2026': '10370',
+  'star-wars-2026-12-04': '75455',
 };
 
 export const articleHeroSet = (a: Article): string | undefined => HERO_SET[a.id];

@@ -3733,4 +3733,122 @@ export const ARTICLES: Article[] = [
       }
     }
   },
+  {
+    "id": "bol-below-rrp-2026-12-07",
+    "published": "2026-12-07T08:00:00.000Z",
+    "updated": "2026-12-07T08:00:00.000Z",
+    "text": {
+      "nl": {
+        "slug": "lego-sets-bij-bol-onder-de-adviesprijs-7-december",
+        "title": "Vier LEGO-sets die bij bol minstens 36 procent onder de adviesprijs staan",
+        "summary": "Vier LEGO-sets staan op 7 december bij bol.com/be minstens 36 procent onder de adviesprijs, van de Spider-Man heldenfiguur tot de Zeeotters.",
+        "body": [
+          {
+            "p": "Op 7 december 2026 staan er opnieuw LEGO-sets ruim onder de adviesprijs bij bol.com/be. Hieronder staan vier sets die bol zelf verkoopt en die minstens 36 procent onder de adviesprijs staan. Sets uit eerdere overzichten laten we weg, en sets die bij de controle niet op voorraad waren ook. De verzending is bij alle vier inbegrepen, want elke set kost meer dan € 25."
+          },
+          {
+            "h2": "De vier sets, van groot naar klein verschil in procent"
+          },
+          {
+            "ul": [
+              "Spider-Man heldenfiguur (76346): € 62,99 bij bol, adviesprijs € 99,99. Dat is € 37,00 lager, ongeveer 37 procent.",
+              "Wyldfyre's transformerende drakenmecha (71868): € 56,99 bij bol, adviesprijs € 89,99. Dat is € 33,00 lager, ongeveer 37 procent.",
+              "Ultra drakenstrijd (71872): € 127,00 bij bol, adviesprijs € 199,99. Dat is € 72,99 lager, ongeveer 37 procent.",
+              "Drijvende Zeeotters (21366): € 69,99 bij bol, adviesprijs € 109,99. Dat is € 40,00 lager, ongeveer 36 procent."
+            ]
+          },
+          {
+            "h2": "Wat opvalt"
+          },
+          {
+            "ul": [
+              "De Ultra drakenstrijd heeft met € 72,99 het grootste verschil in euro, al is dat 37 procent en dus even veel als bij de Spider-Man heldenfiguur.",
+              "De Spider-Man heldenfiguur en de drakenmecha van Wyldfyre zijn sets voor kinderen vanaf 12 en 9 jaar.",
+              "De Drijvende Zeeotters is met 18 jaar en ouder de enige set in de lijst voor volwassen bouwers."
+            ]
+          },
+          {
+            "h2": "Zo lees je deze prijzen"
+          },
+          {
+            "p": "De adviesprijs is de prijs die LEGO aanbeveelt, zoals de productpagina hem toont. Een winkel mag zelf kiezen wat hij vraagt en past prijzen vaak van dag tot dag aan. Alle bedragen komen uit onze prijscontrole van 7 december 2026 bij bol.com/be. Kijk de actuele prijs dus altijd na bij de winkel voor je bestelt. Op buildthatset zie je per set de prijzen van de shops naast elkaar."
+          }
+        ]
+      },
+      "fr": {
+        "slug": "sets-lego-chez-bol-sous-le-prix-conseille-7-decembre",
+        "title": "Quatre sets LEGO au moins 36 % sous le prix conseillé chez bol",
+        "summary": "Le 7 décembre, quatre sets LEGO sont au moins 36 % sous le prix conseillé chez bol.com/be, du Héros Spider-Man aux Loutres de mer flottantes.",
+        "body": [
+          {
+            "p": "Le 7 décembre 2026, plusieurs sets LEGO sont de nouveau nettement sous le prix conseillé chez bol.com/be. Voici quatre sets que bol vend lui-même et qui sont au moins 36 % sous le prix conseillé. Nous avons écarté les sets d’aperçus précédents, ainsi que ceux qui n’étaient pas en stock lors du contrôle. La livraison est comprise pour les quatre, car chaque set coûte plus de 25 €."
+          },
+          {
+            "h2": "Les quatre sets, de l’écart le plus fort au plus faible en pourcentage"
+          },
+          {
+            "ul": [
+              "Héros Spider-Man (76346) : 62,99 € chez bol, prix conseillé 99,99 €. Soit 37,00 € de moins, environ 37 %.",
+              "Mécha-dragon transformable de Wyldfyre (71868) : 56,99 € chez bol, prix conseillé 89,99 €. Soit 33,00 € de moins, environ 37 %.",
+              "Ultime combat de dragons (71872) : 127,00 € chez bol, prix conseillé 199,99 €. Soit 72,99 € de moins, environ 37 %.",
+              "Loutres de mer flottantes (21366) : 69,99 € chez bol, prix conseillé 109,99 €. Soit 40,00 € de moins, environ 36 %."
+            ]
+          },
+          {
+            "h2": "Ce qui ressort"
+          },
+          {
+            "ul": [
+              "L’Ultime combat de dragons a le plus grand écart en euros, 72,99 €, soit 37 %, autant que le Héros Spider-Man.",
+              "Le Héros Spider-Man et le mécha-dragon de Wyldfyre sont des sets pour enfants dès 12 et 9 ans.",
+              "Les Loutres de mer flottantes, dès 18 ans, sont le seul set de la liste destiné aux constructeurs adultes."
+            ]
+          },
+          {
+            "h2": "Comment lire ces prix"
+          },
+          {
+            "p": "Le prix conseillé est celui que LEGO recommande, tel que la fiche produit l’affiche. Un magasin fixe lui-même son prix et le modifie souvent d’un jour à l’autre. Tous les montants viennent de notre contrôle des prix du 7 décembre 2026 chez bol.com/be. Vérifiez donc toujours le prix actuel dans la boutique avant de commander. Sur buildthatset, vous voyez pour chaque set les prix des boutiques côte à côte."
+          }
+        ]
+      },
+      "en": {
+        "slug": "lego-sets-at-bol-below-the-recommended-price-7-december",
+        "title": "Four LEGO sets at least 36 percent below the recommended price at bol",
+        "summary": "On 7 December, four LEGO sets at bol.com/be sit at least 36 percent below the recommended price, from the Spider-Man Hero Figure to the Sea Otters.",
+        "body": [
+          {
+            "p": "On 7 December 2026, more LEGO sets at bol.com/be sit well below the recommended price. Below are four sets that bol sells itself and that stand at least 36 percent below the recommended price. We left out sets from earlier overviews, and sets that were not in stock at the check. Shipping is included for all four, because every set costs more than €25."
+          },
+          {
+            "h2": "The four sets, from biggest to smallest difference in percent"
+          },
+          {
+            "ul": [
+              "Spider-Man Hero Figure (76346): €62.99 at bol, recommended price €99.99. That is €37.00 lower, about 37 percent.",
+              "Wyldfyre's Transforming Dragon Mech (71868): €56.99 at bol, recommended price €89.99. That is €33.00 lower, about 37 percent.",
+              "Ultra Dragon Battle (71872): €127.00 at bol, recommended price €199.99. That is €72.99 lower, about 37 percent.",
+              "Floating Sea Otters (21366): €69.99 at bol, recommended price €109.99. That is €40.00 lower, about 36 percent."
+            ]
+          },
+          {
+            "h2": "What stands out"
+          },
+          {
+            "ul": [
+              "The Ultra Dragon Battle has the biggest difference in euros at €72.99, which is 37 percent, the same as the Spider-Man Hero Figure.",
+              "The Spider-Man Hero Figure and Wyldfyre's dragon mech are sets for children from age 12 and 9.",
+              "Floating Sea Otters, from age 18, is the only set on the list for adult builders."
+            ]
+          },
+          {
+            "h2": "How to read these prices"
+          },
+          {
+            "p": "The recommended price is the one LEGO suggests, as the product page shows it. A shop is free to choose what it charges and often changes prices from one day to the next. All amounts come from our price check of 7 December 2026 at bol.com/be. Always check the current price at the shop before you order. On buildthatset you see the shop prices for each set side by side."
+          }
+        ]
+      }
+    }
+  },
 ];

@@ -57,6 +57,7 @@ const HERO_SET: Record<string, string> = {
   'bol-below-rrp-2026-11-30': '11504',
   'new-sets-december-2026': '10370',
   'star-wars-2026-12-04': '75455',
+  'bol-below-rrp-2026-12-07': '76346',
 };
 
 export const articleHeroSet = (a: Article): string | undefined => HERO_SET[a.id];

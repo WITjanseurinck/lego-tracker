@@ -6572,6 +6572,50 @@
    "pieces": 1154,
    "image": "https://www.lego.com/cdn/cs/set/assets/bltc702354f2004d613/blt7dfb23345a86bf30-77985_Prod_en-gb.png",
    "checkedAt": "2026-11-24"
+  },
+  {
+   "set": "10368",
+   "price": 22.88,
+   "asin": "B00CALHYF6",
+   "name": "Chrysant",
+   "theme": "overig",
+   "age": 18,
+   "pieces": 278,
+   "image": "https://www.lego.com/cdn/cs/set/assets/bltdbc3129b50f61480/10368_Prod.png",
+   "checkedAt": "2026-12-02"
+  },
+  {
+   "set": "21034",
+   "price": 31.99,
+   "asin": "B01J41MPF8",
+   "name": "Londen",
+   "theme": "overig",
+   "age": 12,
+   "pieces": 468,
+   "image": "https://www.lego.com/cdn/cs/set/assets/blt98d7ba0b6a8b2997/21034.jpg",
+   "checkedAt": "2026-12-02"
+  },
+  {
+   "set": "60304",
+   "price": 14.5,
+   "asin": "B08G4W1L42",
+   "name": "Wegplaten",
+   "theme": "overig",
+   "age": 5,
+   "pieces": 112,
+   "image": "https://www.lego.com/cdn/cs/set/assets/blt46e248e8f0fcec94/60304.jpg",
+   "checkedAt": "2026-12-02"
+  },
+  {
+   "set": "76424",
+   "price": 13.99,
+   "asin": "B0CFW21MG7",
+   "name": "Vliegende Ford Anglia™",
+   "theme": "overig",
+   "age": 7,
+   "pieces": 165,
+   "image": "https://www.lego.com/cdn/cs/set/assets/blt44c922efc70452ac/76424.png",
+   "checkedAt": "2026-12-02"
   }
  ]
 }

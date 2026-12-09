@@ -58,6 +58,7 @@ const HERO_SET: Record<string, string> = {
   'new-sets-december-2026': '10370',
   'star-wars-2026-12-04': '75455',
   'bol-below-rrp-2026-12-07': '76346',
+  'new-sets-disney-january-2027': '43296',
 };
 
 export const articleHeroSet = (a: Article): string | undefined => HERO_SET[a.id];

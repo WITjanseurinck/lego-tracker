@@ -22,6 +22,8 @@ export const SOURCES = {
   STONEWARS_2026: { label: 'Stonewars: LEGO 2026 sets', url: 'https://stonewars.com/news/lego-2026/' },
   NEWELEMENTARY_DEC26: { label: 'New Elementary: LEGO news, 2026', url: 'https://www.newelementary.com/2026/?m=0' },
   JAYS_NOV26: { label: 'Jay\'s Brick Blog: every new LEGO set releasing in November 2026', url: 'https://jaysbrickblog.com/lego-november-2026-sets/' },
+  STONEWARS_DISNEY_JAN27: { label: 'Stonewars: LEGO Disney January 2027 new releases', url: 'https://stonewars.com/news/lego-disney-january-2027-new-sets/' },
+  BRICKFANATICS_SW_JAN27: { label: 'Brick Fanatics: full LEGO Star Wars January 2027 wave rumours', url: 'https://www.brickfanatics.com/full-lego-star-wars-january-2027-wave-rumours' },
 };
 
 export const ARTICLES: Article[] = [
@@ -3846,6 +3848,205 @@ export const ARTICLES: Article[] = [
           },
           {
             "p": "The recommended price is the one LEGO suggests, as the product page shows it. A shop is free to choose what it charges and often changes prices from one day to the next. All amounts come from our price check of 7 December 2026 at bol.com/be. Always check the current price at the shop before you order. On buildthatset you see the shop prices for each set side by side."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "new-sets-disney-january-2027",
+    "published": "2026-12-09T07:56:00.000Z",
+    "updated": "2026-12-09T07:56:00.000Z",
+    "text": {
+      "nl": {
+        "slug": "nieuwe-lego-disney-sets-januari-2027",
+        "title": "Nieuwe LEGO Disney-sets van januari 2027: Lady en de Vagebond, Sulley, Mike en Boo",
+        "summary": "Zes Disney-sets komen volgens Stonewars op 1 januari 2027 uit. Welke, wat ze kosten en welke Stitch-sets al bij bol staan (prijzen van 9 december).",
+        "body": [
+          {
+            "p": "Op 1 januari 2027 komt er een nieuwe golf LEGO Disney-sets. Stonewars toont afbeeldingen die vroeg uitlekten en noemt zes sets met die datum, plus zes andere voor januari zonder exacte dag. De bedragen hieronder zijn de Europese adviesprijzen volgens Stonewars. LEGO heeft ze zelf nog niet bevestigd, dus details kunnen nog wijzigen. Geen van deze sets staat in onze prijslijst, dus we noemen er geen bolprijs of leverstatus bij."
+          },
+          {
+            "h2": "Zes sets op 1 januari 2027"
+          },
+          {
+            "ul": [
+              "Sulley, Mike & Boo (43340): 1.052 onderdelen, € 99,99.",
+              "Lady en de Vagebond (43324): 1.044 onderdelen, € 79,99.",
+              "Elsa en de Nokk (43315): 97 onderdelen, € 19,99.",
+              "Aurora's minikasteel (43310): 132 onderdelen, € 19,99.",
+              "Draaiende Olaf en Bruni (43309): 97 onderdelen, € 9,99.",
+              "Draaiende Elsa en de Snowgies (43308): 98 onderdelen, € 9,99."
+            ]
+          },
+          {
+            "p": "De namen zijn de Engelse titels vertaald door ons. Nederlandse titels van LEGO kunnen anders luiden."
+          },
+          {
+            "h2": "Later in januari"
+          },
+          {
+            "p": "Voor januari 2027 noemt Stonewars ook Hula Stitch en Experiment 626 (40993, 333 onderdelen, € 24,99), Jasmines minipaleis (43311, 116 onderdelen, € 19,99), Ariels magische onderwaterpaleis (43313, 117 onderdelen, € 29,99) en Katten en honden in het magische kasteel (43314, 283 onderdelen, € 39,99). Prinses Belle in het betoverde kasteel (11088, 40 onderdelen) kost € 29,99 en Annes sandwichkraam (30745, 38 onderdelen) € 3,99. In maart volgen volgens dezelfde bron onder meer Eeyore (43325, 1.661 onderdelen, € 149,99) en Judy en Nick uit Zootropolis (43332, 560 onderdelen, € 59,99)."
+          },
+          {
+            "h2": "Star Wars in januari: nog geruchten"
+          },
+          {
+            "p": "Brick Fanatics meldt op gezag van BrickTap acht Star Wars-sets voor januari 2027, onder meer een X-wing Microfighter en Mustafar Duel. LEGO heeft niets aangekondigd en de aantallen onderdelen ontbreken nog. Reken er dus nog niet op."
+          },
+          {
+            "h2": "Stitch staat al bij bol"
+          },
+          {
+            "p": "Wie niet tot januari wil wachten, vindt in onze lijst al twee Stitch-sets die bol zelf verkoopt. Stitch en Scrump (43296, 713 onderdelen, vanaf 9 jaar) staat op € 50,00 bij een adviesprijs van € 69,99. Stitch (43249, 730 onderdelen, vanaf 9 jaar) staat op € 39,99 bij een adviesprijs van € 64,99. Beide kosten meer dan € 25 en komen dus zonder verzendkosten. Dit zijn de prijzen van de controle van 9 december 2026."
+          },
+          {
+            "h2": "Wat dit voor jou betekent"
+          },
+          {
+            "p": "Nieuwe sets staan in het begin vaak enkel bij LEGO zelf. Of en wanneer bol ze krijgt, weten we niet. Zodra een set in onze prijslijst staat, zie je de prijs van bol op de setpagina met de datum van de controle. Kijk de actuele prijs altijd na bij de winkel voor je bestelt."
+          },
+          {
+            "h2": "Bronnen"
+          },
+          {
+            "src": [
+              {
+                "label": "Stonewars: LEGO Disney January 2027 new releases",
+                "url": "https://stonewars.com/news/lego-disney-january-2027-new-sets/"
+              },
+              {
+                "label": "Brick Fanatics: full LEGO Star Wars January 2027 wave rumours",
+                "url": "https://www.brickfanatics.com/full-lego-star-wars-january-2027-wave-rumours"
+              }
+            ]
+          }
+        ]
+      },
+      "fr": {
+        "slug": "nouveaux-sets-lego-disney-janvier-2027",
+        "title": "Nouveaux sets LEGO Disney de janvier 2027 : La Belle et le Clochard, Sulli, Bob et Boo",
+        "summary": "Six sets Disney sortent le 1er janvier 2027 selon Stonewars. Lesquels, à quel prix, et quels sets Stitch sont déjà chez bol (prix du 9 décembre).",
+        "body": [
+          {
+            "p": "Le 1er janvier 2027, une nouvelle vague de sets LEGO Disney arrive. Stonewars montre des images sorties en avance et cite six sets avec cette date, plus six autres pour janvier sans jour précis. Les montants ci-dessous sont les prix conseillés européens selon Stonewars. LEGO ne les a pas encore confirmés, des détails peuvent donc changer. Aucun de ces sets ne figure dans notre liste de prix, nous n’indiquons donc ni prix bol ni disponibilité."
+          },
+          {
+            "h2": "Six sets le 1er janvier 2027"
+          },
+          {
+            "ul": [
+              "Sulley, Mike & Boo (43340) : 1 052 pièces, 99,99 €.",
+              "La Belle et le Clochard (43324) : 1 044 pièces, 79,99 €.",
+              "Elsa et le Nokk (43315) : 97 pièces, 19,99 €.",
+              "Mini-château d’Aurore (43310) : 132 pièces, 19,99 €.",
+              "Olaf et Bruni qui tournent (43309) : 97 pièces, 9,99 €.",
+              "Elsa et les Snowgies qui tournent (43308) : 98 pièces, 9,99 €."
+            ]
+          },
+          {
+            "p": "Les noms sont les titres anglais traduits par nos soins. Les titres français officiels de LEGO peuvent différer."
+          },
+          {
+            "h2": "Plus tard en janvier"
+          },
+          {
+            "p": "Pour janvier 2027, Stonewars cite aussi Hula Stitch et Expérience 626 (40993, 333 pièces, 24,99 €), le mini-palais de Jasmine (43311, 116 pièces, 19,99 €), le palais sous-marin magique d’Ariel (43313, 117 pièces, 29,99 €) et Chats et chiens au château magique (43314, 283 pièces, 39,99 €). La Belle dans le château enchanté (11088, 40 pièces) coûte 29,99 € et le stand de sandwichs d’Anna (30745, 38 pièces) 3,99 €. En mars suivent selon la même source Bourriquet (43325, 1 661 pièces, 149,99 €) et Judy et Nick de Zootopie (43332, 560 pièces, 59,99 €)."
+          },
+          {
+            "h2": "Star Wars en janvier : encore des rumeurs"
+          },
+          {
+            "p": "Brick Fanatics, citant BrickTap, parle de huit sets Star Wars pour janvier 2027, dont un X-wing Microfighter et Mustafar Duel. LEGO n’a rien annoncé et le nombre de pièces manque encore. Mieux vaut donc ne pas compter dessus."
+          },
+          {
+            "h2": "Stitch est déjà chez bol"
+          },
+          {
+            "p": "Si vous ne voulez pas attendre janvier, notre liste contient déjà deux sets Stitch que bol vend lui-même. Stitch et Scrump (43296, 713 pièces, dès 9 ans) est à 50,00 € pour un prix conseillé de 69,99 €. Stitch (43249, 730 pièces, dès 9 ans) est à 39,99 € pour un prix conseillé de 64,99 €. Les deux coûtent plus de 25 € et sont donc livrés sans frais. Ce sont les prix du contrôle du 9 décembre 2026."
+          },
+          {
+            "h2": "Ce que cela change pour vous"
+          },
+          {
+            "p": "Les nouveaux sets sont souvent d’abord vendus par LEGO seul. Nous ne savons pas si ni quand bol les proposera. Dès qu’un set apparaît dans notre liste, vous voyez le prix de bol sur la page du set avec la date du contrôle. Vérifiez toujours le prix actuel chez le vendeur avant de commander."
+          },
+          {
+            "h2": "Sources"
+          },
+          {
+            "src": [
+              {
+                "label": "Stonewars: LEGO Disney January 2027 new releases",
+                "url": "https://stonewars.com/news/lego-disney-january-2027-new-sets/"
+              },
+              {
+                "label": "Brick Fanatics: full LEGO Star Wars January 2027 wave rumours",
+                "url": "https://www.brickfanatics.com/full-lego-star-wars-january-2027-wave-rumours"
+              }
+            ]
+          }
+        ]
+      },
+      "en": {
+        "slug": "new-lego-disney-sets-january-2027",
+        "title": "New LEGO Disney sets for January 2027: Lady and the Tramp, Sulley, Mike & Boo",
+        "summary": "Six Disney sets launch on 1 January 2027 per Stonewars. Which ones, what they cost and which Stitch sets are already at bol (prices of 9 December).",
+        "body": [
+          {
+            "p": "A new wave of LEGO Disney sets arrives on 1 January 2027. Stonewars shows images that leaked early and names six sets with that date, plus six more for January without an exact day. The amounts below are the European recommended prices according to Stonewars. LEGO has not confirmed them itself yet, so details may still change. None of these sets is in our price list, so we show no bol price or availability for them."
+          },
+          {
+            "h2": "Six sets on 1 January 2027"
+          },
+          {
+            "ul": [
+              "Sulley, Mike & Boo (43340): 1,052 pieces, € 99.99.",
+              "Lady and the Tramp (43324): 1,044 pieces, € 79.99.",
+              "Elsa and The Nokk's Adventure (43315): 97 pieces, € 19.99.",
+              "Aurora's Mini Castle (43310): 132 pieces, € 19.99.",
+              "Twirling Olaf & Bruni (43309): 97 pieces, € 9.99.",
+              "Twirling Elsa & Snowgies (43308): 98 pieces, € 9.99."
+            ]
+          },
+          {
+            "h2": "Later in January"
+          },
+          {
+            "p": "For January 2027 Stonewars also lists Hula Stitch & Experiment 626 (40993, 333 pieces, € 24.99), Jasmine's Mini Palace (43311, 116 pieces, € 19.99), Ariel's Magical Underwater Palace (43313, 117 pieces, € 29.99) and Cats and Dogs Magical Castle Fun (43314, 283 pieces, € 39.99). Princess Belle in the Enchanted Castle (11088, 40 pieces) is € 29.99 and Anna's Sandwich Stand Visit (30745, 38 pieces) is € 3.99. In March the same source lists Eeyore (43325, 1,661 pieces, € 149.99) and Zootopia's Judy & Nick (43332, 560 pieces, € 59.99)."
+          },
+          {
+            "h2": "Star Wars in January: still rumours"
+          },
+          {
+            "p": "Brick Fanatics, citing BrickTap, reports eight Star Wars sets for January 2027, including an X-wing Microfighter and Mustafar Duel. LEGO has announced nothing and the piece counts are still missing. Don't count on them yet."
+          },
+          {
+            "h2": "Stitch is already at bol"
+          },
+          {
+            "p": "If you don't want to wait until January, our list already holds two Stitch sets that bol sells itself. Stitch and Scrump (43296, 713 pieces, ages 9 and up) is € 50.00 against a recommended price of € 69.99. Stitch (43249, 730 pieces, ages 9 and up) is € 39.99 against a recommended price of € 64.99. Both cost more than € 25, so shipping is free. These are the prices from the check of 9 December 2026."
+          },
+          {
+            "h2": "What this means for you"
+          },
+          {
+            "p": "New sets are often sold only by LEGO at first. We don't know if or when bol will stock them. Once a set is in our price list, you see the bol price on the set page with the date of the check. Always check the current price at the shop before you order."
+          },
+          {
+            "h2": "Sources"
+          },
+          {
+            "src": [
+              {
+                "label": "Stonewars: LEGO Disney January 2027 new releases",
+                "url": "https://stonewars.com/news/lego-disney-january-2027-new-sets/"
+              },
+              {
+                "label": "Brick Fanatics: full LEGO Star Wars January 2027 wave rumours",
+                "url": "https://www.brickfanatics.com/full-lego-star-wars-january-2027-wave-rumours"
+              }
+            ]
           }
         ]
       }

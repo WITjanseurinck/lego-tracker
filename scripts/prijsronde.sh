@@ -38,9 +38,14 @@ node scripts/refresh-bol.mjs
 AMAZON_CLIENT_ID="$BUILDTHATSET_AMAZON_CLIENT_ID" AMAZON_CLIENT_SECRET="$BUILDTHATSET_AMAZON_CLIENT_SECRET" \
   node scripts/refresh-amazon.mjs || echo "Amazon-ronde mislukt, data/amazon.json blijft zoals het was."
 
+# Bol-bron: broninfo (EAN, foto, tekst, specificaties) voor nieuwe producten op data/bol-wachtrij.json.
+# Mag de prijsronde nooit doen mislukken.
+node scripts/bol-bron.mjs || echo "Bol-bron mislukt, de wachtrij blijft staan."
+
 git config user.name "buildthatset-bot"
 git config user.email "buildthatset-bot@users.noreply.github.com"
 git add data/products.json data/history.json data/amazon.json
+[ -f data/bol-bron.json ] && git add data/bol-bron.json
 if git diff --cached --quiet; then
   echo "Geen wijzigingen."
 else

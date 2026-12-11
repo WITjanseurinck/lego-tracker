@@ -4052,4 +4052,149 @@ export const ARTICLES: Article[] = [
       }
     }
   },
+  {
+    "id": "harry-potter-2026-12-11",
+    "published": "2026-12-11T08:00:00.000Z",
+    "updated": "2026-12-11T08:00:00.000Z",
+    "text": {
+      "nl": {
+        "slug": "lego-harry-potter-bij-bol-prijs-per-steen-11-december",
+        "title": "LEGO Harry Potter bij bol: vijf sets van € 17,99 tot € 116,00 met prijs per steen",
+        "summary": "Vijf LEGO Harry Potter-sets bij bol.com/be van € 17,99 tot € 116,00, met stenen, leeftijd en prijs per steen. Prijzen van de controle van 11 december 2026.",
+        "body": [
+          {
+            "p": "Harry Potter is een van de geliefdste thema's onder de kerstboom. Daarom zetten we vijf LEGO Harry Potter-sets op een rij, van de laagste naar de hoogste prijs, met de leeftijd die LEGO erbij vermeldt. Bol.com/be verkoopt ze alle vijf zelf. De prijs per steen is de setprijs gedeeld door het aantal stenen, zonder verzending."
+          },
+          {
+            "h2": "Kasteel Zweinstein: toverspreukenles (76442): ongeveer € 0,09 per steen"
+          },
+          {
+            "p": "Een set van 204 stenen, vanaf 8 jaar. Hij kost € 17,99 bij bol, adviesprijs € 19,99. Dat is € 2,00 lager, ongeveer 10 procent."
+          },
+          {
+            "h2": "Magicobus (76446): ongeveer € 0,08 per steen"
+          },
+          {
+            "p": "Een set van 499 stenen, vanaf 8 jaar. Hij kost € 40,99 bij bol, adviesprijs € 49,99. Dat is € 9,00 lager, ongeveer 18 procent."
+          },
+          {
+            "h2": "De ketel: het geheime toverdrankenlokaal (76464): ongeveer € 0,08 per steen"
+          },
+          {
+            "p": "Een set van 652 stenen, vanaf 10 jaar. Hij kost € 48,99 bij bol, adviesprijs € 59,99. Dat is € 11,00 lager, ongeveer 18 procent."
+          },
+          {
+            "h2": "Kasteel Zweinstein Ziekenzaal (76463): ongeveer € 0,08 per steen"
+          },
+          {
+            "p": "Een set van 907 stenen, vanaf 9 jaar. Hij kost € 68,99 bij bol, adviesprijs € 99,99. Dat is € 31,00 lager, ongeveer 31 procent."
+          },
+          {
+            "h2": "De Steen der Wijzen (76466): ongeveer € 0,07 per steen"
+          },
+          {
+            "p": "Een set van 1.571 stenen, vanaf 18 jaar. Hij kost € 116,00 bij bol, adviesprijs € 159,99. Dat is € 43,99 lager, ongeveer 27 procent."
+          },
+          {
+            "h2": "Zo lees je deze prijzen"
+          },
+          {
+            "p": "Alleen de eerste set staat onder € 25. Daar komt bij bol € 2,99 verzending bij. Vanaf € 25 is de verzending gratis. We vergelijken met de adviesprijs die bol bij de set toont. Prijzen veranderen vaak, soms binnen een dag. Alle bedragen komen uit onze prijscontrole van 11 december 2026 bij bol.com/be. Kijk de actuele prijs altijd na bij de winkel voor je bestelt."
+          }
+        ]
+      },
+      "fr": {
+        "slug": "sets-lego-harry-potter-chez-bol-prix-par-brique-11-decembre",
+        "title": "LEGO Harry Potter chez bol : cinq sets de 17,99 € à 116,00 € avec prix par brique",
+        "summary": "Cinq sets LEGO Harry Potter chez bol.com/be de 17,99 € à 116,00 €, avec briques, âge et prix par brique. Prix du contrôle du 11 décembre 2026.",
+        "body": [
+          {
+            "p": "Harry Potter reste l’un des thèmes préférés au pied du sapin. Nous avons donc mis cinq sets LEGO Harry Potter côte à côte, du prix le plus bas au plus élevé, avec l’âge indiqué par LEGO. Bol.com/be les vend tous les cinq lui-même. Le prix par brique est le prix du set divisé par le nombre de briques, sans livraison."
+          },
+          {
+            "h2": "Le château de Poudlard : le cours de sortilèges (76442): environ 0,09 € par brique"
+          },
+          {
+            "p": "Un set de 204 briques, dès 8 ans. Il coûte 17,99 € chez bol, prix conseillé 19,99 €. Soit 2,00 € de moins, environ 10 %."
+          },
+          {
+            "h2": "Aventure en Magicobus (76446): environ 0,08 € par brique"
+          },
+          {
+            "p": "Un set de 499 briques, dès 8 ans. Il coûte 40,99 € chez bol, prix conseillé 49,99 €. Soit 9,00 € de moins, environ 18 %."
+          },
+          {
+            "h2": "Le chaudron : le cours de potions caché (76464): environ 0,08 € par brique"
+          },
+          {
+            "p": "Un set de 652 briques, dès 10 ans. Il coûte 48,99 € chez bol, prix conseillé 59,99 €. Soit 11,00 € de moins, environ 18 %."
+          },
+          {
+            "h2": "Le château de Poudlard : l’infirmerie (76463): environ 0,08 € par brique"
+          },
+          {
+            "p": "Un set de 907 briques, dès 9 ans. Il coûte 68,99 € chez bol, prix conseillé 99,99 €. Soit 31,00 € de moins, environ 31 %."
+          },
+          {
+            "h2": "L’école des sorciers, édition collector (76466): environ 0,07 € par brique"
+          },
+          {
+            "p": "Un set de 1 571 briques, dès 18 ans. Il coûte 116,00 € chez bol, prix conseillé 159,99 €. Soit 43,99 € de moins, environ 27 %."
+          },
+          {
+            "h2": "Comment lire ces prix"
+          },
+          {
+            "p": "Seul le premier set est à moins de 25 €. Chez bol, 2,99 € de livraison s’y ajoutent. Dès 25 €, la livraison est gratuite. Nous comparons avec le prix conseillé que bol affiche sur la fiche du set. Les prix changent souvent, parfois en une journée. Tous les montants viennent de notre contrôle du 11 décembre 2026 chez bol.com/be. Vérifiez toujours le prix actuel en boutique avant de commander."
+          }
+        ]
+      },
+      "en": {
+        "slug": "lego-harry-potter-at-bol-price-per-piece-11-december",
+        "title": "LEGO Harry Potter at bol: five sets from €17.99 to €116.00 with price per piece",
+        "summary": "Five LEGO Harry Potter sets at bol.com/be from €17.99 to €116.00, with pieces, age and price per piece. Prices from the check of 11 December 2026.",
+        "body": [
+          {
+            "p": "Harry Potter is one of the favourite themes under the Christmas tree. So here are five LEGO Harry Potter sets, from the lowest to the highest price, with the age LEGO lists. Bol.com/be sells all five itself. The price per piece is the set price divided by the number of pieces, without shipping."
+          },
+          {
+            "h2": "Hogwarts Castle: Charms Class (76442): about €0.09 per piece"
+          },
+          {
+            "p": "A set of 204 pieces, ages 8 and up. It costs €17.99 at bol, recommended price €19.99. That is €2.00 lower, about 10 percent."
+          },
+          {
+            "h2": "Knight Bus Adventure (76446): about €0.08 per piece"
+          },
+          {
+            "p": "A set of 499 pieces, ages 8 and up. It costs €40.99 at bol, recommended price €49.99. That is €9.00 lower, about 18 percent."
+          },
+          {
+            "h2": "Cauldron: Secret Potions Classroom (76464): about €0.08 per piece"
+          },
+          {
+            "p": "A set of 652 pieces, ages 10 and up. It costs €48.99 at bol, recommended price €59.99. That is €11.00 lower, about 18 percent."
+          },
+          {
+            "h2": "Hogwarts Castle: Hospital Wing (76463): about €0.08 per piece"
+          },
+          {
+            "p": "A set of 907 pieces, ages 9 and up. It costs €68.99 at bol, recommended price €99.99. That is €31.00 lower, about 31 percent."
+          },
+          {
+            "h2": "Philosopher's Stone Collectors' Edition (76466): about €0.07 per piece"
+          },
+          {
+            "p": "A set of 1,571 pieces, ages 18 and up. It costs €116.00 at bol, recommended price €159.99. That is €43.99 lower, about 27 percent."
+          },
+          {
+            "h2": "How to read these prices"
+          },
+          {
+            "p": "Only the first set is under €25. Bol adds €2.99 shipping to it. From €25, shipping is free. We compare with the recommended price that bol shows on the set page. Prices change often, sometimes within a day. All amounts come from our price check of 11 December 2026 at bol.com/be. Always check the current price at the shop before you order."
+          }
+        ]
+      }
+    }
+  },
 ];

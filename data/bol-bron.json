@@ -1,26 +1,752 @@
 {
  "9300000147185751": {
-  "status": "geen-match",
-  "tries": 1,
-  "fetchedAt": "2026-12-11T05:43:03.059Z",
-  "title": "Avengers adventskalender"
+  "status": "ok",
+  "fetchedAt": "2026-12-12T05:43:14.729Z",
+  "ean": "5702017419848",
+  "nl": {
+   "ean": "5702017419848",
+   "bolProductId": "9300000147185751",
+   "url": "https://www.bol.com/be/nl/p/lego-marvel-avengers-adventkalender-2023-met-24-cadeautjes-76267/9300000147185751/",
+   "gpc": [
+    {
+     "level": "SEGMENT",
+     "name": "Toys/Games"
+    },
+    {
+     "level": "CHUNK",
+     "name": "Constructiespeelgoed"
+    }
+   ],
+   "title": "Avengers adventskalender",
+   "description": "Avengers adventskalender - - Al in de kerststemming? Dan is deze speelset echt iets voor jou! De adventskalender verhoogt niet alleen de voorpret voor Kerstmis, maar biedt ook veel plezier voor Marvel-fans. - Kinderen kunnen dag na dag spannende avonturen met hun superhelden naspelen of hun eigen verhalen verzinnen... - Achter elk deurtje van de adventskalender zit een minifiguur of een magisch accessoire om elke dag voor een beetje kerstmagie te zorgen. - Voor kinderen vanaf 7 jaar",
+   "image": {
+    "width": 550,
+    "height": 400,
+    "url": "https://media.s-bol.com/7P0wARWApw3w/lRXLNB5/550x400.jpg",
+    "mimeType": "image/jpeg"
+   },
+   "rating": 4.7,
+   "offer": {
+    "price": 76.99,
+    "deliveryDescription": "1 - 2 weken"
+   },
+   "specificationGroups": [
+    {
+     "title": "Informatie over de fabrikant",
+     "specifications": [
+      {
+       "key": "Manufacturer Name",
+       "name": "Fabrikant Naam",
+       "values": [
+        "Bobbel Home"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Overige kenmerken",
+     "specifications": [
+      {
+       "key": "Recommended Maximal Age",
+       "name": "Aanbevolen maximum leeftijd",
+       "values": [
+        "99 jaar"
+       ]
+      },
+      {
+       "key": "Recommended Minimal Age",
+       "name": "Aanbevolen minimum leeftijd",
+       "values": [
+        "7 jaar"
+       ]
+      },
+      {
+       "key": "Number of Batteries Required",
+       "name": "Aantal benodigde accu's/batterijen",
+       "values": [
+        "0"
+       ]
+      },
+      {
+       "key": "Number of Included Batteries",
+       "name": "Aantal meegeleverde accu's/batterijen",
+       "values": [
+        "0"
+       ]
+      },
+      {
+       "key": "Number of Mini Figures",
+       "name": "Aantal minifiguren",
+       "values": [
+        "Geen"
+       ]
+      },
+      {
+       "key": "Number of Parts",
+       "name": "Aantal onderdelen",
+       "values": [
+        "243"
+       ]
+      },
+      {
+       "key": "Battery Code",
+       "name": "Accu/batterij code",
+       "values": [
+        "Geen batterij"
+       ]
+      },
+      {
+       "key": "App Required for Full Functionality",
+       "name": "App vereist voor volledige functionaliteit",
+       "values": [
+        "Nee"
+       ]
+      },
+      {
+       "key": "App Works on Operating System",
+       "name": "App werkt op besturingssyteem",
+       "values": [
+        "Niet van toepassing"
+       ]
+      },
+      {
+       "key": "Paid Services Required",
+       "name": "Betaalde diensten vereist",
+       "values": [
+        "Niet van toepassing"
+       ]
+      },
+      {
+       "key": "Bluetooth Required",
+       "name": "Bluetooth vereist",
+       "values": [
+        "Niet van toepassing"
+       ]
+      },
+      {
+       "key": "CE Marking",
+       "name": "CE markering",
+       "values": [
+        "Zichtbaar"
+       ]
+      },
+      {
+       "key": "Sharing User Data Required",
+       "name": "Delen van gebruikersgegevens vereist",
+       "values": [
+        "Niet van toepassing"
+       ]
+      },
+      {
+       "key": "Target Audience",
+       "name": "Doelgroep",
+       "values": [
+        "Kinderen en volwassenen"
+       ]
+      },
+      {
+       "key": "Fan Merchandise",
+       "name": "Fan Merchandise",
+       "values": [
+        "Nee"
+       ]
+      },
+      {
+       "key": "Gender",
+       "name": "Geslacht",
+       "values": [
+        "Jongens en meisjes"
+       ]
+      },
+      {
+       "key": "Original Year of Publication",
+       "name": "Jaar van uitgave",
+       "values": [
+        "2023"
+       ]
+      },
+      {
+       "key": "Compatible to Connect",
+       "name": "Kan gekoppeld worden met",
+       "values": [
+        "Informatie niet beschikbaar"
+       ]
+      },
+      {
+       "key": "Colour",
+       "name": "Kleur",
+       "values": [
+        "Meerkleurig"
+       ]
+      },
+      {
+       "key": "Quality Label",
+       "name": "Kwaliteitslabel",
+       "values": [
+        "CE"
+       ]
+      },
+      {
+       "key": "Mpn",
+       "name": "MPN (Manufacturer Part Number)",
+       "values": [
+        "76267"
+       ]
+      },
+      {
+       "key": "Way of Building",
+       "name": "Manier van bouwen",
+       "values": [
+        "Bouwstenen"
+       ]
+      },
+      {
+       "key": "Material",
+       "name": "Materiaal",
+       "values": [
+        "Kunststof"
+       ]
+      },
+      {
+       "key": "Mobile Data Connection Possible",
+       "name": "Mobiele data verbinding mogelijk",
+       "values": [
+        "Niet van toepassing"
+       ]
+      },
+      {
+       "key": "Support with Updates",
+       "name": "Ondersteuning met updates",
+       "values": [
+        "Niet van toepassing"
+       ]
+      },
+      {
+       "key": "Character",
+       "name": "Personage",
+       "values": [
+        "Spider-Man"
+       ]
+      },
+      {
+       "key": "Character applicable",
+       "name": "Personage van toepassing",
+       "values": [
+        "Ja"
+       ]
+      },
+      {
+       "key": "Product Width",
+       "name": "Product breedte",
+       "values": [
+        "382.00 cm"
+       ]
+      },
+      {
+       "key": "Product Height",
+       "name": "Product hoogte",
+       "values": [
+        "262.00 cm"
+       ]
+      },
+      {
+       "key": "Product Length",
+       "name": "Product lengte",
+       "values": [
+        "71.00 cm"
+       ]
+      },
+      {
+       "key": "Toys Theme",
+       "name": "Speelgoedthema",
+       "values": [
+        "Kerst"
+       ]
+      },
+      {
+       "key": "Toys Theme Applicable",
+       "name": "Speelgoedthema van toepassing",
+       "values": [
+        "Ja"
+       ]
+      },
+      {
+       "key": "Language Instructions",
+       "name": "Taal handleiding",
+       "values": [
+        "Nederlands"
+       ]
+      },
+      {
+       "key": "Type Of STEM-Toy",
+       "name": "Type STEM-speelgoed",
+       "values": [
+        "Engineering"
+       ]
+      },
+      {
+       "key": "Kind of Construction Toy",
+       "name": "Type constructiespeelgoed",
+       "values": [
+        "Bouwset"
+       ]
+      },
+      {
+       "key": "Type of Merchandise",
+       "name": "Type merchandise",
+       "values": [
+        "Film & Series Merchandise"
+       ]
+      },
+      {
+       "key": "Safety Warnings",
+       "name": "Veiligheidswaarschuwingen",
+       "values": [
+        "Niet geschikt voor kinderen onder 36 maanden."
+       ]
+      },
+      {
+       "key": "Processing Data",
+       "name": "Verkrijgt of genereert dan wel verzamelt data",
+       "values": [
+        "Nee"
+       ]
+      },
+      {
+       "key": "Width",
+       "name": "Verpakking breedte",
+       "values": [
+        "263 mm"
+       ]
+      },
+      {
+       "key": "Height",
+       "name": "Verpakking hoogte",
+       "values": [
+        "70 mm"
+       ]
+      },
+      {
+       "key": "Length",
+       "name": "Verpakking lengte",
+       "values": [
+        "392 mm"
+       ]
+      },
+      {
+       "key": "Weight",
+       "name": "Verpakkingsgewicht",
+       "values": [
+        "0.40 kg"
+       ]
+      },
+      {
+       "key": "Power Source Used",
+       "name": "Voedingstype",
+       "values": [
+        "Geen voedingstype"
+       ]
+      },
+      {
+       "key": "WiFi Required",
+       "name": "Wifi vereist",
+       "values": [
+        "Niet van toepassing"
+       ]
+      },
+      {
+       "key": "eWaste",
+       "name": "eWaste",
+       "values": [
+        "Nee"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "EAN",
+     "specifications": [
+      {
+       "key": "EAN",
+       "name": "EAN",
+       "values": [
+        "5702017419848"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "fr": {
+   "ean": "5702017419848",
+   "bolProductId": "9300000147185751",
+   "url": "https://www.bol.com/be/fr/p/calendrier-de-l-avent-lego-marvel-avengers-2023-avec-24-cadeaux-76267/9300000147185751/",
+   "gpc": [
+    {
+     "level": "SEGMENT",
+     "name": "Toys/Games"
+    },
+    {
+     "level": "CHUNK",
+     "name": "Jouets de construction"
+    }
+   ],
+   "title": "Calendrier de l'Avent LEGO Marvel Avengers 2023 avec 24 cadeaux - 76267",
+   "description": "<p>Surprenez un fan de Marvel âgé de 7 ans ou plus cet hiver avec le calendrier de l'Avent LEGO Marvel (76267). Le plaisir commence le 1er décembre et continue longtemps après l'ouverture de la dernière boîte du calendrier de l'Avent speelgoed .<br /><br />Offrez à un jeune super-héros un début de vacances spécial avec le calendrier de l'Avent Marvel Avengers 2023 pour enfants. Derrière chacun des 24 compartiments, vous pourrez découvrir un cadeau pour les enfants à l'approche de Noël.<br /><br />Il y a 7 figurines LEGO Marvel – Okoye, Doctor Strange, Captain America, Spider-Man , Wong, Iron Man et Black Widow – ainsi que des mini-modèles et accessoires que les enfants reconnaîtront dans l' Universe cinématographique Marvel , y compris un mini Quinjet et le train Hydra . . À l'approche de Noël, les enfants peuvent combiner les cadeaux pour vivre d'innombrables aventures imaginatives de super-héros. Offrez le calendrier de l'Avent aux enfants, garçons et filles qui aiment Marvel et Noël.<br /><br />Contient 243 pièces.</p> <h3>Caractéristiques</h3> <ul> <li>Le calendrier de l'Avent 2023 LEGO Marvel Avengers contient une incroyable surprise de super-héros derrière chaque porte que les enfants pourront découvrir pendant le compte à rebours jusqu'à Noël.</li> <li>Les 24 cadeaux comprennent 7 figurines LEGO Marvel Avengers , dont : Doctor Strange, Captain America, Spider-Man, Iron Man, Okoye, Wong et Black Widow.</li> <li>Ce calendrier de l'Avent speelgoed 2023 comprend également un Quinjet, un jetpack, un ensemble de hockey sur glace, le train Hydra et bien d'autres mini-modèles et accessoires inspirés de l' Universe cinématographique Marvel .</li> <li>Après la construction, les enfants peuvent utiliser tous les cadeaux pour recréer leurs scènes préférées de Marvel Avengers ou créer des aventures de super-héros sans fin</li> <li>Ce calendrier de l'Avent LEGO Marvel Avengers 2023 pour enfants est un excellent cadeau pour les garçons, les filles et tous les jeunes super-héros âgés de 7 ans et plus.</li> <li>Le plaisir commence le 1er décembre et continue longtemps après l'ouverture de la dernière fenêtre ; l'ensemble peut également être combiné avec d'autres ensembles de speelgoed à construire LEGO Marvel</li> </ul>",
+   "image": {
+    "width": 550,
+    "height": 400,
+    "url": "https://media.s-bol.com/7P0wARWApw3w/lRXLNB5/550x400.jpg",
+    "mimeType": "image/jpeg"
+   },
+   "rating": 4.7,
+   "offer": {
+    "price": 76.99,
+    "deliveryDescription": "1 - 2 semaines"
+   },
+   "specificationGroups": [
+    {
+     "title": "Informations sur le fabricant",
+     "specifications": [
+      {
+       "key": "Manufacturer Name",
+       "name": "Nom du fabricant",
+       "values": [
+        "Bobbel Home"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Autres spécifications",
+     "specifications": [
+      {
+       "key": "Original Year of Publication",
+       "name": "Année de publication",
+       "values": [
+        "2023"
+       ]
+      },
+      {
+       "key": "App Required for Full Functionality",
+       "name": "Application requise pour une fonctionnalité complète",
+       "values": [
+        "Non"
+       ]
+      },
+      {
+       "key": "Support with Updates",
+       "name": "Assistance avec mises à jour",
+       "values": [
+        "Non applicable"
+       ]
+      },
+      {
+       "key": "Safety Warnings",
+       "name": "Avertissements de sécurité",
+       "values": [
+        "Ne convient pas aux enfants de moins de 36 mois"
+       ]
+      },
+      {
+       "key": "Bluetooth Required",
+       "name": "Bluetooth requis",
+       "values": [
+        "Non applicable"
+       ]
+      },
+      {
+       "key": "Character",
+       "name": "Caractère",
+       "values": [
+        "Spider-Man"
+       ]
+      },
+      {
+       "key": "Character applicable",
+       "name": "Caractère applicable",
+       "values": [
+        "Oui"
+       ]
+      },
+      {
+       "key": "Battery Code",
+       "name": "Code de la pile/batterie",
+       "values": [
+        "Geen batterij"
+       ]
+      },
+      {
+       "key": "Mobile Data Connection Possible",
+       "name": "Connexion de données mobiles possible",
+       "values": [
+        "Non applicable"
+       ]
+      },
+      {
+       "key": "Colour",
+       "name": "Couleur",
+       "values": [
+        "multicolore"
+       ]
+      },
+      {
+       "key": "Target Audience",
+       "name": "Groupe cible",
+       "values": [
+        "Enfants et adultes"
+       ]
+      },
+      {
+       "key": "Height",
+       "name": "Hauteur de l'emballage",
+       "values": [
+        "70 mm"
+       ]
+      },
+      {
+       "key": "Product Height",
+       "name": "Hauteur du produit",
+       "values": [
+        "262.00 cm"
+       ]
+      },
+      {
+       "key": "App Works on Operating System",
+       "name": "L'application fonctionne sur le système d'exploitation",
+       "values": [
+        "Ne s'applique pas"
+       ]
+      },
+      {
+       "key": "Quality Label",
+       "name": "Label de qualité",
+       "values": [
+        "CE"
+       ]
+      },
+      {
+       "key": "Language Instructions",
+       "name": "Langue du guide d'utilisation",
+       "values": [
+        "Néerlandais"
+       ]
+      },
+      {
+       "key": "Width",
+       "name": "Largeur d'emballage",
+       "values": [
+        "263 mm"
+       ]
+      },
+      {
+       "key": "Product Width",
+       "name": "Largeur du produit",
+       "values": [
+        "382.00 cm"
+       ]
+      },
+      {
+       "key": "Length",
+       "name": "Longueur d'emballage",
+       "values": [
+        "392 mm"
+       ]
+      },
+      {
+       "key": "Product Length",
+       "name": "Longueur du produit",
+       "values": [
+        "71.00 cm"
+       ]
+      },
+      {
+       "key": "CE Marking",
+       "name": "Marquage de CE",
+       "values": [
+        "Visible"
+       ]
+      },
+      {
+       "key": "Material",
+       "name": "Matériel",
+       "values": [
+        "Plastique"
+       ]
+      },
+      {
+       "key": "Fan Merchandise",
+       "name": "Merchandise les fans",
+       "values": [
+        "Non"
+       ]
+      },
+      {
+       "key": "Way of Building",
+       "name": "Mode de construction",
+       "values": [
+        "Blocs de construction"
+       ]
+      },
+      {
+       "key": "Mpn",
+       "name": "NPP (numéro de pièce du fabricant)",
+       "values": [
+        "76267"
+       ]
+      },
+      {
+       "key": "Number of Mini Figures",
+       "name": "Nombre de figurines",
+       "values": [
+        "Pas"
+       ]
+      },
+      {
+       "key": "Number of Included Batteries",
+       "name": "Nombre de piles/batteries fournies",
+       "values": [
+        "0"
+       ]
+      },
+      {
+       "key": "Number of Batteries Required",
+       "name": "Nombre de piles/batteries nécessaires",
+       "values": [
+        "0"
+       ]
+      },
+      {
+       "key": "Number of Parts",
+       "name": "Nombre de pièces",
+       "values": [
+        "243"
+       ]
+      },
+      {
+       "key": "Sharing User Data Required",
+       "name": "Nécessite le partage des données utilisateur",
+       "values": [
+        "Non applicable"
+       ]
+      },
+      {
+       "key": "Processing Data",
+       "name": "Obtenir ou générer et collecter des données",
+       "values": [
+        "Non"
+       ]
+      },
+      {
+       "key": "Weight",
+       "name": "Poids de l'emballage",
+       "values": [
+        "0.40 kg"
+       ]
+      },
+      {
+       "key": "Paid Services Required",
+       "name": "Services payants requis",
+       "values": [
+        "Non applicable"
+       ]
+      },
+      {
+       "key": "Gender",
+       "name": "Sex",
+       "values": [
+        "Garçons et filles"
+       ]
+      },
+      {
+       "key": "Toys Theme",
+       "name": "Thème de jouet",
+       "values": [
+        "Noël"
+       ]
+      },
+      {
+       "key": "Power Source Used",
+       "name": "Type d'alimentation",
+       "values": [
+        "Pas de type d'alimentation"
+       ]
+      },
+      {
+       "key": "Type Of STEM-Toy",
+       "name": "Type de jouet STEM",
+       "values": [
+        "Engineering"
+       ]
+      },
+      {
+       "key": "Kind of Construction Toy",
+       "name": "Type de jouets de construction",
+       "values": [
+        "Ensemble de construction"
+       ]
+      },
+      {
+       "key": "WiFi Required",
+       "name": "Wifi requis",
+       "values": [
+        "Non applicable"
+       ]
+      },
+      {
+       "key": "eWaste",
+       "name": "eWaste",
+       "values": [
+        "Non"
+       ]
+      },
+      {
+       "key": "Recommended Minimal Age",
+       "name": "Âge conseillé",
+       "values": [
+        "7 an"
+       ]
+      },
+      {
+       "key": "Recommended Maximal Age",
+       "name": "Âge maximal recommandé",
+       "values": [
+        "99 an"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "EAN",
+     "specifications": [
+      {
+       "key": "EAN",
+       "name": "EAN",
+       "values": [
+        "5702017419848"
+       ]
+      }
+     ]
+    }
+   ]
+  }
  },
  "9300000168131115": {
   "status": "geen-match",
-  "tries": 1,
-  "fetchedAt": "2026-12-11T05:43:03.059Z",
+  "tries": 2,
+  "fetchedAt": "2026-12-12T05:43:14.729Z",
   "title": "LEGO Marvel Avengers toren - 76269"
  },
  "9300000269356947": {
   "status": "geen-match",
-  "tries": 1,
-  "fetchedAt": "2026-12-11T05:43:03.059Z",
+  "tries": 2,
+  "fetchedAt": "2026-12-12T05:43:14.729Z",
   "title": "Zhe Gao 612010 Bonsai Boomhut Bloemen bouwset | Botanical Architecture icons creator modelbouw | educatief constructie speelgoed bouwpakketten voor volwassenen "
  },
  "9300000450001222": {
   "status": "geen-match",
-  "tries": 1,
-  "fetchedAt": "2026-12-11T05:43:03.059Z",
+  "tries": 2,
+  "fetchedAt": "2026-12-12T05:43:14.729Z",
   "title": "LEGO Marvel Spider-Man vs. Ghost Rider Motor"
  }
 }

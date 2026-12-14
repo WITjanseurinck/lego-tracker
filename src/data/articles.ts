@@ -4197,4 +4197,125 @@ export const ARTICLES: Article[] = [
       }
     }
   },
+  {
+    "id": "bol-below-rrp-2026-12-14",
+    "published": "2026-12-14T08:05:00.000Z",
+    "updated": "2026-12-14T08:05:00.000Z",
+    "text": {
+      "nl": {
+        "slug": "lego-sets-bij-bol-onder-de-adviesprijs-14-december",
+        "title": "Vijf LEGO-sets die bij bol minstens 36 procent onder de adviesprijs staan",
+        "summary": "Vijf LEGO-sets staan op 14 december bij bol.com/be minstens 36 procent onder de adviesprijs, van de Verdonkeremaansteeg tot de Vintage stoomtrein.",
+        "body": [
+          {
+            "p": "Op 14 december 2026 staan er opnieuw LEGO-sets ruim onder de adviesprijs bij bol.com/be. Hieronder staan vijf sets die bol zelf verkoopt en die minstens 36 procent onder de adviesprijs staan. Sets uit eerdere overzichten laten we weg. De verzending is bij alle vijf inbegrepen, want elke set kost meer dan € 25."
+          },
+          {
+            "h2": "De vijf sets, van groot naar klein verschil in procent"
+          },
+          {
+            "ul": [
+              "Verdonkeremaansteeg tovenaarswinkels (76471): € 56,99 bij bol, adviesprijs € 99,99. Dat is € 43,00 lager, ongeveer 43 procent.",
+              "Peanuts: Snoopy's hondenhok (21368): € 49,99 bij bol, adviesprijs € 79,99. Dat is € 30,00 lager, ongeveer 38 procent.",
+              "Boomhut voor de vrienden (42652): € 44,99 bij bol, adviesprijs € 69,99. Dat is € 25,00 lager, ongeveer 36 procent.",
+              "Vintage stoomtrein (60511): € 57,99 bij bol, adviesprijs € 89,99. Dat is € 32,00 lager, ongeveer 36 procent.",
+              "Bospaddenstoelen (11505): € 50,99 bij bol, adviesprijs € 79,99. Dat is € 29,00 lager, ongeveer 36 procent."
+            ]
+          },
+          {
+            "h2": "Wat opvalt"
+          },
+          {
+            "ul": [
+              "De Verdonkeremaansteeg tovenaarswinkels (76471) heeft met € 43,00 het grootste verschil in euro en procent van de vijf.",
+              "Peanuts: Snoopy's hondenhok is met 18 jaar en ouder een set voor volwassen bouwers, net als de Bospaddenstoelen.",
+              "De Boomhut voor de vrienden en de Vintage stoomtrein zijn sets voor kinderen vanaf 8 en 7 jaar."
+            ]
+          },
+          {
+            "h2": "Zo lees je deze prijzen"
+          },
+          {
+            "p": "De adviesprijs is de prijs die LEGO aanbeveelt, zoals de productpagina hem toont. Een winkel mag zelf kiezen wat hij vraagt en past prijzen vaak van dag tot dag aan. Alle bedragen komen uit onze prijscontrole van 14 december 2026 bij bol.com/be. Kijk de actuele prijs dus altijd na bij de winkel voor je bestelt. Op buildthatset zie je per set de prijzen van de shops naast elkaar."
+          }
+        ]
+      },
+      "fr": {
+        "slug": "sets-lego-chez-bol-sous-le-prix-conseille-14-decembre",
+        "title": "Cinq sets LEGO au moins 36 % sous le prix conseillé chez bol",
+        "summary": "Le 14 décembre, cinq sets LEGO sont au moins 36 % sous le prix conseillé chez bol.com/be, de l’Allée des Embrumes au train à vapeur rétro.",
+        "body": [
+          {
+            "p": "Le 14 décembre 2026, plusieurs sets LEGO sont de nouveau nettement sous le prix conseillé chez bol.com/be. Voici cinq sets que bol vend lui-même et qui sont au moins 36 % sous le prix conseillé. Nous avons écarté les sets d’aperçus précédents. La livraison est comprise pour les cinq, car chaque set coûte plus de 25 €."
+          },
+          {
+            "h2": "Les cinq sets, de l’écart le plus fort au plus faible en pourcentage"
+          },
+          {
+            "ul": [
+              "Les boutiques magiques de l’Allée des Embrumes (76471) : 56,99 € chez bol, prix conseillé 99,99 €. Soit 43,00 € de moins, environ 43 %.",
+              "Peanuts : la niche de Snoopy (21368) : 49,99 € chez bol, prix conseillé 79,99 €. Soit 30,00 € de moins, environ 38 %.",
+              "La cabane de l'amitié (42652) : 44,99 € chez bol, prix conseillé 69,99 €. Soit 25,00 € de moins, environ 36 %.",
+              "Le train à vapeur rétro (60511) : 57,99 € chez bol, prix conseillé 89,99 €. Soit 32,00 € de moins, environ 36 %.",
+              "Les champignons des bois (11505) : 50,99 € chez bol, prix conseillé 79,99 €. Soit 29,00 € de moins, environ 36 %."
+            ]
+          },
+          {
+            "h2": "Ce qui ressort"
+          },
+          {
+            "ul": [
+              "Les boutiques magiques de l’Allée des Embrumes (76471) affichent le plus grand écart en euros (43,00 €) comme en pourcentage.",
+              "La niche de Snoopy et Les champignons des bois sont des sets pour constructeurs adultes, à partir de 18 ans.",
+              "La cabane de l’amitié et Le train à vapeur rétro s’adressent aux enfants à partir de 8 et 7 ans."
+            ]
+          },
+          {
+            "h2": "Comment lire ces prix"
+          },
+          {
+            "p": "Le prix conseillé est celui que LEGO recommande, tel que la fiche produit l’affiche. Un magasin fixe lui-même son prix et le modifie souvent d’un jour à l’autre. Tous les montants viennent de notre contrôle des prix du 14 décembre 2026 chez bol.com/be. Vérifiez donc toujours le prix actuel dans la boutique avant de commander. Sur buildthatset, vous voyez pour chaque set les prix des boutiques côte à côte."
+          }
+        ]
+      },
+      "en": {
+        "slug": "lego-sets-at-bol-below-the-recommended-price-14-december",
+        "title": "Five LEGO sets at least 36 percent below the recommended price at bol",
+        "summary": "On 14 December, five LEGO sets at bol.com/be sit at least 36 percent below the recommended price, from Knockturn Alley to the Vintage Steam Train.",
+        "body": [
+          {
+            "p": "On 14 December 2026, more LEGO sets at bol.com/be sit well below the recommended price. Below are five sets that bol sells itself and that sit at least 36 percent below the recommended price. We left out sets from earlier overviews. Shipping is included for all five, because every set costs more than €25."
+          },
+          {
+            "h2": "The five sets, from biggest to smallest difference in percent"
+          },
+          {
+            "ul": [
+              "Knockturn Alley™ Wizarding Shops (76471): €56.99 at bol, recommended price €99.99. That is €43.00 lower, about 43 percent.",
+              "Peanuts: Snoopy's Doghouse (21368): €49.99 at bol, recommended price €79.99. That is €30.00 lower, about 38 percent.",
+              "Friendship Tree House Hangout (42652): €44.99 at bol, recommended price €69.99. That is €25.00 lower, about 36 percent.",
+              "Vintage Steam Train (60511): €57.99 at bol, recommended price €89.99. That is €32.00 lower, about 36 percent.",
+              "Woodland Mushrooms (11505): €50.99 at bol, recommended price €79.99. That is €29.00 lower, about 36 percent."
+            ]
+          },
+          {
+            "h2": "What stands out"
+          },
+          {
+            "ul": [
+              "Knockturn Alley Wizarding Shops (76471) has the biggest difference in euros (€43.00) and in percent.",
+              "Peanuts: Snoopy's Doghouse and Woodland Mushrooms are sets for adult builders, aged 18 and up.",
+              "The Friendship Tree House Hangout and the Vintage Steam Train are sets for children aged 8 and up and 7 and up."
+            ]
+          },
+          {
+            "h2": "How to read these prices"
+          },
+          {
+            "p": "The recommended price is the one LEGO suggests, as the product page shows it. A shop is free to choose what it charges and often changes prices from one day to the next. All amounts come from our price check of 14 December 2026 at bol.com/be. Always check the current price at the shop before you order. On buildthatset you see the shop prices for each set side by side."
+          }
+        ]
+      }
+    }
+  },
 ];

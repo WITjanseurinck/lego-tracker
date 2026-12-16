@@ -24,6 +24,9 @@ export const SOURCES = {
   JAYS_NOV26: { label: 'Jay\'s Brick Blog: every new LEGO set releasing in November 2026', url: 'https://jaysbrickblog.com/lego-november-2026-sets/' },
   STONEWARS_DISNEY_JAN27: { label: 'Stonewars: LEGO Disney January 2027 new releases', url: 'https://stonewars.com/news/lego-disney-january-2027-new-sets/' },
   BRICKFANATICS_SW_JAN27: { label: 'Brick Fanatics: full LEGO Star Wars January 2027 wave rumours', url: 'https://www.brickfanatics.com/full-lego-star-wars-january-2027-wave-rumours' },
+  STONEWARS_BOTANICALS_JAN27: { label: 'Stonewars: LEGO Botanicals January 2027', url: 'https://stonewars.com/news/lego-11518-lovely-plants-11229-creative-flowers-botanicals-jan-27/' },
+  STONEWARS_FLOWERGARDEN_JAN27: { label: 'Stonewars: 11046 Creative Flower Garden and 40977 Hearts of Love', url: 'https://stonewars.com/news/lego-11046-flower-garden-40977-hearts-love/' },
+  BRICKFANATICS_BOTANICALS_2027: { label: 'Brick Fanatics: LEGO Botanicals 2027 rumours', url: 'https://www.brickfanatics.com/lego-botanicals-2027-rumours-13-new-sets-reported' },
 };
 
 export const ARTICLES: Article[] = [
@@ -4313,6 +4316,223 @@ export const ARTICLES: Article[] = [
           },
           {
             "p": "The recommended price is the one LEGO suggests, as the product page shows it. A shop is free to choose what it charges and often changes prices from one day to the next. All amounts come from our price check of 14 December 2026 at bol.com/be. Always check the current price at the shop before you order. On buildthatset you see the shop prices for each set side by side."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "new-sets-botanicals-january-2027",
+    "published": "2026-12-16T08:05:00.000Z",
+    "updated": "2026-12-16T08:05:00.000Z",
+    "text": {
+      "nl": {
+        "slug": "nieuwe-lego-botanicals-sets-januari-2027",
+        "title": "Nieuwe LEGO Botanicals van januari 2027: Boeket pioenrozen, Kersenbloesemtakken en Lovely Plants",
+        "summary": "Nieuwe bloemensets van januari 2027 volgens Stonewars, en drie Botanicals die al bij bol staan met prijs (prijzen van 16 december).",
+        "body": [
+          {
+            "p": "In januari 2027 komt er een nieuwe reeks bloemen- en plantensets van LEGO. Stonewars toont ze met Europese adviesprijzen en noemt 1 januari 2027 voor een deel ervan. Brick Fanatics beschreef dezelfde reeks eerder als geruchten, afkomstig van een Instagram-account met uitgelekte sets. Hou er dus rekening mee dat data en aantallen nog kunnen wijzigen. Drie van de sets staan al in onze prijslijst, de rest niet. Daarbij noemen we geen bolprijs of leverstatus."
+          },
+          {
+            "h2": "Op 1 januari 2027"
+          },
+          {
+            "ul": [
+              "Lovely Plants (11518): 274 onderdelen, vanaf 9 jaar, € 19,99.",
+              "Creative Flowers (11229): 117 onderdelen, vanaf 4 jaar, € 14,99.",
+              "Creative Flower Garden with Animals (11046, LEGO Classic): 333 onderdelen, € 24,99.",
+              "Hearts of Love (40977, versiering voor Valentijn): 158 onderdelen, € 12,99."
+            ]
+          },
+          {
+            "p": "De namen zijn de Engelse titels van de bron. Nederlandse titels van LEGO kunnen anders luiden."
+          },
+          {
+            "h2": "Later in januari en in het voorjaar"
+          },
+          {
+            "p": "Stonewars noemt voor januari ook zes kleine bloemetjes van € 4,99 elk: Buttercup (11532), Malva (11533), Bluebell (11534), Sweet Pea (11535), Nasturtium (11536) en Chicory Flowers (11537), met 56 tot 78 onderdelen. Wild Orchid (11519, 606 onderdelen, € 59,99) staat bij Stonewars op januari, terwijl Brick Fanatics maart noemt. Perfectly Pastel Flower Bouquet (11522) komt in februari. In maart volgen volgens Stonewars Wisteria Bonsai Tree (11521, 774 onderdelen, € 59,99) en Modern Ikebana Flower Arrangement (11529, 644 onderdelen, € 49,99). Voor die twee ontbreken nog een winkellink en een echte afbeelding."
+          },
+          {
+            "h2": "Drie Botanicals staan al bij bol"
+          },
+          {
+            "p": "Drie sets uit deze reeks vind je al in onze lijst. Ze worden door bol zelf verkocht en zijn voor volwassenen (vanaf 18 jaar). Stonewars noemt voor alle drie het bedrag dat je hieronder als adviesprijs ziet."
+          },
+          {
+            "ul": [
+              "Boeket pioenrozen (11515): 633 onderdelen, € 52,99 bij bol. Adviesprijs volgens Stonewars: € 59,99. Gratis verzending.",
+              "Pastelkleurig bloemenboeket (11522): 650 onderdelen, € 52,99 bij bol, bij een adviesprijs van € 59,99. Gratis verzending.",
+              "Kersenbloesemtakken (11516): 405 onderdelen, € 24,99 bij bol, adviesprijs volgens Stonewars € 29,99. Met € 2,99 verzending kom je op € 27,98, want bol levert pas gratis vanaf € 25."
+            ]
+          },
+          {
+            "p": "Dit zijn de prijzen van de controle van 16 december 2026. Of een set al meteen leverbaar is of dat je vooruit bestelt, zie je bij bol zelf."
+          },
+          {
+            "h2": "Wat dit voor jou betekent"
+          },
+          {
+            "p": "Wie een bloemenset wil geven voor Valentijn of voor het voorjaar, kan nu al kijken wat bol vraagt. De overige sets uit deze reeks staan nog niet in onze lijst. Zodra dat zo is, zie je de prijs van bol op de setpagina met de datum van de controle. Kijk de actuele prijs altijd na bij de winkel voor je bestelt."
+          },
+          {
+            "h2": "Bronnen"
+          },
+          {
+            "src": [
+              {
+                "label": "Stonewars: LEGO Botanicals 11518 Lovely Plants, 11229 Creative Flowers and more, January 2027",
+                "url": "https://stonewars.com/news/lego-11518-lovely-plants-11229-creative-flowers-botanicals-jan-27/"
+              },
+              {
+                "label": "Stonewars: LEGO 11046 Creative Flower Garden with Animals and 40977 Hearts of Love",
+                "url": "https://stonewars.com/news/lego-11046-flower-garden-40977-hearts-love/"
+              },
+              {
+                "label": "Brick Fanatics: LEGO Botanicals 2027 rumours, 13 new sets reported",
+                "url": "https://www.brickfanatics.com/lego-botanicals-2027-rumours-13-new-sets-reported"
+              }
+            ]
+          }
+        ]
+      },
+      "fr": {
+        "slug": "nouveaux-sets-lego-botanicals-janvier-2027",
+        "title": "Nouveaux LEGO Botanicals de janvier 2027 : Bouquet de pivoines, Branches de cerisier et Lovely Plants",
+        "summary": "Les nouveaux sets de fleurs de janvier 2027 selon Stonewars, et trois Botanicals déjà chez bol avec leur prix (prix du 16 décembre).",
+        "body": [
+          {
+            "p": "En janvier 2027, LEGO sort une nouvelle série de sets de fleurs et de plantes. Stonewars les présente avec les prix conseillés européens et indique le 1er janvier 2027 pour une partie d’entre eux. Brick Fanatics avait décrit la même série comme une rumeur venue d’une fuite sur Instagram. Dates et nombres de pièces peuvent donc encore changer. Trois des sets figurent déjà dans notre liste de prix, les autres non. Pour ceux-là, nous n’indiquons ni prix bol ni disponibilité."
+          },
+          {
+            "h2": "Le 1er janvier 2027"
+          },
+          {
+            "ul": [
+              "Lovely Plants (11518) : 274 pièces, dès 9 ans, 19,99 €.",
+              "Creative Flowers (11229) : 117 pièces, dès 4 ans, 14,99 €.",
+              "Creative Flower Garden with Animals (11046, LEGO Classic) : 333 pièces, 24,99 €.",
+              "Hearts of Love (40977, décoration pour la Saint-Valentin) : 158 pièces, 12,99 €."
+            ]
+          },
+          {
+            "p": "Les noms sont les titres anglais de la source. Les titres français officiels de LEGO peuvent différer."
+          },
+          {
+            "h2": "Plus tard en janvier et au printemps"
+          },
+          {
+            "p": "Pour janvier, Stonewars cite aussi six petites fleurs à 4,99 € pièce : Buttercup (11532), Malva (11533), Bluebell (11534), Sweet Pea (11535), Nasturtium (11536) et Chicory Flowers (11537), de 56 à 78 pièces. Wild Orchid (11519, 606 pièces, 59,99 €) figure en janvier chez Stonewars, alors que Brick Fanatics parle de mars. Le Perfectly Pastel Flower Bouquet (11522) arrive en février. En mars suivent selon Stonewars Wisteria Bonsai Tree (11521, 774 pièces, 59,99 €) et Modern Ikebana Flower Arrangement (11529, 644 pièces, 49,99 €). Pour ces deux-là, le lien vers la boutique et une vraie image manquent encore."
+          },
+          {
+            "h2": "Trois Botanicals sont déjà chez bol"
+          },
+          {
+            "p": "Trois sets de cette série figurent déjà dans notre liste. Ils sont vendus par bol même et destinés aux adultes (dès 18 ans). Stonewars cite pour les trois le montant que vous voyez ci-dessous comme prix conseillé."
+          },
+          {
+            "ul": [
+              "Bouquet de pivoines (11515) : 633 pièces, 52,99 € chez bol. Prix conseillé selon Stonewars : 59,99 €. Livraison gratuite.",
+              "Bouquet de fleurs pastel (11522) : 650 pièces, 52,99 € chez bol, pour un prix conseillé de 59,99 €. Livraison gratuite.",
+              "Branches de cerisier en fleurs (11516) : 405 pièces, 24,99 € chez bol, prix conseillé selon Stonewars 29,99 €. Avec 2,99 € de livraison, vous arrivez à 27,98 €, car bol livre gratuitement seulement à partir de 25 €."
+            ]
+          },
+          {
+            "p": "Ce sont les prix du relevé du 16 décembre 2026. Pour savoir si un set est livrable tout de suite ou à précommander, consultez bol directement."
+          },
+          {
+            "h2": "Ce que cela change pour vous"
+          },
+          {
+            "p": "Si vous cherchez un set de fleurs pour la Saint-Valentin ou le printemps, vous pouvez déjà voir ce que demande bol. Les autres sets de cette série ne figurent pas encore dans notre liste. Dès que ce sera le cas, vous verrez le prix de bol sur la page du set avec la date du relevé. Vérifiez toujours le prix actuel en boutique avant de commander."
+          },
+          {
+            "h2": "Sources"
+          },
+          {
+            "src": [
+              {
+                "label": "Stonewars: LEGO Botanicals 11518 Lovely Plants, 11229 Creative Flowers and more, January 2027",
+                "url": "https://stonewars.com/news/lego-11518-lovely-plants-11229-creative-flowers-botanicals-jan-27/"
+              },
+              {
+                "label": "Stonewars: LEGO 11046 Creative Flower Garden with Animals and 40977 Hearts of Love",
+                "url": "https://stonewars.com/news/lego-11046-flower-garden-40977-hearts-love/"
+              },
+              {
+                "label": "Brick Fanatics: LEGO Botanicals 2027 rumours, 13 new sets reported",
+                "url": "https://www.brickfanatics.com/lego-botanicals-2027-rumours-13-new-sets-reported"
+              }
+            ]
+          }
+        ]
+      },
+      "en": {
+        "slug": "new-lego-botanicals-january-2027",
+        "title": "New LEGO Botanicals for January 2027: Peony Bouquet, Cherry Blossom Branches and Lovely Plants",
+        "summary": "New flower sets for January 2027 according to Stonewars, and three Botanicals already at bol with a price (prices from 16 December).",
+        "body": [
+          {
+            "p": "In January 2027 LEGO brings a new run of flower and plant sets. Stonewars shows them with European recommended prices and gives 1 January 2027 for some of them. Brick Fanatics earlier described the same run as rumours from a leaker on Instagram. So dates and piece counts may still change. Three of the sets are already in our price list, the rest are not. For those we give no bol price or availability."
+          },
+          {
+            "h2": "On 1 January 2027"
+          },
+          {
+            "ul": [
+              "Lovely Plants (11518): 274 pieces, ages 9 and up, €19.99.",
+              "Creative Flowers (11229): 117 pieces, ages 4 and up, €14.99.",
+              "Creative Flower Garden with Animals (11046, LEGO Classic): 333 pieces, €24.99.",
+              "Hearts of Love (40977, Valentine's decoration): 158 pieces, €12.99."
+            ]
+          },
+          {
+            "h2": "Later in January and in spring"
+          },
+          {
+            "p": "For January, Stonewars also lists six small flowers at €4.99 each: Buttercup (11532), Malva (11533), Bluebell (11534), Sweet Pea (11535), Nasturtium (11536) and Chicory Flowers (11537), with 56 to 78 pieces. Wild Orchid (11519, 606 pieces, €59.99) is in January at Stonewars, while Brick Fanatics says March. Perfectly Pastel Flower Bouquet (11522) follows in February. In March come, according to Stonewars, Wisteria Bonsai Tree (11521, 774 pieces, €59.99) and Modern Ikebana Flower Arrangement (11529, 644 pieces, €49.99). For those two, a shop link and a real image are still missing."
+          },
+          {
+            "h2": "Three Botanicals are already at bol"
+          },
+          {
+            "p": "Three sets from this run are already in our list. bol sells them itself and they are meant for adults (ages 18 and up). Stonewars gives the amount you see below as the recommended price for all three."
+          },
+          {
+            "ul": [
+              "Peony Bouquet (11515): 633 pieces, €52.99 at bol. Recommended price according to Stonewars: €59.99. Free shipping.",
+              "Perfectly Pastel Flower Bouquet (11522): 650 pieces, €52.99 at bol, against a recommended price of €59.99. Free shipping.",
+              "Cherry Blossom Branches (11516): 405 pieces, €24.99 at bol, recommended price according to Stonewars €29.99. With €2.99 shipping you come to €27.98, because bol only delivers free from €25."
+            ]
+          },
+          {
+            "p": "These are the prices from the check of 16 December 2026. Whether a set is ready to ship or a pre-order, you see at bol itself."
+          },
+          {
+            "h2": "What this means for you"
+          },
+          {
+            "p": "If you want a flower set for Valentine's Day or for spring, you can already see what bol asks. The other sets in this run are not in our list yet. Once they are, you see the bol price on the set page with the date of the check. Always check the current price at the shop before you order."
+          },
+          {
+            "h2": "Sources"
+          },
+          {
+            "src": [
+              {
+                "label": "Stonewars: LEGO Botanicals 11518 Lovely Plants, 11229 Creative Flowers and more, January 2027",
+                "url": "https://stonewars.com/news/lego-11518-lovely-plants-11229-creative-flowers-botanicals-jan-27/"
+              },
+              {
+                "label": "Stonewars: LEGO 11046 Creative Flower Garden with Animals and 40977 Hearts of Love",
+                "url": "https://stonewars.com/news/lego-11046-flower-garden-40977-hearts-love/"
+              },
+              {
+                "label": "Brick Fanatics: LEGO Botanicals 2027 rumours, 13 new sets reported",
+                "url": "https://www.brickfanatics.com/lego-botanicals-2027-rumours-13-new-sets-reported"
+              }
+            ]
           }
         ]
       }

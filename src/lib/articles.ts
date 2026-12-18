@@ -60,6 +60,7 @@ const HERO_SET: Record<string, string> = {
   'bol-below-rrp-2026-12-07': '76346',
   'new-sets-disney-january-2027': '43296',
   'harry-potter-2026-12-11': '76466',
+  'speed-champions-2026-12-18': '77263',
   'bol-below-rrp-2026-12-14': '76471',
   'new-sets-botanicals-january-2027': '11515',
 };

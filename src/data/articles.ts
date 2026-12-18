@@ -4538,4 +4538,149 @@ export const ARTICLES: Article[] = [
       }
     }
   },
+  {
+    "id": "speed-champions-2026-12-18",
+    "published": "2026-12-18T08:02:55.000Z",
+    "updated": "2026-12-18T08:02:55.000Z",
+    "text": {
+      "nl": {
+        "slug": "lego-speed-champions-bij-bol-prijs-per-steen-18-december",
+        "title": "LEGO Speed Champions bij bol: vijf sets van € 20,00 tot € 38,99 met prijs per steen",
+        "summary": "Vijf LEGO Speed Champions-sets bij bol.com/be van € 20,00 tot € 38,99, met stenen, leeftijd en prijs per steen. Prijzen van 18 december 2026.",
+        "body": [
+          {
+            "p": "Een autootje om zelf te bouwen past in bijna elke kerstkous of onder elke boom. Daarom zetten we vijf LEGO Speed Champions-sets op een rij, van de laagste naar de hoogste prijs, met de leeftijd die LEGO erbij vermeldt. Bol.com/be verkoopt ze alle vijf zelf en ze staan op voorraad. De prijs per steen is de setprijs gedeeld door het aantal stenen, zonder verzending."
+          },
+          {
+            "h2": "BMW M3 (77263): ongeveer € 0,06 per steen"
+          },
+          {
+            "p": "Een set van 358 stenen, vanaf 9 jaar. Hij kost € 20,00 bij bol, adviesprijs € 27,99. Dat is € 7,99 lager, ongeveer 29 procent."
+          },
+          {
+            "h2": "Porsche 911 GT3 RS (77239): ongeveer € 0,06 per steen"
+          },
+          {
+            "p": "Een set van 348 stenen, vanaf 9 jaar. Hij kost € 20,24 bij bol, adviesprijs € 26,99. Dat is € 6,75 lager, ongeveer 25 procent."
+          },
+          {
+            "h2": "Ken Blocks 1965 Ford Mustang Hoonicorn (77262): ongeveer € 0,06 per steen"
+          },
+          {
+            "p": "Een set van 345 stenen, vanaf 9 jaar. Hij kost € 20,99 bij bol, adviesprijs € 27,99. Dat is € 7,00 lager, ongeveer 25 procent."
+          },
+          {
+            "h2": "Lamborghini Revuelto en Huracán STO (77238): ongeveer € 0,06 per steen"
+          },
+          {
+            "p": "Een set van 607 stenen, vanaf 10 jaar. Hij kost € 36,95 bij bol, adviesprijs € 49,99. Dat is € 13,04 lager, ongeveer 26 procent."
+          },
+          {
+            "h2": "Jaguar Project 7 en Land Rover Defender (77264): ongeveer € 0,05 per steen"
+          },
+          {
+            "p": "Een set van 740 stenen, vanaf 10 jaar. Hij kost € 38,99 bij bol, adviesprijs € 54,99. Dat is € 16,00 lager, ongeveer 29 procent."
+          },
+          {
+            "h2": "Zo lees je deze prijzen"
+          },
+          {
+            "p": "De eerste drie sets staan onder € 25. Daar komt bij bol € 2,99 verzending bij. Vanaf € 25 is de verzending gratis. We vergelijken met de adviesprijs die bol bij de set toont. Prijzen veranderen vaak, soms binnen een dag. Alle bedragen komen uit onze prijscontrole van 18 december 2026 bij bol.com/be. Kijk de actuele prijs altijd na bij de winkel voor je bestelt."
+          }
+        ]
+      },
+      "fr": {
+        "slug": "sets-lego-speed-champions-chez-bol-prix-par-brique-18-decembre",
+        "title": "LEGO Speed Champions chez bol : cinq sets de 20,00 € à 38,99 € avec prix par brique",
+        "summary": "Cinq sets LEGO Speed Champions chez bol.com/be de 20,00 € à 38,99 €, avec briques, âge et prix par brique. Prix du contrôle du 18 décembre 2026.",
+        "body": [
+          {
+            "p": "Une petite voiture à construire soi-même trouve sa place dans presque toutes les chaussettes de Noël et sous chaque sapin. Nous avons donc mis cinq sets LEGO Speed Champions côte à côte, du prix le plus bas au plus élevé, avec l’âge indiqué par LEGO. Bol.com/be les vend tous les cinq lui-même et ils sont en stock. Le prix par brique est le prix du set divisé par le nombre de briques, sans livraison."
+          },
+          {
+            "h2": "BMW M3 (77263) : environ 0,06 € par brique"
+          },
+          {
+            "p": "Un set de 358 briques, dès 9 ans. Il coûte 20,00 € chez bol, prix conseillé 27,99 €. Soit 7,99 € de moins, environ 29 %."
+          },
+          {
+            "h2": "Porsche 911 GT3 RS (77239) : environ 0,06 € par brique"
+          },
+          {
+            "p": "Un set de 348 briques, dès 9 ans. Il coûte 20,24 € chez bol, prix conseillé 26,99 €. Soit 6,75 € de moins, environ 25 %."
+          },
+          {
+            "h2": "Ford Mustang Hoonicorn 1965 de Ken Block (77262) : environ 0,06 € par brique"
+          },
+          {
+            "p": "Un set de 345 briques, dès 9 ans. Il coûte 20,99 € chez bol, prix conseillé 27,99 €. Soit 7,00 € de moins, environ 25 %."
+          },
+          {
+            "h2": "Lamborghini Revuelto et Huracán STO (77238) : environ 0,06 € par brique"
+          },
+          {
+            "p": "Un set de 607 briques, dès 10 ans. Il coûte 36,95 € chez bol, prix conseillé 49,99 €. Soit 13,04 € de moins, environ 26 %."
+          },
+          {
+            "h2": "Jaguar Project 7 et Land Rover Defender (77264) : environ 0,05 € par brique"
+          },
+          {
+            "p": "Un set de 740 briques, dès 10 ans. Il coûte 38,99 € chez bol, prix conseillé 54,99 €. Soit 16,00 € de moins, environ 29 %."
+          },
+          {
+            "h2": "Comment lire ces prix"
+          },
+          {
+            "p": "Les trois premiers sets coûtent moins de 25 €. Chez bol, 2,99 € de livraison s’y ajoutent. Dès 25 €, la livraison est gratuite. Nous comparons avec le prix conseillé que bol affiche pour le set. Les prix changent souvent, parfois en une journée. Tous les montants proviennent de notre contrôle du 18 décembre 2026 chez bol.com/be. Vérifiez toujours le prix actuel en magasin avant de commander."
+          }
+        ]
+      },
+      "en": {
+        "slug": "lego-speed-champions-at-bol-price-per-piece-18-december",
+        "title": "LEGO Speed Champions at bol: five sets from €20.00 to €38.99 with price per piece",
+        "summary": "Five LEGO Speed Champions sets at bol.com/be from €20.00 to €38.99, with pieces, age and price per piece. Prices from the check of 18 December 2026.",
+        "body": [
+          {
+            "p": "A car you build yourself fits in almost any stocking and under any tree. So here are five LEGO Speed Champions sets side by side, from the lowest to the highest price, with the age LEGO lists. Bol.com/be sells all five itself and they are in stock. The price per piece is the set price divided by the number of pieces, without shipping."
+          },
+          {
+            "h2": "BMW M3 (77263): about €0.06 per piece"
+          },
+          {
+            "p": "A set of 358 pieces, ages 9 and up. It costs €20.00 at bol, recommended price €27.99. That is €7.99 lower, about 29 percent."
+          },
+          {
+            "h2": "Porsche 911 GT3 RS (77239): about €0.06 per piece"
+          },
+          {
+            "p": "A set of 348 pieces, ages 9 and up. It costs €20.24 at bol, recommended price €26.99. That is €6.75 lower, about 25 percent."
+          },
+          {
+            "h2": "Ken Block’s 1965 Ford Mustang Hoonicorn (77262): about €0.06 per piece"
+          },
+          {
+            "p": "A set of 345 pieces, ages 9 and up. It costs €20.99 at bol, recommended price €27.99. That is €7.00 lower, about 25 percent."
+          },
+          {
+            "h2": "Lamborghini Revuelto and Huracán STO (77238): about €0.06 per piece"
+          },
+          {
+            "p": "A set of 607 pieces, ages 10 and up. It costs €36.95 at bol, recommended price €49.99. That is €13.04 lower, about 26 percent."
+          },
+          {
+            "h2": "Jaguar Project 7 and Land Rover Defender (77264): about €0.05 per piece"
+          },
+          {
+            "p": "A set of 740 pieces, ages 10 and up. It costs €38.99 at bol, recommended price €54.99. That is €16.00 lower, about 29 percent."
+          },
+          {
+            "h2": "How to read these prices"
+          },
+          {
+            "p": "The first three sets cost under €25. Bol adds €2.99 shipping to those. From €25, shipping is free. We compare with the recommended price that bol shows for the set. Prices change often, sometimes within a day. All amounts come from our price check of 18 December 2026 at bol.com/be. Always check the current price in the shop before you order."
+          }
+        ]
+      }
+    }
+  },
 ];

@@ -4486,5 +4486,1049 @@
   "fr": "Dragon Ball : Shenron et Goku",
   "en": "Dragon Ball: Shenron & Goku",
   "slug": "dragon-ball-shenron-goku"
+ },
+ "10460": {
+  "nl": "Groene bouwplaat",
+  "fr": "Plaque de construction verte",
+  "en": "Green Building Plate",
+  "slug": "green-building-plate"
+ },
+ "11023": {
+  "nl": "Groene bouwplaat",
+  "fr": "La plaque de construction verte",
+  "en": "Green Baseplate",
+  "slug": "green-baseplate"
+ },
+ "11024": {
+  "nl": "Grijze bouwplaat",
+  "fr": "La plaque de construction grise",
+  "en": "Gray Baseplate",
+  "slug": "gray-baseplate"
+ },
+ "11026": {
+  "nl": "Witte bouwplaat",
+  "fr": "La plaque de construction blanche",
+  "en": "White Baseplate",
+  "slug": "white-baseplate"
+ },
+ "11046": {
+  "nl": "Creatieve bloementuin met dieren",
+  "fr": "Le jardin fleuri créatif avec des animaux",
+  "en": "Creative Flower Garden with Animals",
+  "slug": "creative-flower-garden-with-animals"
+ },
+ "11088": {
+  "nl": "Prinses Belle in het betoverde kasteel",
+  "fr": "La princesse Belle et le château enchanté",
+  "en": "Princess Belle in the Enchanted Castle",
+  "slug": "princess-belle-in-the-enchanted-castle"
+ },
+ "11091": {
+  "nl": "Jonge boerderijdieren verzorgen",
+  "fr": "La ferme des bébés animaux",
+  "en": "Baby Farm Animal Nursery",
+  "slug": "baby-farm-animal-nursery"
+ },
+ "11092": {
+  "nl": "Brandweerkazerne en brandweertruck met ladder",
+  "fr": "La caserne des pompiers et le camion à échelle",
+  "en": "Fire Station and Fire Truck with Ladder",
+  "slug": "fire-station-and-fire-truck-with-ladder"
+ },
+ "11093": {
+  "nl": "F1® en LEGO® Racing F1 ACADEMY™ racewagens",
+  "fr": "Voitures de course F1® et LEGO® Racing F1 ACADEMY™",
+  "en": "F1® & LEGO® Racing F1 ACADEMY™ Race Cars",
+  "slug": "f1-lego-racing-f1-academy-race-cars"
+ },
+ "11094": {
+  "nl": "Boerderijdieren in de schuur met tractor",
+  "fr": "La grange, le tracteur et les animaux de la ferme",
+  "en": "Farm Animals at the Barn with Tractor",
+  "slug": "farm-animals-at-the-barn-with-tractor"
+ },
+ "11096": {
+  "nl": "3-in-1 wilde dieren met hun jongen",
+  "fr": "Set 3-en-1 : les animaux sauvages et leurs petits",
+  "en": "3 in 1 Wild Animals with Babies",
+  "slug": "3-in-1-wild-animals-with-babies"
+ },
+ "11098": {
+  "nl": "Hopsy stapel- en teltoren",
+  "fr": "Compter et empiler avec Hopsy",
+  "en": "Hopsy Stacking & Counting Tower",
+  "slug": "hopsy-stacking-counting-tower"
+ },
+ "11100": {
+  "nl": "Pret in bad: dieren in drijvende ringen",
+  "fr": "Jouet de bain : les animaux flottants",
+  "en": "Bath Time Fun: Animals in Floating Rings",
+  "slug": "bath-time-fun-animals-in-floating-rings"
+ },
+ "11102": {
+  "nl": "Vliegveld: voor het eerst met het vliegtuig",
+  "fr": "L’aéroport : premier voyage en avion",
+  "en": "Airport: First Time Flying on an Airplane",
+  "slug": "airport-first-time-flying-on-an-airplane"
+ },
+ "11222": {
+  "nl": "Spidey monstertruck vs. Green Goblin",
+  "fr": "Le monster truck de Spidey contre le Bouffon vert",
+  "en": "Spidey Monster Truck vs. Green Goblin",
+  "slug": "spidey-monster-truck-vs-green-goblin"
+ },
+ "11223": {
+  "nl": "Spidey helikopter, Hulk en Electro's auto",
+  "fr": "L’hélicoptère de Spidey, Hulk et la voiture d’Electro",
+  "en": "Spidey Helicopter, Hulk & Electro's Car",
+  "slug": "spidey-helicopter-hulk-electros-car"
+ },
+ "11227": {
+  "nl": "Gabby's poppenhuis en Doozie's hondenhuis",
+  "fr": "La maison magique de Gabby et la niche enchantée de Doozie",
+  "en": "Gabby's Dollhouse and Doozie's Doghouse",
+  "slug": "gabbys-dollhouse-and-doozies-doghouse"
+ },
+ "11229": {
+  "nl": "Creatieve bloemen",
+  "fr": "Les fleurs créatives",
+  "en": "Creative Flowers",
+  "slug": "creative-flowers"
+ },
+ "11391": {
+  "nl": "Klokkentoren",
+  "fr": "La tour de l’horloge",
+  "en": "Clock Tower",
+  "slug": "clock-tower"
+ },
+ "11392": {
+  "nl": "Dune: Shai-Hulud – Zandworm van Arrakis",
+  "fr": "Dune : Shai-Hulud, le ver des sables d’Arrakis",
+  "en": "Dune: Shai-Hulud - Sandworm of Arrakis",
+  "slug": "dune-shai-hulud-sandworm-of-arrakis"
+ },
+ "11394": {
+  "nl": "Franse buldog puppy",
+  "fr": "Le chiot Bouledogue français",
+  "en": "French Bulldog Puppy",
+  "slug": "french-bulldog-puppy"
+ },
+ "11518": {
+  "nl": "Lieve plantjes",
+  "fr": "Plantes adorables",
+  "en": "Lovely Plants",
+  "slug": "lovely-plants"
+ },
+ "11519": {
+  "nl": "Wilde orchidee",
+  "fr": "L’orchidée sauvage",
+  "en": "Wild Orchid",
+  "slug": "wild-orchid"
+ },
+ "11532": {
+  "nl": "Boterbloemen",
+  "fr": "Boutons d'or",
+  "en": "Buttercup Flowers",
+  "slug": "buttercup-flowers"
+ },
+ "11533": {
+  "nl": "Kaasjeskruid",
+  "fr": "Fleurs de mauve",
+  "en": "Malva Flowers",
+  "slug": "malva-flowers"
+ },
+ "11534": {
+  "nl": "Wilde hyacinten",
+  "fr": "Jacinthes des bois",
+  "en": "Bluebell Flowers",
+  "slug": "bluebell-flowers"
+ },
+ "11535": {
+  "nl": "Pronkerwt-bloemen",
+  "fr": "Pois de senteur",
+  "en": "Sweet Pea Flowers",
+  "slug": "sweet-pea-flowers"
+ },
+ "11536": {
+  "nl": "Oost-Indische kersenbloemen",
+  "fr": "Capucines",
+  "en": "Nasturtium Flowers",
+  "slug": "nasturtium-flowers"
+ },
+ "11537": {
+  "nl": "Cichoreibloemen",
+  "fr": "Fleurs de chicorée",
+  "en": "Chicory Flowers",
+  "slug": "chicory-flowers"
+ },
+ "21375": {
+  "nl": "Godzilla",
+  "fr": "Godzilla",
+  "en": "Godzilla",
+  "slug": "godzilla"
+ },
+ "21599": {
+  "nl": "De aanval in het bos",
+  "fr": "L’attaque dans la forêt",
+  "en": "The Forest Attack",
+  "slug": "the-forest-attack"
+ },
+ "21600": {
+  "nl": "De skeletaanval op het junglefort",
+  "fr": "L’attaque des squelettes au fort de la jungle",
+  "en": "The Jungle Fort Skeleton Attack",
+  "slug": "the-jungle-fort-skeleton-attack"
+ },
+ "21601": {
+  "nl": "Het babywolfhuis",
+  "fr": "La maison bébé loup",
+  "en": "The Baby Wolf House",
+  "slug": "the-baby-wolf-house"
+ },
+ "21602": {
+  "nl": "De Blaze gevechtsarena",
+  "fr": "L’arène de combat Blaze",
+  "en": "The Blaze Battle Arena",
+  "slug": "the-blaze-battle-arena"
+ },
+ "21603": {
+  "nl": "De grotexpeditie in de mijnschacht",
+  "fr": "L'expédition dans la mine",
+  "en": "The Mineshaft Cave Expedition",
+  "slug": "the-mineshaft-cave-expedition"
+ },
+ "21604": {
+  "nl": "Het varken",
+  "fr": "Le Cochon",
+  "en": "The Pig",
+  "slug": "the-pig"
+ },
+ "21605": {
+  "nl": "Het Nether-fort",
+  "fr": "La forteresse du Nether",
+  "en": "The Nether Fortress",
+  "slug": "the-nether-fortress"
+ },
+ "21606": {
+  "nl": "Het kasteelsteekspel",
+  "fr": "La joute au château",
+  "en": "The Castle Joust",
+  "slug": "the-castle-joust"
+ },
+ "31222": {
+  "nl": "Vincent van Gogh – Amandelbloesem",
+  "fr": "Vincent van Gogh – Amandier en fleurs",
+  "en": "Vincent van Gogh – Almond Blossom",
+  "slug": "vincent-van-gogh-almond-blossom"
+ },
+ "31395": {
+  "nl": "Schattige dieren: babypinguïns",
+  "fr": "Les adorables animaux : les bébés manchots",
+  "en": "Cute Animals: Baby Penguins",
+  "slug": "cute-animals-baby-penguins"
+ },
+ "31396": {
+  "nl": "Magische zeemeermin",
+  "fr": "La sirène magique",
+  "en": "Magical Mermaid",
+  "slug": "magical-mermaid"
+ },
+ "31397": {
+  "nl": "Bentobox in kawaii-stijl",
+  "fr": "La boîte à bento kawaii",
+  "en": "Kawaii Style Bento Box",
+  "slug": "kawaii-style-bento-box"
+ },
+ "31398": {
+  "nl": "Mecha superrobot",
+  "fr": "Le super robot mecha",
+  "en": "Mecha Super Robot",
+  "slug": "mecha-super-robot"
+ },
+ "31399": {
+  "nl": "Micro cyberruimteschip",
+  "fr": "Le cyber-vaisseau spatial",
+  "en": "Micro Cyber Spaceship",
+  "slug": "micro-cyber-spaceship"
+ },
+ "31400": {
+  "nl": "Schattige dieren: speels konijntje",
+  "fr": "Les adorables animaux : le lapin joueur",
+  "en": "Cute Animals: Playful Bunny",
+  "slug": "cute-animals-playful-bunny"
+ },
+ "31401": {
+  "nl": "Wilde dieren: tropische ara",
+  "fr": "Animaux sauvages : L’ara tropical",
+  "en": "Wild Animals: Tropical Macaw Parrot",
+  "slug": "wild-animals-tropical-macaw-parrot"
+ },
+ "31403": {
+  "nl": "Coole skateboardkunst",
+  "fr": "Le skateboard coloré",
+  "en": "Cool Skateboard Deck Art",
+  "slug": "cool-skateboard-deck-art"
+ },
+ "31404": {
+  "nl": "Muziekdecoratie: sierlijke roze gitaar",
+  "fr": "Décoration musicale : la jolie guitare rose",
+  "en": "Music Decor: Beautiful Pink Guitar",
+  "slug": "music-decor-beautiful-pink-guitar"
+ },
+ "31411": {
+  "nl": "Prachtige vlinders met bloem",
+  "fr": "La fleur et les jolis papillons",
+  "en": "Beautiful Butterflies with a Flower",
+  "slug": "beautiful-butterflies-with-a-flower"
+ },
+ "34101": {
+  "nl": "Melodii – Muzikale eenhoorn",
+  "fr": "Melodii, la licorne mélomane",
+  "en": "Melodii - Music Unicorn",
+  "slug": "melodii-music-unicorn"
+ },
+ "34102": {
+  "nl": "Sunnii – Bloemetjeskonijn",
+  "fr": "Sunnii, le lapin jardinier",
+  "en": "Sunnii – Flower Bunny",
+  "slug": "sunnii-flower-bunny"
+ },
+ "34103": {
+  "nl": "Charlii – Trendy kat",
+  "fr": "Charlii, le chat à la mode",
+  "en": "Charlii – Trendy Cat",
+  "slug": "charlii-trendy-cat"
+ },
+ "34104": {
+  "nl": "Swiftii – Avontuurlijke puppy",
+  "fr": "Swiftii, le chiot casse-cou",
+  "en": "Swiftii - Adventure Puppy",
+  "slug": "swiftii-adventure-puppy"
+ },
+ "34105": {
+  "nl": "Yummii – Picknickpanda",
+  "fr": "Yummii, le panda gourmand",
+  "en": "Yummii - Picnic Panda",
+  "slug": "yummii-picnic-panda"
+ },
+ "34106": {
+  "nl": "Spriinkles – Verjaardagsolifantje",
+  "fr": "Spriinkles, l’éléphant roi de l'anniversaire",
+  "en": "Spriinkles - Birthday Party Elephant",
+  "slug": "spriinkles-birthday-party-elephant"
+ },
+ "40976": {
+  "nl": "Leeuw van voorspoed",
+  "fr": "Le lion de la prospérité",
+  "en": "Prosperity Lion",
+  "slug": "prosperity-lion"
+ },
+ "40977": {
+  "nl": "Liefdeshartjes",
+  "fr": "Les cœurs d’amour",
+  "en": "Hearts of Love",
+  "slug": "hearts-of-love"
+ },
+ "40992": {
+  "nl": "Harry, Draco en Hagrid™ figuren",
+  "fr": "Figurines de Harry, Drago et Hagrid™",
+  "en": "Harry, Draco and Hagrid™ Figures",
+  "slug": "harry-draco-and-hagrid-figures"
+ },
+ "40993": {
+  "nl": "Hula Stitch en Experiment 626",
+  "fr": "Stitch hula et Expérience 626",
+  "en": "Hula Stitch & Experiment 626",
+  "slug": "hula-stitch-experiment-626"
+ },
+ "40994": {
+  "nl": "Batman™ figuren 10-jarig jubileum",
+  "fr": "Figurines de Batman™ 10e anniversaire",
+  "en": "Batman™ Figures 10th Anniversary",
+  "slug": "batman-figures-10th-anniversary"
+ },
+ "40995": {
+  "nl": "The Lord of the Rings™: figuren van helden en schurken",
+  "fr": "Le Seigneur des Anneaux : figurines de héros et de méchants",
+  "en": "The Lord of the Rings™: Heroes & Villains Figures",
+  "slug": "the-lord-of-the-rings-heroes-villains-figures"
+ },
+ "42243": {
+  "nl": "Machtige Machines serie 2",
+  "fr": "Machines puissantes Série 2",
+  "en": "Mighty Machines Series 2",
+  "slug": "mighty-machines-series-2"
+ },
+ "42244": {
+  "nl": "Zandbuggy",
+  "fr": "Le buggy des dunes",
+  "en": "Dune Buggy",
+  "slug": "dune-buggy"
+ },
+ "42245": {
+  "nl": "Blauwe helikopter",
+  "fr": "L'hélicoptère bleu",
+  "en": "Blue Helicopter",
+  "slug": "blue-helicopter"
+ },
+ "42246": {
+  "nl": "Monster Jam™ Classroom Crusher™ pull-back",
+  "fr": "Monster Jam™ Classroom Crusher™ à rétrofriction",
+  "en": "Monster Jam™ Classroom Crusher™ Pull-Back",
+  "slug": "monster-jam-classroom-crusher-pull-back"
+ },
+ "42247": {
+  "nl": "Monster Jam™ DinoSPIKE™ pull-back",
+  "fr": "Monster Jam™ DinoSPIKE™ à rétrofriction",
+  "en": "Monster Jam™ DinoSPIKE™ Pull-Back",
+  "slug": "monster-jam-dinospike-pull-back"
+ },
+ "42248": {
+  "nl": "Ferrari F80 auto",
+  "fr": "Voiture Ferrari F80",
+  "en": "Ferrari F80 Car",
+  "slug": "ferrari-f80-car"
+ },
+ "42249": {
+  "nl": "Monster Jam™ Grave Digger™ wheelie",
+  "fr": "Le wheelie du Monster Jam™ Grave Digger™",
+  "en": "Monster Jam™ Grave Digger™ Wheelie",
+  "slug": "monster-jam-grave-digger-wheelie"
+ },
+ "42250": {
+  "nl": "BMW M 1000 RR motor",
+  "fr": "Moto BMW M 1000 RR",
+  "en": "BMW M 1000 RR Motorcycle",
+  "slug": "bmw-m-1000-rr-motorcycle"
+ },
+ "42254": {
+  "nl": "Planeten in het zonnestelsel in beweging",
+  "fr": "Planètes du système solaire en orbite",
+  "en": "Solar System Planets in Orbit",
+  "slug": "solar-system-planets-in-orbit"
+ },
+ "42706": {
+  "nl": "Speeltuin voor babypanda's",
+  "fr": "L’aire de jeu des bébés pandas",
+  "en": "Baby Panda Playground",
+  "slug": "baby-panda-playground"
+ },
+ "42708": {
+  "nl": "Lentepicknick met konijntjes",
+  "fr": "Le pique-nique des lapins",
+  "en": "Bunny Spring Picnic",
+  "slug": "bunny-spring-picnic"
+ },
+ "42709": {
+  "nl": "Speel- en verzorgingscentrum voor huisdieren",
+  "fr": "Le centre de soins et de loisirs pour les animaux",
+  "en": "Pet Care & Play Center",
+  "slug": "pet-care-play-center"
+ },
+ "42711": {
+  "nl": "Boetiek met handtassen en accessoires",
+  "fr": "La boutique de sacs et accessoires",
+  "en": "Handbag & Accessories Shop",
+  "slug": "handbag-accessories-shop"
+ },
+ "42712": {
+  "nl": "Hondenmodeshow",
+  "fr": "Le défilé de mode canine",
+  "en": "Dog Fashion Show",
+  "slug": "dog-fashion-show"
+ },
+ "42713": {
+  "nl": "Heerlijke donuttruck",
+  "fr": "Le food-truck de donuts délicieux",
+  "en": "Yummy Donut Truck",
+  "slug": "yummy-donut-truck"
+ },
+ "42714": {
+  "nl": "Feestelijke verjaardagscupcake",
+  "fr": "Le cupcake de fête d’anniversaire",
+  "en": "Birthday Party Cupcake",
+  "slug": "birthday-party-cupcake"
+ },
+ "42715": {
+  "nl": "Heartlake City chocolade- en snoepwinkel",
+  "fr": "La chocolaterie de Heartlake City",
+  "en": "Heartlake City Chocolate & Candy Store",
+  "slug": "heartlake-city-chocolate-candy-store"
+ },
+ "42717": {
+  "nl": "Poppenhuis met familie",
+  "fr": "La maison de poupée familiale",
+  "en": "Family Dollhouse",
+  "slug": "family-dollhouse"
+ },
+ "42718": {
+  "nl": "Feestbus",
+  "fr": "Le bus de la fête de l’amitié",
+  "en": "Friendship Party Bus",
+  "slug": "friendship-party-bus"
+ },
+ "42719": {
+  "nl": "Heartlake City winkelcentrum",
+  "fr": "Le centre commercial de Heartlake City",
+  "en": "Heartlake City Shopping Mall",
+  "slug": "heartlake-city-shopping-mall"
+ },
+ "42726": {
+  "nl": "Pyjamafeestje",
+  "fr": "La soirée pyjama d’anniversaire",
+  "en": "Birthday Pajama Party",
+  "slug": "birthday-pajama-party"
+ },
+ "42728": {
+  "nl": "Heartlake City school voor kunst en design",
+  "fr": "L’école d’art de Heartlake City",
+  "en": "Heartlake City Art & Design School",
+  "slug": "heartlake-city-art-design-school"
+ },
+ "43057": {
+  "nl": "F1® kalender: raceweekends 2027",
+  "fr": "Calendrier des courses de F1® 2027",
+  "en": "F1® Race Week Calendar 2027",
+  "slug": "f1-race-week-calendar-2027"
+ },
+ "43059": {
+  "nl": "Cadillac MAC-26 F1® auto",
+  "fr": "La voiture Cadillac MAC-26 F1®",
+  "en": "Cadillac MAC-26 F1® Car",
+  "slug": "cadillac-mac-26-f1-car"
+ },
+ "43308": {
+  "nl": "Draaiende Elsa en Snowgies",
+  "fr": "Elsa et les Snowgies virevoltants",
+  "en": "Twirling Elsa & Snowgies",
+  "slug": "twirling-elsa-snowgies"
+ },
+ "43309": {
+  "nl": "Draaiende Olaf en Bruni",
+  "fr": "Olaf et Bruni virevoltants",
+  "en": "Twirling Olaf & Bruni",
+  "slug": "twirling-olaf-bruni"
+ },
+ "43310": {
+  "nl": "Aurora's minikasteel",
+  "fr": "Le mini-château d’Aurore",
+  "en": "Aurora's Mini Castle",
+  "slug": "auroras-mini-castle"
+ },
+ "43311": {
+  "nl": "Jasmines minipaleis",
+  "fr": "Le mini-palais de Jasmine",
+  "en": "Jasmine's Mini Palace",
+  "slug": "jasmines-mini-palace"
+ },
+ "43313": {
+  "nl": "Ariëls magische onderwaterpaleis",
+  "fr": "Le palais sous-marin magique d’Ariel",
+  "en": "Ariel's Magical Underwater Palace",
+  "slug": "ariels-magical-underwater-palace"
+ },
+ "43314": {
+  "nl": "Magisch kasteel met katten en honden",
+  "fr": "Le château magique des chats et des chiens",
+  "en": "Cats and Dogs Magical Castle Fun",
+  "slug": "cats-and-dogs-magical-castle-fun"
+ },
+ "43315": {
+  "nl": "Het avontuur van Elsa en de Nokk",
+  "fr": "L’aventure d’Elsa et Nokk",
+  "en": "Elsa and The Nokk's Adventure",
+  "slug": "elsa-and-the-nokks-adventure"
+ },
+ "43324": {
+  "nl": "Lady en de Vagebond",
+  "fr": "La Belle et le Clochard",
+  "en": "Lady and the Tramp",
+  "slug": "lady-and-the-tramp"
+ },
+ "43332": {
+  "nl": "Judy en Nick uit Zootropolis",
+  "fr": "Judy et Nick de Zootopie",
+  "en": "Zootopia's Judy & Nick",
+  "slug": "zootopias-judy-nick"
+ },
+ "43340": {
+  "nl": "Sulley, Mike en Boe",
+  "fr": "Sulli, Bob et Bouh",
+  "en": "Sulley, Mike & Boo",
+  "slug": "sulley-mike-boo"
+ },
+ "60513": {
+  "nl": "Voertuigen – De LEGO® bestelwagen",
+  "fr": "Véhicules – La camionnette LEGO®",
+  "en": "Rides - The LEGO® Van",
+  "slug": "rides-the-lego-van"
+ },
+ "60514": {
+  "nl": "Voertuigen – Recyclingtruck",
+  "fr": "Véhicules – Le camion de recyclage",
+  "en": "Rides - Garbage Recycling Truck",
+  "slug": "rides-garbage-recycling-truck"
+ },
+ "60515": {
+  "nl": "Popcorntuktuk",
+  "fr": "Le tuk tuk à popcorn",
+  "en": "Popcorn Tuk-Tuk",
+  "slug": "popcorn-tuk-tuk"
+ },
+ "60516": {
+  "nl": "Groen stuntvliegtuig",
+  "fr": "Avion de voltige vert",
+  "en": "Green Stunt Plane",
+  "slug": "green-stunt-plane"
+ },
+ "60517": {
+  "nl": "Kiepwagen, bulldozer en betonmixer",
+  "fr": "Camion à benne, bulldozer et bétonnière",
+  "en": "Dump Truck, Bulldozer & Cement Mixer",
+  "slug": "dump-truck-bulldozer-cement-mixer"
+ },
+ "60518": {
+  "nl": "Offroad truck",
+  "fr": "Le camion tout-terrain",
+  "en": "Off-Road Truck",
+  "slug": "off-road-truck"
+ },
+ "60519": {
+  "nl": "IJswagen",
+  "fr": "Le camion de glaces",
+  "en": "Ice Cream Truck",
+  "slug": "ice-cream-truck"
+ },
+ "60520": {
+  "nl": "Panda toeristenbus",
+  "fr": "Le bus touristique Panda",
+  "en": "Panda Tour Bus",
+  "slug": "panda-tour-bus"
+ },
+ "60521": {
+  "nl": "Racewagen vs. speedboot",
+  "fr": "Voiture de course contre le bateau",
+  "en": "Race Car vs. Speed Boat",
+  "slug": "race-car-vs-speed-boat"
+ },
+ "60526": {
+  "nl": "F1® Alpine en Cadillac racewagens",
+  "fr": "Voitures de course F1® Alpine et Cadillac",
+  "en": "F1® Alpine & Cadillac Race Cars",
+  "slug": "f1-alpine-cadillac-race-cars"
+ },
+ "60527": {
+  "nl": "F1® pitmuur met Williams en Aston Martin F1® racewagens",
+  "fr": "Voitures de course F1® Williams et Aston Martin avec un muret des stands",
+  "en": "F1® Pit Wall & Williams & Aston Martin F1® Race Cars",
+  "slug": "f1-pit-wall-williams-aston-martin-f1-race-cars"
+ },
+ "60528": {
+  "nl": "F1® truck met RB22, VCARB en Haas F1® racewagens",
+  "fr": "Camion F1® et les voitures de course F1® RB22, VCARB et Haas",
+  "en": "F1® Truck with RB22, VCARB & Haas F1® Race Cars",
+  "slug": "f1-truck-with-rb22-vcarb-haas-f1-race-cars"
+ },
+ "60530": {
+  "nl": "F1® coureur met Mercedes-AMG racewagen",
+  "fr": "Pilote de F1® et sa voiture de course Mercedes-AMG",
+  "en": "F1® Driver with Mercedes-AMG Race Car",
+  "slug": "f1-driver-with-mercedes-amg-race-car"
+ },
+ "60532": {
+  "nl": "Achtervolging met politieauto",
+  "fr": "Course-poursuite de la voiture de police",
+  "en": "Police Car Chase",
+  "slug": "police-car-chase"
+ },
+ "60533": {
+  "nl": "Politiehelikopter gevangenisuitbraak",
+  "fr": "Évasion de l’hélicoptère de police",
+  "en": "Police Helicopter Prison Break",
+  "slug": "police-helicopter-prison-break"
+ },
+ "60534": {
+  "nl": "Politietruck en undercover politieauto",
+  "fr": "Le camion de police et sa voiture",
+  "en": "Police Truck & Undercover Police Car",
+  "slug": "police-truck-undercover-police-car"
+ },
+ "60535": {
+  "nl": "Modulair politiebureau met politieauto",
+  "fr": "Commissariat de police modulaire",
+  "en": "Modular Police Station with Police Car",
+  "slug": "modular-police-station-with-police-car"
+ },
+ "60536": {
+  "nl": "Elektrische hogesnelheidstrein",
+  "fr": "Le train à grande vitesse",
+  "en": "High Speed Electric Passenger Train",
+  "slug": "high-speed-electric-passenger-train"
+ },
+ "60539": {
+  "nl": "Interstellaire spaceshuttle",
+  "fr": "La navette spatiale interstellaire",
+  "en": "Interstellar Space Shuttle",
+  "slug": "interstellar-space-shuttle"
+ },
+ "60541": {
+  "nl": "Paradetruck met brandweer, politie en bouw",
+  "fr": "Le camion de parade : pompiers, police et chantier",
+  "en": "Fire, Police & Construction Parade Truck",
+  "slug": "fire-police-construction-parade-truck"
+ },
+ "67001": {
+  "nl": "Spider-Man vs. Demogoblin",
+  "fr": "Spider-Man contre Demogoblin",
+  "en": "Spider-Man vs. Demogoblin",
+  "slug": "spider-man-vs-demogoblin"
+ },
+ "67002": {
+  "nl": "Scarlet Spider mecha vs. Lasher",
+  "fr": "Le robot de Scarlet Spider contre Lasher",
+  "en": "Scarlet Spider Mech vs. Lasher",
+  "slug": "scarlet-spider-mech-vs-lasher"
+ },
+ "67004": {
+  "nl": "Ultieme strijd: Spider-Man vs. Green Goblin",
+  "fr": "Le combat légendaire entre Spider-Man et le Bouffon vert",
+  "en": "Epic Battle: Spider-Man vs. Green Goblin",
+  "slug": "epic-battle-spider-man-vs-green-goblin"
+ },
+ "67005": {
+  "nl": "Marvel What if...? Doctor Strange Supreme",
+  "fr": "Le Saint des Saints de Marvel What if…? Docteur Strange Suprême",
+  "en": "Marvel What if...? Doctor Strange Supreme",
+  "slug": "marvel-what-if-doctor-strange-supreme"
+ },
+ "67021": {
+  "nl": "Doctor Doom – Verzameleditie",
+  "fr": "Docteur Doom – Édition collector",
+  "en": "Doctor Doom Collectors' Edition",
+  "slug": "doctor-doom-collectors-edition"
+ },
+ "67022": {
+  "nl": "Spider-Man 3 logo: 2-in-1",
+  "fr": "Logo 2-en-1 de Spider-Man 3",
+  "en": "Spider-Man 3 Logo: 2in1",
+  "slug": "spider-man-3-logo-2in1"
+ },
+ "67023": {
+  "nl": "Marvel Rivals: Jeff the Land Shark",
+  "fr": "Marvel Rivals : Jeff le requin terrestre",
+  "en": "Marvel Rivals: Jeff the Land Shark",
+  "slug": "marvel-rivals-jeff-the-land-shark"
+ },
+ "71054": {
+  "nl": "Serie 30",
+  "fr": "Série 30",
+  "en": "Series 30",
+  "slug": "series-30"
+ },
+ "71055": {
+  "nl": "F1® raceauto's serie 2",
+  "fr": "Voitures F1® à collectionner Série 2",
+  "en": "F1® Collectible Race Cars Series 2",
+  "slug": "f1-collectible-race-cars-series-2"
+ },
+ "71873": {
+  "nl": "Cole vs. slechte Cole in spinner",
+  "fr": "La toupie Cole contre Cole maléfique",
+  "en": "Cole vs. Evil Cole Spinner",
+  "slug": "cole-vs-evil-cole-spinner"
+ },
+ "71876": {
+  "nl": "Kai's rode vuurdraak",
+  "fr": "Le dragon de feu de Kai",
+  "en": "Kai's Red Fire Dragon",
+  "slug": "kais-red-fire-dragon"
+ },
+ "71877": {
+  "nl": "Jay's transformerende vliegtuig",
+  "fr": "Le jet transformable de Jay",
+  "en": "Jay's Transforming Jet",
+  "slug": "jays-transforming-jet"
+ },
+ "71879": {
+  "nl": "Zane's transformerende mecha",
+  "fr": "Le robot transformable de Zane",
+  "en": "Zane's Transforming Mech",
+  "slug": "zanes-transforming-mech"
+ },
+ "71880": {
+  "nl": "Arins transformerende motor",
+  "fr": "La moto transformable d’Arin",
+  "en": "Arin's Transforming Bike",
+  "slug": "arins-transforming-bike"
+ },
+ "71881": {
+  "nl": "Kai's dubbele pull-back racewagens",
+  "fr": "Les deux bolides à rétrofriction de Kai",
+  "en": "Kai's Dual Pull-Back Racers",
+  "slug": "kais-dual-pull-back-racers"
+ },
+ "71882": {
+  "nl": "Gardoz de transformerende draak",
+  "fr": "Gardoz le dragon métamorphe",
+  "en": "Gardoz the Transforming Dragon",
+  "slug": "gardoz-the-transforming-dragon"
+ },
+ "71883": {
+  "nl": "Destiny's Bounty",
+  "fr": "Le Bounty",
+  "en": "Destiny's Bounty",
+  "slug": "destinys-bounty"
+ },
+ "71887": {
+  "nl": "Demonische oni-mecha",
+  "fr": "Le robot démon Oni",
+  "en": "Oni Demon Mech",
+  "slug": "oni-demon-mech"
+ },
+ "71888": {
+  "nl": "Ivo's ninjadojo",
+  "fr": "Le dojo ninja d’Ivo",
+  "en": "Ivo's Ninja Dojo",
+  "slug": "ivos-ninja-dojo"
+ },
+ "71889": {
+  "nl": "Aardemecha gevechtseenheid",
+  "fr": "Le robot de combat terrestre",
+  "en": "Earth Mech Battle Unit",
+  "slug": "earth-mech-battle-unit"
+ },
+ "72054": {
+  "nl": "Racen met Mario",
+  "fr": "Course avec Mario",
+  "en": "Racing with Mario",
+  "slug": "mario-kart-racing-with-mario"
+ },
+ "75463": {
+  "nl": "Luke Skywalkers X-Wing™ microfighter",
+  "fr": "Microfighter X-Wing™ de Luke Skywalker",
+  "en": "Luke Skywalker's X-Wing™ Microfighter",
+  "slug": "luke-skywalkers-x-wing-microfighter"
+ },
+ "75464": {
+  "nl": "Anakin Skywalkers Jedi Starfighter™",
+  "fr": "Le chasseur Jedi d'Anakin Skywalker",
+  "en": "Anakin Skywalker's Jedi Starfighter™",
+  "slug": "anakin-skywalkers-jedi-starfighter"
+ },
+ "75466": {
+  "nl": "Darth Vader™ 2-in-1 muurdecoratie",
+  "fr": "Art mural Dark Vador 2-en-1",
+  "en": "Darth Vader™ 2 in 1 Wall Art",
+  "slug": "darth-vader-2-in-1-wall-art"
+ },
+ "75467": {
+  "nl": "A New Hope filmposter",
+  "fr": "Affiche du film Un nouvel espoir",
+  "en": "A New Hope Movie Poster",
+  "slug": "a-new-hope-movie-poster"
+ },
+ "75470": {
+  "nl": "Het duel op Mustafar™",
+  "fr": "Duel sur Mustafar™",
+  "en": "Mustafar™ Duel",
+  "slug": "mustafar-duel"
+ },
+ "75476": {
+  "nl": "Endor™ Battle Pack",
+  "fr": "Pack de combat d'Endor™",
+  "en": "Endor™ Battle Pack",
+  "slug": "endor-battle-pack"
+ },
+ "75478": {
+  "nl": "Rebel Y-Wing Starfighter™",
+  "fr": "Le chasseur Y-Wing de l'Alliance Rebelle",
+  "en": "Rebel Y-Wing Starfighter™",
+  "slug": "rebel-y-wing-starfighter"
+ },
+ "75480": {
+  "nl": "Het duel op Bespin™",
+  "fr": "Duel sur Bespin™",
+  "en": "Duel on Bespin™",
+  "slug": "duel-on-bespin"
+ },
+ "75482": {
+  "nl": "Grote minifiguur van Luke Skywalker™",
+  "fr": "Minifigurine grand format de Luke Skywalker™",
+  "en": "Up-Scaled Luke Skywalker™ Minifigure",
+  "slug": "up-scaled-luke-skywalker-minifigure"
+ },
+ "75495": {
+  "nl": "Stormtrooper™ (concepttekening) helm",
+  "fr": "Casque de Stormtrooper™ (concept art)",
+  "en": "Stormtrooper™ (Concept Art) Helmet",
+  "slug": "stormtrooper-concept-art-helmet"
+ },
+ "76479": {
+  "nl": "Harry ontmoet Dobby™",
+  "fr": "La rencontre entre Harry et Dobby™",
+  "en": "Harry Meets Dobby™",
+  "slug": "harry-meets-dobby"
+ },
+ "76481": {
+  "nl": "Ligusterlaan",
+  "fr": "Privet Drive",
+  "en": "Privet Drive",
+  "slug": "privet-drive"
+ },
+ "76482": {
+  "nl": "Leerlingenkamer van Griffoendor™",
+  "fr": "La salle commune de Gryffondor",
+  "en": "Gryffindor™ Common Room",
+  "slug": "gryffindor-common-room"
+ },
+ "76483": {
+  "nl": "Het eerste jaar op kasteel Zweinstein™",
+  "fr": "Première année au château de Poudlard",
+  "en": "First Year at Hogwarts™ Castle",
+  "slug": "first-year-at-hogwarts-castle"
+ },
+ "76487": {
+  "nl": "De Zweinstein™ Express en Perron 9¾™",
+  "fr": "Le Poudlard Express et la voie 9¾",
+  "en": "Hogwarts™ Express & Platform 9¾™",
+  "slug": "hogwarts-express-platform-9"
+ },
+ "77084": {
+  "nl": "P-1000",
+  "fr": "B-1000",
+  "en": "P-1000",
+  "slug": "p-1000"
+ },
+ "77088": {
+  "nl": "Guaco's Tacos",
+  "fr": "Aux Tacos de Guaco",
+  "en": "Guaco's Tacos",
+  "slug": "guacos-tacos"
+ },
+ "77267": {
+  "nl": "Ferrari SF-26 F1® racewagen",
+  "fr": "La voiture de course Ferrari SF-26 F1®",
+  "en": "Ferrari SF-26 F1® Race Car",
+  "slug": "ferrari-sf-26-f1-race-car"
+ },
+ "77268": {
+  "nl": "Oracle Red Bull Racing RB22 F1® racewagen",
+  "fr": "La voiture de course Oracle Red Bull Racing RB22 F1®",
+  "en": "Oracle Red Bull Racing RB22 F1® Race Car",
+  "slug": "oracle-red-bull-racing-rb22-f1-race-car"
+ },
+ "77269": {
+  "nl": "McLaren Mastercard MCL40 F1® racewagen",
+  "fr": "La voiture de course McLaren Mastercard MCL40 F1®",
+  "en": "McLaren Mastercard MCL40 F1® Race Car",
+  "slug": "mclaren-mastercard-mcl40-f1-race-car"
+ },
+ "77270": {
+  "nl": "Mercedes-AMG PETRONAS W17 F1® racewagen",
+  "fr": "La voiture de course Mercedes-AMG PETRONAS W17 F1®",
+  "en": "Mercedes-AMG PETRONAS W17 F1® Race Car",
+  "slug": "mercedes-amg-petronas-w17-f1-race-car"
+ },
+ "77271": {
+  "nl": "Aston Martin Aramco AMR26 F1® racewagen",
+  "fr": "La voiture de course Aston Martin Aramco AMR26 F1®",
+  "en": "Aston Martin Aramco AMR26 F1® Race Car",
+  "slug": "aston-martin-aramco-amr26-f1-race-car"
+ },
+ "77272": {
+  "nl": "Atlassian Williams FW48 F1® racewagen",
+  "fr": "La voiture de course Atlassian Williams FW48 F1®",
+  "en": "Atlassian Williams FW48 F1® Race Car",
+  "slug": "atlassian-williams-fw48-f1-race-car"
+ },
+ "77273": {
+  "nl": "Visa Cash App RB VCARB 03 F1® racewagen",
+  "fr": "La voiture de course Visa Cash App RB VCARB 03 F1®",
+  "en": "Visa Cash App RB VCARB 03 F1® Race Car",
+  "slug": "visa-cash-app-rb-vcarb-03-f1-race-car"
+ },
+ "77274": {
+  "nl": "BWT Alpine A526 F1® racewagen",
+  "fr": "La voiture de course BWT Alpine A526 F1®",
+  "en": "BWT Alpine A526 F1® Race Car",
+  "slug": "bwt-alpine-a526-f1-race-car"
+ },
+ "77275": {
+  "nl": "TGR Haas VF-26 F1® racewagen",
+  "fr": "La voiture de course TGR Haas VF-26 F1®",
+  "en": "TGR Haas VF-26 F1® Race Car",
+  "slug": "tgr-haas-vf-26-f1-race-car"
+ },
+ "77276": {
+  "nl": "Audi Revolut R26 F1® racewagen",
+  "fr": "La voiture de course Audi Revolut R26 F1®",
+  "en": "Audi Revolut R26 F1® Race Car",
+  "slug": "audi-revolut-r26-f1-race-car"
+ },
+ "77277": {
+  "nl": "Cadillac MAC-26 F1® racewagen",
+  "fr": "La voiture de course Cadillac MAC-26 F1®",
+  "en": "Cadillac MAC-26 F1® Race Car",
+  "slug": "cadillac-mac-26-f1-race-car"
+ },
+ "77280": {
+  "nl": "Lamborghini Fenomeno supersportwagen",
+  "fr": "La super voiture de sport Lamborghini Fenomeno",
+  "en": "Lamborghini Fenomeno Super Sports Car",
+  "slug": "lamborghini-fenomeno-super-sports-car"
+ },
+ "80122": {
+  "nl": "Welvaartbrenger Pixiu onder een geldboom",
+  "fr": "Pixiu de bon augure sous l'arbre du bonheur",
+  "en": "Auspicious Pixiu Under Fortune Tree",
+  "slug": "auspicious-pixiu-under-fortune-tree"
+ },
+ "80123": {
+  "nl": "Reis tijdens het Lentefestival",
+  "fr": "Le voyage de la Fête du Printemps",
+  "en": "Spring Festival Voyage",
+  "slug": "spring-festival-voyage"
+ },
+ "88005": {
+  "nl": "Licht",
+  "fr": "Lumière LED",
+  "en": "Light",
+  "slug": "light"
+ },
+ "88009": {
+  "nl": "Hub",
+  "fr": "Hub",
+  "en": "Hub",
+  "slug": "hub"
+ },
+ "88010": {
+  "nl": "Afstandsbediening",
+  "fr": "Télécommande",
+  "en": "Remote Control",
+  "slug": "remote-control"
+ },
+ "88012": {
+  "nl": "Technic Hub",
+  "fr": "Hub Technic",
+  "en": "Technic™ Hub",
+  "slug": "technic-hub"
+ },
+ "88013": {
+  "nl": "Technic Grote motor",
+  "fr": "Grand moteur Technic",
+  "en": "Technic™ Large Motor",
+  "slug": "technic-large-motor"
+ },
+ "88015": {
+  "nl": "Batterijhouder",
+  "fr": "Boîtier à piles",
+  "en": "Battery Box",
+  "slug": "battery-box"
+ },
+ "88019": {
+  "nl": "USB stroomadapter",
+  "fr": "Adaptateur secteur USB",
+  "en": "LEGO USB Power Adapter",
+  "slug": "lego-usb-power-adapter"
  }
 }

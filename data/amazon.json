@@ -994,35 +994,36 @@
    "age": 18,
    "pieces": 421,
    "image": "https://www.lego.com/cdn/cs/set/assets/blt96a11f71928f8103/72046_Prod_en-gb.png",
-   "checkedAt": "2026-11-24"
+   "checkedAt": "2026-12-21",
+   "stock": "out"
   },
   {
    "set": "72152",
    "name": "Pokémon Pikachu en Poké Ball",
-   "price": 114,
+   "price": 118,
    "strikethrough": 199.99,
    "asin": "B0FPXGC6YG",
    "theme": "overig",
    "age": 18,
    "pieces": 2050,
    "image": "https://www.lego.com/cdn/cs/set/assets/bltcc712e807c108c42/72152_Prod_en-gb.png",
-   "checkedAt": "2026-11-24"
+   "checkedAt": "2026-12-21"
   },
   {
    "set": "72537",
    "name": "KPop Demon Hunters Derpy en Suzy",
-   "price": 39.99,
+   "price": 44.95,
    "strikethrough": 69.99,
    "asin": "B0GJDDY8FD",
    "theme": "overig",
    "age": 9,
    "pieces": 825,
    "image": "https://www.lego.com/cdn/cs/set/assets/blte9ccc3926979825e/blt69dcc92d7cf6a33f-72537_Prod_en-gb.png",
-   "checkedAt": "2026-11-24"
+   "checkedAt": "2026-12-21"
   },
   {
    "set": "75347",
-   "price": 55,
+   "price": 55.24,
    "strikethrough": 64.99,
    "asin": "B0BBRZMRDP",
    "name": "TIE Bomber",
@@ -1030,11 +1031,11 @@
    "image": "https://www.lego.com/cdn/cs/set/assets/bltd3b63280c2b9f8fc/75347.png",
    "age": 9,
    "pieces": 625,
-   "checkedAt": "2026-11-24"
+   "checkedAt": "2026-12-21"
   },
   {
    "set": "75375",
-   "price": 48.99,
+   "price": 59.95,
    "strikethrough": 84.99,
    "asin": "B0CFW29DZX",
    "name": "Millennium Falcon",
@@ -1042,36 +1043,35 @@
    "age": 18,
    "pieces": 921,
    "image": "https://www.lego.com/cdn/cs/set/assets/bltea91c53f2609bfa5/75375.png",
-   "checkedAt": "2026-11-24"
+   "checkedAt": "2026-12-21"
   },
   {
    "set": "75379",
-   "price": 58.99,
-   "strikethrough": 99.99,
+   "price": 103.55,
+   "strikethrough": null,
    "asin": "B0CFVZC2GF",
    "name": "R2-D2",
    "theme": "star-wars",
    "age": 10,
    "pieces": 1050,
    "image": "https://www.lego.com/cdn/cs/set/assets/blt1dbcc5584e0e1f47/75379_alt2.png",
-   "checkedAt": "2026-11-24"
+   "checkedAt": "2026-12-21"
   },
   {
    "set": "75382",
-   "price": 226.84,
-   "strikethrough": 229.99,
+   "price": 239.99,
+   "strikethrough": null,
    "asin": "B0CWH2DGNN",
    "name": "TIE Interceptor",
    "theme": "star-wars",
    "image": "https://www.lego.com/cdn/cs/set/assets/blt42c7adf188ed2eb8/75382.png",
    "age": 18,
    "pieces": 1931,
-   "checkedAt": "2026-11-24",
-   "stock": "out"
+   "checkedAt": "2026-12-21"
   },
   {
    "set": "75389",
-   "price": 142.86,
+   "price": 161.56,
    "strikethrough": 179.99,
    "asin": "B0CWH3FX31",
    "name": "Dark Falcon",
@@ -1079,12 +1079,11 @@
    "age": 10,
    "pieces": 1579,
    "image": "https://www.lego.com/cdn/cs/set/assets/blt9045e5d9071ed23b/75389_Prod.png",
-   "checkedAt": "2026-11-24",
-   "stock": "out"
+   "checkedAt": "2026-12-21"
   },
   {
    "set": "75398",
-   "price": 99.97,
+   "price": 98.99,
    "strikethrough": 139.99,
    "asin": "B0CWH3FMKS",
    "name": "C-3PO",
@@ -1092,11 +1091,11 @@
    "age": 18,
    "pieces": 1138,
    "image": "https://www.lego.com/cdn/cs/set/assets/blt1d21181b67dcb8a5/75398_Prod.png",
-   "checkedAt": "2026-11-24"
+   "checkedAt": "2026-12-21"
   },
   {
    "set": "75399",
-   "price": 49.98,
+   "price": 49.95,
    "strikethrough": 69.99,
    "asin": "B0DHSC8HYM",
    "name": "Andor: Rebel U-Wing Starfighter",
@@ -1104,12 +1103,11 @@
    "age": 8,
    "pieces": 594,
    "image": "https://www.lego.com/cdn/cs/set/assets/blt66adc043070e220c/75399_Prod.png",
-   "checkedAt": "2026-11-24",
-   "stock": "out"
+   "checkedAt": "2026-12-21"
   },
   {
    "set": "75402",
-   "price": 46.99,
+   "price": 48.07,
    "strikethrough": 69.99,
    "asin": "B0DHSDBCHF",
    "name": "ARC-170 Starfighter",
@@ -1117,23 +1115,23 @@
    "age": 9,
    "pieces": 497,
    "image": "https://www.lego.com/cdn/cs/set/assets/bltd6b2fe663f886921/75402_Prod_en-gb.png",
-   "checkedAt": "2026-11-24"
+   "checkedAt": "2026-12-21"
   },
   {
    "set": "75413",
-   "price": 87.99,
-   "strikethrough": 149.99,
+   "price": 151.99,
+   "strikethrough": null,
    "asin": "B0DWDQ4YGR",
    "name": "Republic Juggernaut",
    "theme": "star-wars",
    "image": "https://www.lego.com/cdn/cs/set/assets/blt3e5d1d463262f82d/75413_Prod_en-gb.png",
    "age": 9,
    "pieces": 813,
-   "checkedAt": "2026-11-24"
+   "checkedAt": "2026-12-21"
   },
   {
    "set": "75417",
-   "price": 111.99,
+   "price": 135.99,
    "strikethrough": 199.99,
    "asin": "B0DWDTK29J",
    "name": "AT-ST Walker",
@@ -1141,7 +1139,7 @@
    "age": 18,
    "pieces": 1513,
    "image": "https://www.lego.com/cdn/cs/set/assets/blt98568413538e8f35/75417_Prod_en-gb.png",
-   "checkedAt": "2026-11-24"
+   "checkedAt": "2026-12-21"
   },
   {
    "set": "75435",
@@ -1153,12 +1151,11 @@
    "image": "https://www.lego.com/cdn/cs/set/assets/blt2b73e68649059dea/75435_Prod_en-gb.png",
    "age": 9,
    "pieces": 976,
-   "checkedAt": "2026-11-24",
-   "stock": "out"
+   "checkedAt": "2026-12-21"
   },
   {
    "set": "75441",
-   "price": 54.93,
+   "price": 54.99,
    "strikethrough": 79.99,
    "asin": "B0FPXBMXFN",
    "name": "Venator-klasse aanvalskruiser",
@@ -1166,7 +1163,7 @@
    "age": 18,
    "pieces": 643,
    "image": "https://www.lego.com/cdn/cs/set/assets/bltc42756bf25d0dfb6/75441_Prod_en-gb.png",
-   "checkedAt": "2026-11-24"
+   "checkedAt": "2026-12-21"
   },
   {
    "set": "75447",
@@ -1178,11 +1175,12 @@
    "age": 10,
    "pieces": 930,
    "image": "https://www.lego.com/cdn/cs/set/assets/blt34b27553596c6ef5/75447_Prod.png",
-   "checkedAt": "2026-11-24"
+   "checkedAt": "2026-12-21",
+   "stock": "out"
   },
   {
    "set": "75453",
-   "price": 139.99,
+   "price": 124.99,
    "strikethrough": 199.99,
    "asin": "B0GGSD1PNX",
    "name": "De Mandalorian: Offworld Sandcrawler",
@@ -1190,7 +1188,7 @@
    "age": 14,
    "pieces": 1683,
    "image": "https://www.lego.com/cdn/cs/set/assets/blt53e994b7ffae6117/blt2993cb6d6e763651-75453_Prod_en-gb.png",
-   "checkedAt": "2026-11-24"
+   "checkedAt": "2026-12-21"
   },
   {
    "set": "75454",
@@ -1202,7 +1200,8 @@
    "age": 10,
    "pieces": 1453,
    "image": "https://www.lego.com/cdn/cs/set/assets/blt91d78d4aac6cb7b0/blt85d0f4c13827cddd-75454_Prod_en-gb.png",
-   "checkedAt": "2026-11-24"
+   "checkedAt": "2026-12-21",
+   "stock": "out"
   },
   {
    "set": "75455",
@@ -1214,11 +1213,12 @@
    "age": 18,
    "pieces": 1544,
    "image": "https://www.lego.com/cdn/cs/set/assets/blt01e72d2fd0c9fa53/blt0fed9d785e5abb17-75455_Prod_en-gb.png",
-   "checkedAt": "2026-11-24"
+   "checkedAt": "2026-12-21",
+   "stock": "out"
   },
   {
    "set": "75459",
-   "price": 126.32,
+   "price": 149.97,
    "strikethrough": 149.99,
    "asin": "B0GGSGHQL6",
    "name": "Imperial Lambda-Class Shuttle",
@@ -1226,7 +1226,7 @@
    "image": "https://www.lego.com/cdn/cs/set/assets/bltc25c22ecb800e962/bltdb45b22aa9b13e52-75459_Prod_en-gb.png",
    "age": 14,
    "pieces": 961,
-   "checkedAt": "2026-11-24"
+   "checkedAt": "2026-12-21"
   },
   {
    "set": "75639",
@@ -1238,23 +1238,24 @@
    "image": "https://www.lego.com/cdn/cs/set/assets/blt25bc5b8dc7d77c0b/75639_Prod_en-gb.png",
    "age": 10,
    "pieces": 1376,
-   "checkedAt": "2026-11-24"
+   "checkedAt": "2026-12-21",
+   "stock": "out"
   },
   {
    "set": "76348",
    "name": "Marvel Avengers: Doomsday, het legendarische gevecht",
-   "price": 62.98,
-   "strikethrough": 99.99,
+   "price": 99.99,
+   "strikethrough": null,
    "asin": "B0GGSDPMP8",
    "theme": "overig",
    "age": 9,
    "pieces": 846,
    "image": "https://www.lego.com/cdn/cs/set/assets/blt2de82c4e5e80b0d9/blte08480224b17a8b6-76348_Prod_en-gb.png",
-   "checkedAt": "2026-11-24"
+   "checkedAt": "2026-12-21"
   },
   {
    "set": "76419",
-   "price": 110,
+   "price": 135.99,
    "strikethrough": 169.99,
    "asin": "B0BV7BYNYD",
    "name": "Kasteel Zweinstein en terrein",
@@ -1262,11 +1263,11 @@
    "age": 18,
    "pieces": 2660,
    "image": "https://www.lego.com/cdn/cs/set/assets/blte09f96efc93d5c1d/76419.png",
-   "checkedAt": "2026-11-24"
+   "checkedAt": "2026-12-21"
   },
   {
    "set": "76444",
-   "price": 124.99,
+   "price": 135.56,
    "strikethrough": 199.99,
    "asin": "B0DHSDY156",
    "name": "Wegisweg: tovenaarswinkels",
@@ -1274,19 +1275,19 @@
    "age": 18,
    "pieces": 2750,
    "image": "https://www.lego.com/cdn/cs/set/assets/blta8d5b7c13b5a3a81/76444_Prod_en-gb.png",
-   "checkedAt": "2026-11-24"
+   "checkedAt": "2026-12-21"
   },
   {
    "set": "76446",
    "name": "Magicobus",
-   "price": 37.22,
-   "strikethrough": 49.99,
+   "price": 53.99,
+   "strikethrough": null,
    "asin": "B0DHSBRYSQ",
    "theme": "harry-potter",
    "age": 8,
    "pieces": 499,
    "image": "https://www.lego.com/cdn/cs/set/assets/blta9bc0a58cabf6ae2/76446_Prod_en-gb.png",
-   "checkedAt": "2026-11-24"
+   "checkedAt": "2026-12-21"
   },
   {
    "set": "76447",
@@ -1298,48 +1299,48 @@
    "image": "https://www.lego.com/cdn/cs/set/assets/bltca42229884f56fed/76447_Prod_en-gb.png",
    "age": 9,
    "pieces": 651,
-   "checkedAt": "2026-11-24"
+   "checkedAt": "2026-12-21",
+   "stock": "out"
   },
   {
    "set": "76449",
    "name": "Het monsterlijke monsterboek",
-   "price": 46.49,
-   "strikethrough": 59.99,
+   "price": 97.2,
+   "strikethrough": null,
    "asin": "B0DWDJR3DK",
    "theme": "harry-potter",
    "age": 9,
    "pieces": 518,
    "image": "https://www.lego.com/cdn/cs/set/assets/blt190aaf13d851f58d/76449_Prod_en-gb.png",
-   "checkedAt": "2026-11-24",
-   "stock": "out"
+   "checkedAt": "2026-12-21"
   },
   {
    "set": "76450",
-   "price": 61.98,
-   "strikethrough": 99.99,
+   "price": 102,
+   "strikethrough": null,
    "asin": "B0DWF1W82X",
    "name": "Boekensteun: Zweinstein Express",
    "theme": "harry-potter",
    "age": 10,
    "pieces": 832,
    "image": "https://www.lego.com/cdn/cs/set/assets/blt86a28c5596668d3b/76450_Prod_en-gb.png",
-   "checkedAt": "2026-11-24"
+   "checkedAt": "2026-12-21"
   },
   {
    "set": "76451",
-   "price": 69.95,
-   "strikethrough": 89.99,
+   "price": 99.99,
+   "strikethrough": null,
    "asin": "B0DWDSPKLS",
    "name": "Ligusterlaan: bezoek van tante Margot",
    "theme": "harry-potter",
    "image": "https://www.lego.com/cdn/cs/set/assets/blt8536053b62de88b1/76451_Prod_en-gb.png",
    "age": 8,
    "pieces": 639,
-   "checkedAt": "2026-11-24"
+   "checkedAt": "2026-12-21"
   },
   {
    "set": "76452",
-   "price": 61.98,
+   "price": 98.99,
    "strikethrough": 99.99,
    "asin": "B0DWF4JR58",
    "name": "Zwik & Zwachtels Zwerkbalpaleis en ijssalon",
@@ -1347,11 +1348,11 @@
    "image": "https://www.lego.com/cdn/cs/set/assets/blt588dbe2bbaeab7b8/76452_Prod_en-gb.png",
    "age": 8,
    "pieces": 795,
-   "checkedAt": "2026-11-24"
+   "checkedAt": "2026-12-21"
   },
   {
    "set": "76454",
-   "price": 167.99,
+   "price": 244.48,
    "strikethrough": 249.99,
    "asin": "B0DHZ5B366",
    "name": "Kasteel Zweinstein: de Hoofdtoren",
@@ -1359,7 +1360,7 @@
    "image": "https://www.lego.com/cdn/cs/set/assets/blt69cd6053c5e32973/76454_Prod_en-gb.png",
    "age": 10,
    "pieces": 2135,
-   "checkedAt": "2026-11-24"
+   "checkedAt": "2026-12-21"
   },
   {
    "set": "76463",
@@ -1371,11 +1372,12 @@
    "age": 9,
    "pieces": 907,
    "image": "https://www.lego.com/cdn/cs/set/assets/bltb722633ab53c083e/76463_Prod_en-gb.png",
-   "checkedAt": "2026-11-24"
+   "checkedAt": "2026-12-21",
+   "stock": "out"
   },
   {
    "set": "76466",
-   "price": 94.99,
+   "price": 105,
    "strikethrough": 159.99,
    "asin": "B0FPXHC19W",
    "name": "De Steen der Wijzen",
@@ -1383,19 +1385,19 @@
    "age": 18,
    "pieces": 1571,
    "image": "https://www.lego.com/cdn/cs/set/assets/bltff6d2570f98dec12/76466_Prod_en-gb.png",
-   "checkedAt": "2026-11-24"
+   "checkedAt": "2026-12-21"
   },
   {
    "set": "76467",
-   "price": 69,
-   "strikethrough": 99.99,
+   "price": 99.99,
+   "strikethrough": null,
    "asin": "B0FPXDNRPP",
    "name": "Het huis van Loena Leeflang",
    "theme": "harry-potter",
    "age": 10,
    "pieces": 764,
    "image": "https://www.lego.com/cdn/cs/set/assets/blt15b25b3defb05464/76467_Prod_en-gb.png",
-   "checkedAt": "2026-11-24"
+   "checkedAt": "2026-12-21"
   },
   {
    "set": "76470",
@@ -1407,11 +1409,12 @@
    "image": "https://www.lego.com/cdn/cs/set/assets/blt1225e4f894a3fce3/76470_Prod_en-gb.png",
    "age": 14,
    "pieces": 868,
-   "checkedAt": "2026-11-24"
+   "checkedAt": "2026-12-21",
+   "stock": "out"
   },
   {
    "set": "76471",
-   "price": 69.4,
+   "price": 59.99,
    "strikethrough": 99.99,
    "asin": "B0FPXGSWZ5",
    "name": "Verdonkeremaansteeg tovenaarswinkels",
@@ -1419,11 +1422,11 @@
    "image": "https://www.lego.com/cdn/cs/set/assets/blt0397c99741bf72ec/blt576f67fbbf7fdd09-76471_Prod_en-gb.png",
    "age": 8,
    "pieces": 788,
-   "checkedAt": "2026-11-24"
+   "checkedAt": "2026-12-21"
   },
   {
    "set": "76474",
-   "price": 62.98,
+   "price": 61.99,
    "strikethrough": 99.99,
    "asin": "B0FPXFR4XB",
    "name": "Zweinstein Kruidenkunde planten",
@@ -1431,7 +1434,7 @@
    "image": "https://www.lego.com/cdn/cs/set/assets/blt38d292ab6f3051ab/blt0860330851b273fa-76474_Prod_en-gb.png",
    "age": 12,
    "pieces": 817,
-   "checkedAt": "2026-11-24"
+   "checkedAt": "2026-12-21"
   },
   {
    "set": "76911",
@@ -1448,7 +1451,7 @@
   },
   {
    "set": "76924",
-   "price": 36.99,
+   "price": 42.99,
    "strikethrough": 49.99,
    "asin": "B0CWH3J5D6",
    "name": "Mercedes-AMG G 63 en Mercedes-AMG SL 63",
@@ -1456,7 +1459,7 @@
    "age": 10,
    "pieces": 808,
    "image": "https://www.lego.com/cdn/cs/set/assets/bltbc71c879c160329c/76924.png",
-   "checkedAt": "2026-11-24"
+   "checkedAt": "2026-12-21"
   },
   {
    "set": "77238",
@@ -4279,7 +4282,7 @@
    "age": 5,
    "pieces": 358,
    "image": "https://www.lego.com/cdn/cs/set/assets/blt3f84f2528fffa89d/43291_Prod_en-gb.png",
-   "checkedAt": "2026-11-24"
+   "checkedAt": "2026-12-21"
   },
   {
    "set": "43292",
@@ -4291,11 +4294,12 @@
    "age": 9,
    "pieces": 885,
    "image": "https://www.lego.com/cdn/cs/set/assets/blt929b49dd229adcba/bltbc19e105e483f56b-43292_Prod_en-gb.png",
-   "checkedAt": "2026-11-24"
+   "checkedAt": "2026-12-21",
+   "stock": "out"
   },
   {
    "set": "43293",
-   "price": 24,
+   "price": 27.99,
    "strikethrough": 39.99,
    "asin": "B0FPVTSQ8P",
    "name": "Kakamora",
@@ -4303,11 +4307,11 @@
    "age": 9,
    "pieces": 407,
    "image": "https://www.lego.com/cdn/cs/set/assets/blt63469b210283ded0/blt61ce460cf4bb9a88-43293_Prod_en-gb.png",
-   "checkedAt": "2026-11-24"
+   "checkedAt": "2026-12-21"
   },
   {
    "set": "43294",
-   "price": 13.58,
+   "price": 14.99,
    "strikethrough": 19.99,
    "asin": "B0FPXDPKD7",
    "name": "Rapunzels minitoren",
@@ -4315,11 +4319,11 @@
    "age": 5,
    "pieces": 171,
    "image": "https://www.lego.com/cdn/cs/set/assets/blt864db38c2bdb281e/bltd267807f9340e779-43294_Prod_en-gb.png",
-   "checkedAt": "2026-11-24"
+   "checkedAt": "2026-12-21"
   },
   {
    "set": "43295",
-   "price": 34.98,
+   "price": 34.33,
    "strikethrough": 49.99,
    "asin": "B0FR9JCWY1",
    "name": "Jasmines sieradendoos",
@@ -4327,11 +4331,11 @@
    "age": 6,
    "pieces": 458,
    "image": "https://www.lego.com/cdn/cs/set/assets/bltbcef68e4079f6efb/blt86c4434f62e9b89f-43295_Prod_en-gb.png",
-   "checkedAt": "2026-11-24"
+   "checkedAt": "2026-12-21"
   },
   {
    "set": "43296",
-   "price": 43.99,
+   "price": 44.99,
    "strikethrough": 69.99,
    "asin": "B0FQP58M4R",
    "name": "Stitch en Scrump",
@@ -4339,11 +4343,11 @@
    "age": 9,
    "pieces": 713,
    "image": "https://www.lego.com/cdn/cs/set/assets/blt34f742fc0cf1956c/blt8b5c9faf4553b10e-43296_Prod_en-gb.png",
-   "checkedAt": "2026-11-24"
+   "checkedAt": "2026-12-21"
   },
   {
    "set": "43297",
-   "price": 61.99,
+   "price": 69.57,
    "strikethrough": 99.99,
    "asin": "B0FR9JYZBR",
    "name": "Rapunzels kasteel",
@@ -4351,11 +4355,11 @@
    "age": 6,
    "pieces": 676,
    "image": "https://www.lego.com/cdn/cs/set/assets/blt404f0f59c91a45fe/blt97a4990d03023d2a-43297_Prod_en-gb.png",
-   "checkedAt": "2026-11-24"
+   "checkedAt": "2026-12-21"
   },
   {
    "set": "43298",
-   "price": 24.98,
+   "price": 29.03,
    "strikethrough": 34.99,
    "asin": "B0GGSM57DD",
    "name": "LEGO® ǀ Disney Princess Adventskalender 2026",
@@ -4363,12 +4367,11 @@
    "age": 5,
    "pieces": 290,
    "image": "https://www.lego.com/cdn/cs/set/assets/blt82f3c5cf5bc37ada/blt0fed8b3062f3baae-43298_Box1_v39_en-gb.png",
-   "checkedAt": "2026-11-24",
-   "stock": "out"
+   "checkedAt": "2026-12-21"
   },
   {
    "set": "43304",
-   "price": 32.93,
+   "price": 36.95,
    "strikethrough": 49.99,
    "asin": "B0FPXG718F",
    "name": "Blaze's paardenranch",
@@ -4376,19 +4379,19 @@
    "age": 4,
    "pieces": 209,
    "image": "https://www.lego.com/cdn/cs/set/assets/blt0ddec6212108de5e/blt54505dd508cd2524-43304_Prod_en-gb.png",
-   "checkedAt": "2026-11-24"
+   "checkedAt": "2026-12-21"
   },
   {
    "set": "43305",
-   "price": 38.99,
-   "strikethrough": 46.99,
+   "price": 46.99,
+   "strikethrough": null,
    "asin": "B0FPXDYG89",
    "name": "Knorretjes verjaardagsfeest",
    "theme": "overig",
    "age": 9,
    "pieces": 544,
    "image": "https://www.lego.com/cdn/cs/set/assets/bltb3e96f260a822e0d/blt5d5130e90d453750-43305_Prod.png",
-   "checkedAt": "2026-11-24"
+   "checkedAt": "2026-12-21"
   },
   {
    "set": "43307",
@@ -4400,11 +4403,11 @@
    "age": 9,
    "pieces": 714,
    "image": "https://www.lego.com/cdn/cs/set/assets/blt4c48eb17d0d1f128/bltff0c6e768c1656b3-43307_Prod_en-gb.png",
-   "checkedAt": "2026-11-24"
+   "checkedAt": "2026-12-21"
   },
   {
    "set": "60205",
-   "price": 13.88,
+   "price": 15.95,
    "strikethrough": 19.99,
    "asin": "B078K44BP9",
    "name": "Treinrails",
@@ -4412,11 +4415,11 @@
    "age": 5,
    "pieces": 20,
    "image": "https://www.lego.com/cdn/cs/set/assets/blt05dd2e8802f45f28/60205.jpg",
-   "checkedAt": "2026-11-24"
+   "checkedAt": "2026-12-21"
   },
   {
    "set": "60238",
-   "price": 13.89,
+   "price": 15.95,
    "strikethrough": 19.99,
    "asin": "B079Z63G1F",
    "name": "Wissels",
@@ -4424,11 +4427,11 @@
    "age": 5,
    "pieces": 8,
    "image": "https://www.lego.com/cdn/cs/set/assets/blta1ba001b11b48283/60238.jpg",
-   "checkedAt": "2026-11-24"
+   "checkedAt": "2026-12-21"
   },
   {
    "set": "60367",
-   "price": 72.72,
+   "price": 68.99,
    "strikethrough": 99.99,
    "asin": "B0BV793KD1",
    "name": "Passagiersvliegtuig",
@@ -4436,8 +4439,7 @@
    "age": 7,
    "pieces": 913,
    "image": "https://www.lego.com/cdn/cs/set/assets/blta636ffccc87fdf4b/60367.png",
-   "checkedAt": "2026-11-24",
-   "stock": "out"
+   "checkedAt": "2026-12-21"
   },
   {
    "set": "60373",
@@ -4449,11 +4451,12 @@
    "age": 5,
    "pieces": 144,
    "image": "https://www.lego.com/cdn/cs/set/assets/blt0e2d022ae559c801/60373.png",
-   "checkedAt": "2026-11-24"
+   "checkedAt": "2026-12-21",
+   "stock": "out"
   },
   {
    "set": "60404",
-   "price": 12.99,
+   "price": 19.61,
    "strikethrough": 19.99,
    "asin": "B0CFW2KC3H",
    "name": "Hamburgertruck",
@@ -4461,11 +4464,11 @@
    "age": 5,
    "pieces": 194,
    "image": "https://www.lego.com/cdn/cs/set/assets/blta619ec8f2276fa45/60404_alt1.png",
-   "checkedAt": "2026-11-24"
+   "checkedAt": "2026-12-21"
   },
   {
    "set": "60407",
-   "price": 19.99,
+   "price": 27.6,
    "strikethrough": 29.99,
    "asin": "B0CTHVQVCP",
    "name": "Toeristische rode dubbeldekker",
@@ -4473,12 +4476,11 @@
    "age": 7,
    "pieces": 384,
    "image": "https://www.lego.com/cdn/cs/set/assets/blt787b6506c3044573/60407.png",
-   "checkedAt": "2026-11-24",
-   "stock": "out"
+   "checkedAt": "2026-12-21"
   },
   {
    "set": "60414",
-   "price": 54.99,
+   "price": 54.95,
    "strikethrough": 79.99,
    "asin": "B0CFWMZQ3Y",
    "name": "Brandweerkazerne en brandweerauto",
@@ -4486,11 +4488,11 @@
    "age": 6,
    "pieces": 843,
    "image": "https://www.lego.com/cdn/cs/set/assets/blt7e2d25e6978bb21b/60414_alt1.png",
-   "checkedAt": "2026-11-24"
+   "checkedAt": "2026-12-21"
   },
   {
    "set": "60415",
-   "price": 12.99,
+   "price": 16.39,
    "strikethrough": 19.99,
    "asin": "B0CFW1BPKM",
    "name": "Politiewagen en snelle autoachtervolging",
@@ -4498,11 +4500,11 @@
    "age": 6,
    "pieces": 213,
    "image": "https://www.lego.com/cdn/cs/set/assets/blt1f2c4bdbf4b62da6/60415_alt1.png",
-   "checkedAt": "2026-11-24"
+   "checkedAt": "2026-12-21"
   },
   {
    "set": "60423",
-   "price": 59,
+   "price": 87.82,
    "strikethrough": 89.99,
    "asin": "B0CWH283WW",
    "name": "Stadstram en station",
@@ -4510,24 +4512,23 @@
    "age": 7,
    "pieces": 811,
    "image": "https://www.lego.com/cdn/cs/set/assets/blta3c2f35e46ae78e2/60423.png",
-   "checkedAt": "2026-11-24",
-   "stock": "out"
+   "checkedAt": "2026-12-21"
   },
   {
    "set": "60430",
-   "price": 12.99,
-   "strikethrough": 19.99,
+   "price": 28.81,
+   "strikethrough": null,
    "asin": "B0CFW17QG2",
    "name": "Interstellair ruimteschip",
    "theme": "overig",
    "age": 6,
    "pieces": 240,
    "image": "https://www.lego.com/cdn/cs/set/assets/blt18bab539b3fea5c1/60430_alt1.png",
-   "checkedAt": "2026-11-24"
+   "checkedAt": "2026-12-21"
   },
   {
    "set": "60442",
-   "price": 9,
+   "price": 8.99,
    "strikethrough": 12.99,
    "asin": "B0DHSFT1V1",
    "name": "F1® coureur met McLaren racewagen",
@@ -4535,11 +4536,11 @@
    "age": 6,
    "pieces": 86,
    "image": "https://www.lego.com/cdn/cs/set/assets/blt447ec03c313bc511/60442_Prod.png",
-   "checkedAt": "2026-11-24"
+   "checkedAt": "2026-12-21"
   },
   {
    "set": "60445",
-   "price": 59.98,
+   "price": 89.97,
    "strikethrough": 99.99,
    "asin": "B0DHSCGSLT",
    "name": "F1® truck met RB20 en AMR24 F1® auto's",
@@ -4547,11 +4548,11 @@
    "age": 8,
    "pieces": 1086,
    "image": "https://www.lego.com/cdn/cs/set/assets/blt552b70def7e93527/60445_Prod.png",
-   "checkedAt": "2026-11-24"
+   "checkedAt": "2026-12-21"
   },
   {
    "set": "60447",
-   "price": 12.99,
+   "price": 15,
    "strikethrough": 19.99,
    "asin": "B0DHSFQWFC",
    "name": "4x4 terreinwagen voor in de bergen",
@@ -4559,11 +4560,11 @@
    "age": 6,
    "pieces": 221,
    "image": "https://www.lego.com/cdn/cs/set/assets/blta955e27409977b00/60447_Prod_en-gb.png",
-   "checkedAt": "2026-11-24"
+   "checkedAt": "2026-12-21"
   },
   {
    "set": "60451",
-   "price": 14.39,
+   "price": 13.99,
    "strikethrough": 19.99,
    "asin": "B0DHSFHMJH",
    "name": "Ambulance",
@@ -4571,7 +4572,7 @@
    "age": 5,
    "pieces": 184,
    "image": "https://www.lego.com/cdn/cs/set/assets/blt64c62359edab92f8/60451_Prod_en-gb.png",
-   "checkedAt": "2026-11-24"
+   "checkedAt": "2026-12-21"
   },
   {
    "set": "60454",
@@ -4583,7 +4584,8 @@
    "age": 6,
    "pieces": 385,
    "image": "https://www.lego.com/cdn/cs/set/assets/blt39909b68e8ab0c11/60454_Prod_en-gb.png",
-   "checkedAt": "2026-11-24"
+   "checkedAt": "2026-12-21",
+   "stock": "out"
   },
   {
    "set": "60456",
@@ -4595,23 +4597,24 @@
    "age": 6,
    "pieces": 264,
    "image": "https://www.lego.com/cdn/cs/set/assets/blte649b14ab3466ad0/60456_Prod_en-gb.png",
-   "checkedAt": "2026-11-24"
+   "checkedAt": "2026-12-21",
+   "stock": "out"
   },
   {
    "set": "60463",
-   "price": 14.39,
-   "strikethrough": 19.99,
+   "price": 26.99,
+   "strikethrough": null,
    "asin": "B0DHSC841B",
    "name": "Brandweerauto",
    "theme": "overig",
    "age": 4,
    "pieces": 82,
    "image": "https://www.lego.com/cdn/cs/set/assets/blt5664e75c3cdad2a3/60463_Prod_en-gb.png",
-   "checkedAt": "2026-11-24"
+   "checkedAt": "2026-12-21"
   },
   {
    "set": "60464",
-   "price": 13.83,
+   "price": 13.49,
    "strikethrough": 19.99,
    "asin": "B0DHSCLFYG",
    "name": "F1® Williams Racing en Haas F1® racewagens",
@@ -4619,47 +4622,47 @@
    "age": 4,
    "pieces": 92,
    "image": "https://www.lego.com/cdn/cs/set/assets/blt473eac56e9b144c4/60464_Prod.png",
-   "checkedAt": "2026-11-24"
+   "checkedAt": "2026-12-21"
   },
   {
    "set": "60465",
-   "price": 34.8,
-   "strikethrough": 49.99,
+   "price": 49.99,
+   "strikethrough": null,
    "asin": "B0DWDDNK1Q",
    "name": "Ambulancevliegtuig",
    "theme": "overig",
    "age": 6,
    "pieces": 403,
    "image": "https://www.lego.com/cdn/cs/set/assets/blt0abe01f1b26ca98d/60465_Prod_en-gb.png",
-   "checkedAt": "2026-11-24"
+   "checkedAt": "2026-12-21"
   },
   {
    "set": "60466",
-   "price": 39.97,
-   "strikethrough": 59.99,
+   "price": 59.99,
+   "strikethrough": null,
    "asin": "B0DWF1T6CZ",
    "name": "Gele bulldozer",
    "theme": "overig",
    "age": 8,
    "pieces": 682,
    "image": "https://www.lego.com/cdn/cs/set/assets/blt753a816b6e10f6ae/60466_Prod_en-gb.png",
-   "checkedAt": "2026-11-24"
+   "checkedAt": "2026-12-21"
   },
   {
    "set": "60469",
-   "price": 56.95,
-   "strikethrough": 89.99,
+   "price": 89.99,
+   "strikethrough": null,
    "asin": "B0DWDGTJ4Z",
    "name": "Centraal station",
    "theme": "overig",
    "age": 7,
    "pieces": 752,
    "image": "https://www.lego.com/cdn/cs/set/assets/bltfa6a2e2bbc870765/60469_Prod_en-gb.png",
-   "checkedAt": "2026-11-24"
+   "checkedAt": "2026-12-21"
   },
   {
    "set": "60479",
-   "price": 12,
+   "price": 12.99,
    "strikethrough": 19.99,
    "asin": "B0FPXDHCX5",
    "name": "Politie gevangenentransport",
@@ -4667,11 +4670,11 @@
    "age": 6,
    "pieces": 198,
    "image": "https://www.lego.com/cdn/cs/set/assets/blt4a44579fc4feca81/60479_Prod_en-gb.png",
-   "checkedAt": "2026-11-24"
+   "checkedAt": "2026-12-21"
   },
   {
    "set": "60480",
-   "price": 19.99,
+   "price": 22.09,
    "strikethrough": 29.99,
    "asin": "B0FPXHZZFF",
    "name": "Gele graaflaadmachine",
@@ -4679,11 +4682,11 @@
    "age": 7,
    "pieces": 301,
    "image": "https://www.lego.com/cdn/cs/set/assets/blt2408ad6c4abbfd33/blta311a6424f975f77-60480_Prod_en-gb.png",
-   "checkedAt": "2026-11-24"
+   "checkedAt": "2026-12-21"
   },
   {
    "set": "60487",
-   "price": 10.56,
+   "price": 11,
    "strikethrough": 14.99,
    "asin": "B0FPXBMY57",
    "name": "Gele taxi",
@@ -4691,11 +4694,11 @@
    "age": 5,
    "pieces": 122,
    "image": "https://www.lego.com/cdn/cs/set/assets/blt186633b1202b74dd/60487_Prod_en-gb.png",
-   "checkedAt": "2026-11-24"
+   "checkedAt": "2026-12-21"
   },
   {
    "set": "60488",
-   "price": 12,
+   "price": 14.99,
    "strikethrough": 19.99,
    "asin": "B0FPXBGJFX",
    "name": "Snackbartruck",
@@ -4703,35 +4706,35 @@
    "age": 5,
    "pieces": 216,
    "image": "https://www.lego.com/cdn/cs/set/assets/blt95b5cf43f602d21b/60488_Prod_en-gb.png",
-   "checkedAt": "2026-11-24"
+   "checkedAt": "2026-12-21"
   },
   {
    "set": "60489",
-   "price": 17.99,
-   "strikethrough": 29.99,
+   "price": 31.95,
+   "strikethrough": null,
    "asin": "B0FPXH4F66",
    "name": "Straalvliegtuig vs. sportauto",
    "theme": "overig",
    "age": 6,
    "pieces": 259,
    "image": "https://www.lego.com/cdn/cs/set/assets/bltf28881bb9b9dc4cb/60489_Prod_en-gb.png",
-   "checkedAt": "2026-11-24"
+   "checkedAt": "2026-12-21"
   },
   {
    "set": "60490",
-   "price": 14.99,
-   "strikethrough": 24.99,
+   "price": 31.04,
+   "strikethrough": null,
    "asin": "B0FPXDXD3F",
    "name": "Sneeuwploeg",
    "theme": "overig",
    "age": 6,
    "pieces": 263,
    "image": "https://www.lego.com/cdn/cs/set/assets/bltb82af482d729cc82/60490_Prod_en-gb.png",
-   "checkedAt": "2026-11-24"
+   "checkedAt": "2026-12-21"
   },
   {
    "set": "60491",
-   "price": 14.36,
+   "price": 15,
    "strikethrough": 19.99,
    "asin": "B0FPXD23ST",
    "name": "Transportwagen voor motoren",
@@ -4739,11 +4742,11 @@
    "age": 4,
    "pieces": 88,
    "image": "https://www.lego.com/cdn/cs/set/assets/blt179fb3258b86f3d0/60491_Prod_en-gb.png",
-   "checkedAt": "2026-11-24"
+   "checkedAt": "2026-12-21"
   },
   {
    "set": "60492",
-   "price": 23.99,
+   "price": 22.49,
    "strikethrough": 29.99,
    "asin": "B0FPXHFCBV",
    "name": "Passagierstoestel",
@@ -4751,23 +4754,23 @@
    "age": 4,
    "pieces": 118,
    "image": "https://www.lego.com/cdn/cs/set/assets/blt436ec5ec60929bcb/bltbf50b6ba2985828a-60492_Prod_en-gb.png",
-   "checkedAt": "2026-11-24"
+   "checkedAt": "2026-12-21"
   },
   {
    "set": "60493",
-   "price": 29.95,
-   "strikethrough": 44.99,
+   "price": 45.98,
+   "strikethrough": null,
    "asin": "B0FPXFL5ZW",
    "name": "F1® displaytruck met Audi F1® racewagen",
    "theme": "overig",
    "age": 7,
    "pieces": 508,
    "image": "https://www.lego.com/cdn/cs/set/assets/blt77407eace9e6911a/60493_Prod.png",
-   "checkedAt": "2026-11-24"
+   "checkedAt": "2026-12-21"
   },
   {
    "set": "60494",
-   "price": 69,
+   "price": 79.99,
    "strikethrough": 119.99,
    "asin": "B0FPXG2Q6D",
    "name": "Kiepwagen en voorlader",
@@ -4775,11 +4778,11 @@
    "age": 8,
    "pieces": 1132,
    "image": "https://www.lego.com/cdn/cs/set/assets/blt847704be5dc15e1f/blt6045e3b889a69670-60494_Prod_en-gb.png",
-   "checkedAt": "2026-11-24"
+   "checkedAt": "2026-12-21"
   },
   {
    "set": "60496",
-   "price": 27,
+   "price": 32.99,
    "strikethrough": 49.99,
    "asin": "B0FPXF7Q9H",
    "name": "Pizzacentrale met voertuigen",
@@ -4787,7 +4790,7 @@
    "age": 6,
    "pieces": 494,
    "image": "https://www.lego.com/cdn/cs/set/assets/blt8d7652ca824f8909/blt0122db24849b46a8-60496_Prod_en-gb.png",
-   "checkedAt": "2026-11-24"
+   "checkedAt": "2026-12-21"
   },
   {
    "set": "60497",
@@ -4799,11 +4802,12 @@
    "age": 6,
    "pieces": 583,
    "image": "https://www.lego.com/cdn/cs/set/assets/blt7c848b40102af953/blt33a2eda4c9d743f2-60497_Prod_en-gb.png",
-   "checkedAt": "2026-11-24"
+   "checkedAt": "2026-12-21",
+   "stock": "out"
   },
   {
    "set": "60498",
-   "price": 14.99,
+   "price": 15.95,
    "strikethrough": 19.99,
    "asin": "B0FPXGS8Z3",
    "name": "Tractor",
@@ -4811,7 +4815,7 @@
    "age": 6,
    "pieces": 204,
    "image": "https://www.lego.com/cdn/cs/set/assets/blt2fc0d73b9ed92228/60498_Prod_en-gb.png",
-   "checkedAt": "2026-11-24"
+   "checkedAt": "2026-12-21"
   },
   {
    "set": "60499",
@@ -4823,11 +4827,12 @@
    "age": 7,
    "pieces": 691,
    "image": "https://www.lego.com/cdn/cs/set/assets/bltcb7c92b388c3caa7/60499_Prod_en-gb.png",
-   "checkedAt": "2026-11-24"
+   "checkedAt": "2026-12-21",
+   "stock": "out"
   },
   {
    "set": "60500",
-   "price": 17,
+   "price": 21.95,
    "strikethrough": 29.99,
    "asin": "B0FPXHJ3C2",
    "name": "De LEGO® bestelwagen",
@@ -4835,11 +4840,11 @@
    "age": 6,
    "pieces": 276,
    "image": "https://www.lego.com/cdn/cs/set/assets/blt40a8e521aa35c2ad/60500_Prod_en-gb.png",
-   "checkedAt": "2026-11-24"
+   "checkedAt": "2026-12-21"
   },
   {
    "set": "60504",
-   "price": 69.99,
+   "price": 72.99,
    "strikethrough": 109.99,
    "asin": "B0FPXF8YRH",
    "name": "Kustwacht reddingsboot met helikopter",
@@ -4847,11 +4852,11 @@
    "age": 7,
    "pieces": 742,
    "image": "https://www.lego.com/cdn/cs/set/assets/bltf30305d3326ff2af/60504_Prod_en-gb.png",
-   "checkedAt": "2026-11-24"
+   "checkedAt": "2026-12-21"
   },
   {
    "set": "60505",
-   "price": 44.99,
+   "price": 49.95,
    "strikethrough": 69.99,
    "asin": "B0FPXCRR93",
    "name": "Vliegtuig, servicewagen en hovercraft remix",
@@ -4859,7 +4864,7 @@
    "age": 7,
    "pieces": 990,
    "image": "https://www.lego.com/cdn/cs/set/assets/bltfa864b4b2110824e/60505_Prod_en-gb.png",
-   "checkedAt": "2026-11-24"
+   "checkedAt": "2026-12-21"
   },
   {
    "set": "60506",
@@ -4871,11 +4876,12 @@
    "age": 7,
    "pieces": 693,
    "image": "https://www.lego.com/cdn/cs/set/assets/blt0104106c069a5976/blt9b24b376a275fe12-60506_Prod_en-gb.png",
-   "checkedAt": "2026-11-24"
+   "checkedAt": "2026-12-21",
+   "stock": "out"
   },
   {
    "set": "60508",
-   "price": 124.99,
+   "price": 134,
    "strikethrough": 199.99,
    "asin": "B0FPXFQZFJ",
    "name": "Overval op politietrein",
@@ -4883,19 +4889,19 @@
    "age": 7,
    "pieces": 1313,
    "image": "https://www.lego.com/cdn/cs/set/assets/bltede96bac05a716d0/60508_Prod.png",
-   "checkedAt": "2026-11-24"
+   "checkedAt": "2026-12-21"
   },
   {
    "set": "60510",
-   "price": 19.99,
-   "strikethrough": 26.99,
+   "price": 46.45,
+   "strikethrough": null,
    "asin": "B0GGSTTS1R",
    "name": "LEGO® City Adventskalender 2026",
    "theme": "overig",
    "age": 5,
    "pieces": 252,
    "image": "https://www.lego.com/cdn/cs/set/assets/blt89ecb458625a72f5/blte2a9ca4bf40536af-60510_Box1_v39_en-us.png",
-   "checkedAt": "2026-11-24"
+   "checkedAt": "2026-12-21"
   },
   {
    "set": "60511",
@@ -4907,83 +4913,84 @@
    "age": 7,
    "pieces": 575,
    "image": "https://www.lego.com/cdn/cs/set/assets/blt3c20dfe8449e0184/bltd44a5963267013d3-60511_Prod_en-gb.png",
-   "checkedAt": "2026-11-24"
+   "checkedAt": "2026-12-21",
+   "stock": "out"
   },
   {
    "set": "71052",
-   "price": 2.5,
-   "strikethrough": 3.99,
+   "price": 7.86,
+   "strikethrough": null,
    "asin": "B0FPXDQDZG",
    "name": "Serie 29",
    "theme": "overig",
    "age": 6,
    "pieces": 8,
    "image": "https://www.lego.com/cdn/cs/set/assets/bltd96c757178715939/bltb0549d82daa2d4ff-71052_Prod_en-gb.png",
-   "checkedAt": "2026-11-24"
+   "checkedAt": "2026-12-21"
   },
   {
    "set": "71053",
-   "price": 3.59,
-   "strikethrough": 3.99,
+   "price": 3.99,
+   "strikethrough": null,
    "asin": "B0GGT42VWN",
    "name": "Shrek serie",
    "theme": "overig",
    "age": 6,
    "pieces": 7,
    "image": "https://www.lego.com/cdn/cs/set/assets/blt11defb77b4e145c4/blt4849c1b44cb1dbf6-71053_Prod_en-gb.png",
-   "checkedAt": "2026-11-24"
+   "checkedAt": "2026-12-21"
   },
   {
    "set": "71441",
-   "price": 38.99,
-   "strikethrough": 49.99,
+   "price": 63.99,
+   "strikethrough": null,
    "asin": "B0CWH17Z6F",
    "name": "Avonturen met interactieve LEGO® Peach™",
    "theme": "overig",
    "age": 6,
    "pieces": 208,
    "image": "https://www.lego.com/cdn/cs/set/assets/bltfb41c0e86b783a71/71441.png",
-   "checkedAt": "2026-11-24"
+   "checkedAt": "2026-12-21"
   },
   {
    "set": "71492",
-   "price": 32.49,
-   "strikethrough": 49.99,
+   "price": 50.15,
+   "strikethrough": null,
    "asin": "B0DWF1R89S",
    "name": "Mateo's vuurkameleon",
    "theme": "overig",
    "age": 7,
    "pieces": 443,
    "image": "https://www.lego.com/cdn/cs/set/assets/blt098353f01dc57b9e/71492_Prod_en-gb.png",
-   "checkedAt": "2026-11-24"
+   "checkedAt": "2026-12-21"
   },
   {
    "set": "71499",
-   "price": 64.95,
-   "strikethrough": 99.99,
+   "price": 101.86,
+   "strikethrough": null,
    "asin": "B0DRCV6PPY",
    "name": "Mateo's spuitbustruck",
    "theme": "overig",
    "age": 9,
    "pieces": 929,
    "image": "https://www.lego.com/cdn/cs/set/assets/bltbdd48d2c30cca0dc/71499_Prod_en-gb.png",
-   "checkedAt": "2026-11-24"
+   "checkedAt": "2026-12-21"
   },
   {
    "set": "71500",
-   "price": 97,
-   "strikethrough": 139.99,
+   "price": 146.99,
+   "strikethrough": null,
    "asin": "B0DWDQM2JW",
    "name": "Nachtmerrie haaienonderzeeër",
    "theme": "overig",
    "age": 9,
    "pieces": 1413,
    "image": "https://www.lego.com/cdn/cs/set/assets/bltc374a18928c9cdf8/71500_Prod_en-gb.png",
-   "checkedAt": "2026-11-24"
+   "checkedAt": "2026-12-21"
   },
   {
    "set": "71513",
-   "price": 34.95,
+   "price": 48.22,
    "strikethrough": 49.99,
    "asin": "B0FPXH4YJT",
    "name": "Nachtmerrie schorpioengraver",
@@ -4991,20 +4998,19 @@
    "age": 7,
    "pieces": 505,
    "image": "https://www.lego.com/cdn/cs/set/assets/bltbe7512c57ea50fe2/71513_Prod_en-gb.png",
-   "checkedAt": "2026-11-24",
-   "stock": "out"
+   "checkedAt": "2026-12-21"
   },
   {
    "set": "71515",
-   "price": 124.09,
-   "strikethrough": 139.99,
+   "price": 199.99,
+   "strikethrough": null,
    "asin": "B0FPXG554X",
    "name": "Tijgerhaaitank",
    "theme": "overig",
    "age": 9,
    "pieces": 1548,
    "image": "https://www.lego.com/cdn/cs/set/assets/blt8705672dafa0cdd8/71515_Prod_en-gb.png",
-   "checkedAt": "2026-11-24"
+   "checkedAt": "2026-12-21"
   },
   {
    "set": "71808",
@@ -5028,11 +5034,11 @@
    "age": 6,
    "pieces": 186,
    "image": "https://www.lego.com/cdn/cs/set/assets/blt0f6b5a166cfa4a25/71826_Prod_en-gb.png",
-   "checkedAt": "2026-11-24"
+   "checkedAt": "2026-12-21"
   },
   {
    "set": "71828",
-   "price": 15,
+   "price": 18.74,
    "strikethrough": 24.99,
    "asin": "B0DHSFRG9D",
    "name": "Lloyds pull-back racewagen",
@@ -5040,24 +5046,23 @@
    "age": 7,
    "pieces": 181,
    "image": "https://www.lego.com/cdn/cs/set/assets/blt9abebce4362751aa/71828_Prod_en-gb.png",
-   "checkedAt": "2026-11-24"
+   "checkedAt": "2026-12-21"
   },
   {
    "set": "71829",
-   "price": 12.95,
-   "strikethrough": 19.99,
+   "price": 19.99,
+   "strikethrough": null,
    "asin": "B0DHSC3ZSX",
    "name": "Lloyds groene bosdraak",
    "theme": "overig",
    "age": 6,
    "pieces": 128,
    "image": "https://www.lego.com/cdn/cs/set/assets/blt97457b5deff61b79/71829_Prod_en-gb.png",
-   "checkedAt": "2026-11-24",
-   "stock": "out"
+   "checkedAt": "2026-12-21"
   },
   {
    "set": "71830",
-   "price": 34.82,
+   "price": 36.73,
    "strikethrough": 49.99,
    "asin": "B0DHSCFMG6",
    "name": "Kai's mechastormvoertuig",
@@ -5065,62 +5070,59 @@
    "age": 7,
    "pieces": 333,
    "image": "https://www.lego.com/cdn/cs/set/assets/blt38238bd95f7d6c5d/71830_Prod_en-gb.png",
-   "checkedAt": "2026-11-24",
-   "stock": "out"
+   "checkedAt": "2026-12-21"
   },
   {
    "set": "71831",
-   "price": 29.99,
-   "strikethrough": 39.99,
+   "price": 39.99,
+   "strikethrough": null,
    "asin": "B0DHSDC4QB",
    "name": "Spinjitzu ninjatempel",
    "theme": "overig",
    "age": 4,
    "pieces": 158,
    "image": "https://www.lego.com/cdn/cs/set/assets/blt8658c3b995398361/71831_Prod_en-gb.png",
-   "checkedAt": "2026-11-24",
-   "stock": "out"
+   "checkedAt": "2026-12-21"
   },
   {
    "set": "71834",
-   "price": 62.99,
-   "strikethrough": 99.99,
+   "price": 119.99,
+   "strikethrough": null,
    "asin": "B0DHSBH37T",
    "name": "Zane's ultra-combomecha",
    "theme": "overig",
    "age": 9,
    "pieces": 1187,
    "image": "https://www.lego.com/cdn/cs/set/assets/blt76506be46cba5e04/71834_Prod_en-gb.png",
-   "checkedAt": "2026-11-24"
+   "checkedAt": "2026-12-21"
   },
   {
    "set": "71836",
-   "price": 64.99,
-   "strikethrough": 99.99,
+   "price": 119.99,
+   "strikethrough": null,
    "asin": "B0DHSCB8TD",
    "name": "Boogdraak van Concentratie",
    "theme": "overig",
    "age": 9,
    "pieces": 869,
    "image": "https://www.lego.com/cdn/cs/set/assets/blt91d399cd13b699b6/71836_prod.png",
-   "checkedAt": "2026-11-24"
+   "checkedAt": "2026-12-21"
   },
   {
    "set": "71839",
-   "price": 16.99,
-   "strikethrough": 19.99,
+   "price": 25.25,
+   "strikethrough": null,
    "asin": "B0DWDRZ3GC",
    "name": "Arins Spinjitzu strijdmecha",
    "theme": "overig",
    "age": 7,
    "pieces": 213,
    "image": "https://www.lego.com/cdn/cs/set/assets/blt01cdf2c60583e907/71839_Prod_en-gb.png",
-   "checkedAt": "2026-11-24",
-   "stock": "out"
+   "checkedAt": "2026-12-21"
   },
   {
    "set": "71846",
-   "price": 76.95,
+   "price": 119.9,
    "strikethrough": 119.99,
    "asin": "B0DWDQTCRV",
    "name": "De vuurriddermecha",
@@ -5128,24 +5130,23 @@
    "age": 14,
    "pieces": 996,
    "image": "https://www.lego.com/cdn/cs/set/assets/bltbd4be09b55a2a95b/71846_Prod_en-gb.png",
-   "checkedAt": "2026-11-24"
+   "checkedAt": "2026-12-21"
   },
   {
    "set": "71847",
-   "price": 104.98,
-   "strikethrough": 149.99,
+   "price": 169.99,
+   "strikethrough": null,
    "asin": "B0DWDS6X8Y",
    "name": "De drakenbewaker",
    "theme": "overig",
    "age": 14,
    "pieces": 1650,
    "image": "https://www.lego.com/cdn/cs/set/assets/bltf3d926151472c33c/71847_Prod_en-gb.png",
-   "checkedAt": "2026-11-24",
-   "stock": "out"
+   "checkedAt": "2026-12-21"
   },
   {
    "set": "71853",
-   "price": 12.95,
+   "price": 14.99,
    "strikethrough": 19.99,
    "asin": "B0FPXDPNP7",
    "name": "Jay's drakenmechastrijd",
@@ -5153,47 +5154,47 @@
    "age": 4,
    "pieces": 107,
    "image": "https://www.lego.com/cdn/cs/set/assets/blt273017c67b5d6a4b/71853_Prod.png",
-   "checkedAt": "2026-11-24"
+   "checkedAt": "2026-12-21"
   },
   {
    "set": "71854",
-   "price": 17,
-   "strikethrough": 29.99,
+   "price": 31.98,
+   "strikethrough": null,
    "asin": "B0FPXG2DNH",
    "name": "Cole's missiemecha en draak Zane",
    "theme": "overig",
    "age": 7,
    "pieces": 364,
    "image": "https://www.lego.com/cdn/cs/set/assets/blt679981dad8d2f71e/71854_Prod_en-gb.png",
-   "checkedAt": "2026-11-24"
+   "checkedAt": "2026-12-21"
   },
   {
    "set": "71856",
-   "price": 32.49,
-   "strikethrough": 49.99,
+   "price": 49.99,
+   "strikethrough": null,
    "asin": "B0FPXDLC39",
    "name": "Jay's transformerende auto",
    "theme": "overig",
    "age": 8,
    "pieces": 387,
    "image": "https://www.lego.com/cdn/cs/set/assets/blt40f371ab3978696c/71856_Prod_en-gb.png",
-   "checkedAt": "2026-11-24"
+   "checkedAt": "2026-12-21"
   },
   {
    "set": "71857",
-   "price": 51.72,
-   "strikethrough": 79.99,
+   "price": 79.99,
+   "strikethrough": null,
    "asin": "B0FPVT6L4X",
    "name": "Ninjavoertuigen bij de boomhut",
    "theme": "overig",
    "age": 7,
    "pieces": 642,
    "image": "https://www.lego.com/cdn/cs/set/assets/blt968dd9c2176f49ef/71857_Prod_en-gb.png",
-   "checkedAt": "2026-11-24"
+   "checkedAt": "2026-12-21"
   },
   {
    "set": "71858",
-   "price": 59.99,
+   "price": 68.2,
    "strikethrough": 99.99,
    "asin": "B0FPXCSQ6V",
    "name": "15-jarig jubileum: Smederij De Vier Wapens",
@@ -5201,7 +5202,7 @@
    "age": 14,
    "pieces": 1259,
    "image": "https://www.lego.com/cdn/cs/set/assets/blt79eb1e27fdb30cc6/71858_Prod_en-gb.png",
-   "checkedAt": "2026-11-24"
+   "checkedAt": "2026-12-21"
   },
   {
    "set": "71859",
@@ -5213,11 +5214,12 @@
    "age": 9,
    "pieces": 1050,
    "image": "https://www.lego.com/cdn/cs/set/assets/blt55cbf25c777dd296/71859_Prod_en-gb.png",
-   "checkedAt": "2026-11-24"
+   "checkedAt": "2026-12-21",
+   "stock": "out"
   },
   {
    "set": "71860",
-   "price": 78.98,
+   "price": 84.49,
    "strikethrough": 129.99,
    "asin": "B0FPXDV2NK",
    "name": "15-jarig jubileum: Lloyds reusachtige mecha",
@@ -5225,11 +5227,11 @@
    "age": 14,
    "pieces": 1293,
    "image": "https://www.lego.com/cdn/cs/set/assets/blt609389066eb25032/71860_Prod.png",
-   "checkedAt": "2026-11-24"
+   "checkedAt": "2026-12-21"
   },
   {
    "set": "71862",
-   "price": 7.02,
+   "price": 8.99,
    "strikethrough": 9.99,
    "asin": "B0FPXFP95Z",
    "name": "Lloyds drakenmecha strijdpakket",
@@ -5237,7 +5239,7 @@
    "age": 6,
    "pieces": 81,
    "image": "https://www.lego.com/cdn/cs/set/assets/blt31fa443e486f0de5/blt36509e5a33aa3598-71862_Prod_en-gb.png",
-   "checkedAt": "2026-11-24"
+   "checkedAt": "2026-12-21"
   },
   {
    "set": "71863",
@@ -5249,7 +5251,8 @@
    "age": 7,
    "pieces": 232,
    "image": "https://www.lego.com/cdn/cs/set/assets/bltcd55a8e48ba2dfbd/blt3d7c15f7cd3fbd7b-71863_Prod_en-gb.png",
-   "checkedAt": "2026-11-24"
+   "checkedAt": "2026-12-21",
+   "stock": "out"
   },
   {
    "set": "71867",
@@ -5261,7 +5264,8 @@
    "age": 14,
    "pieces": 691,
    "image": "https://www.lego.com/cdn/cs/set/assets/bltb06033460fa2b23f/blt79894081d06b9e54-71867_Prod_en-gb.png",
-   "checkedAt": "2026-11-24"
+   "checkedAt": "2026-12-21",
+   "stock": "out"
   },
   {
    "set": "71868",
@@ -5273,19 +5277,19 @@
    "age": 9,
    "pieces": 821,
    "image": "https://www.lego.com/cdn/cs/set/assets/blt70009e00006fc806/blt122ca73dce6af4fb-71868_Prod_en-gb.png",
-   "checkedAt": "2026-11-24"
+   "checkedAt": "2026-12-21"
   },
   {
    "set": "71869",
-   "price": 79.99,
-   "strikethrough": 129.99,
+   "price": 130.99,
+   "strikethrough": null,
    "asin": "B0FPXDTTPC",
    "name": "Land-Bounty",
    "theme": "overig",
    "age": 9,
    "pieces": 1214,
    "image": "https://www.lego.com/cdn/cs/set/assets/blt8dd8ede44a3ecac1/blt2708d07997a9387e-71869_Prod_en-gb.png",
-   "checkedAt": "2026-11-24"
+   "checkedAt": "2026-12-21"
   },
   {
    "set": "71870",
@@ -5297,11 +5301,11 @@
    "age": 12,
    "pieces": 1707,
    "image": "https://www.lego.com/cdn/cs/set/assets/bltf60e7d22f7473b49/bltb3acc6e016e85676-71870_Prod_en-gb.png",
-   "checkedAt": "2026-11-24"
+   "checkedAt": "2026-12-21"
   },
   {
    "set": "71871",
-   "price": 54.99,
+   "price": 61.95,
    "strikethrough": 89.99,
    "asin": "B0FPXG1KY3",
    "name": "Strijd bij het Drakenzwaard",
@@ -5309,11 +5313,11 @@
    "age": 9,
    "pieces": 1016,
    "image": "https://www.lego.com/cdn/cs/set/assets/blt65f309fef250a79b/blt6e3b5c4a46f9e0c5-71871_Prod_en-gb.png",
-   "checkedAt": "2026-11-24"
+   "checkedAt": "2026-12-21"
   },
   {
    "set": "71872",
-   "price": 135,
+   "price": 140.83,
    "strikethrough": 199.99,
    "asin": "B0FPXDFRHC",
    "name": "Ultra drakenstrijd",
@@ -5321,11 +5325,11 @@
    "age": 12,
    "pieces": 2178,
    "image": "https://www.lego.com/cdn/cs/set/assets/bltb895347975e9b56e/blt6c6d8825f3ae31df-71872_Prod_en-gb.png",
-   "checkedAt": "2026-11-24"
+   "checkedAt": "2026-12-21"
   },
   {
    "set": "72050",
-   "price": 130,
+   "price": 116,
    "strikethrough": 179.99,
    "asin": "B0FPXGBHMZ",
    "name": "Mario Kart™: Luigi en Mach 8",
@@ -5333,12 +5337,11 @@
    "age": 18,
    "pieces": 2234,
    "image": "https://www.lego.com/cdn/cs/set/assets/blt8b9de9e7d31005f9/72050_Prod.png",
-   "checkedAt": "2026-11-24",
-   "stock": "out"
+   "checkedAt": "2026-12-21"
   },
   {
    "set": "72051",
-   "price": 124.99,
+   "price": 124.95,
    "strikethrough": 169.99,
    "asin": "B0GGSCN1Q1",
    "name": "Donkey Kong™-arcadekast",
@@ -5346,11 +5349,11 @@
    "age": 18,
    "pieces": 1367,
    "image": "https://www.lego.com/cdn/cs/set/assets/blt40ba11f38226fc58/72051_Prod.png",
-   "checkedAt": "2026-11-24"
+   "checkedAt": "2026-12-21"
   },
   {
    "set": "75372",
-   "price": 17.95,
+   "price": 22.99,
    "strikethrough": 29.99,
    "asin": "B0CFVY784R",
    "name": "Clone Trooper™ & Battle Droid™ Battle Pack",
@@ -5358,11 +5361,11 @@
    "age": 7,
    "pieces": 215,
    "image": "https://www.lego.com/cdn/cs/set/assets/blt45a3f479c8d95dce/75372.png",
-   "checkedAt": "2026-11-24"
+   "checkedAt": "2026-12-21"
   },
   {
    "set": "75394",
-   "price": 148.99,
+   "price": 168.05,
    "strikethrough": 169.99,
    "asin": "B0CWH2RPVS",
    "name": "Imperial Star Destroyer™",
@@ -5370,24 +5373,23 @@
    "age": 10,
    "pieces": 1555,
    "image": "https://www.lego.com/cdn/cs/set/assets/bltb6f5dfaf01195072/75394_Prod.png",
-   "checkedAt": "2026-11-24"
+   "checkedAt": "2026-12-21"
   },
   {
    "set": "75400",
-   "price": 9.99,
-   "strikethrough": 14.99,
+   "price": 22.58,
+   "strikethrough": null,
    "asin": "B0DWDJVSVG",
    "name": "Plo Koons Jedi Starfighter™ microfighter",
    "theme": "overig",
    "age": 6,
    "pieces": 89,
    "image": "https://www.lego.com/cdn/cs/set/assets/bltd18c0e5a8d1cc2db/75400_Prod_en-gb.png",
-   "checkedAt": "2026-11-24",
-   "stock": "out"
+   "checkedAt": "2026-12-21"
   },
   {
    "set": "75403",
-   "price": 55.99,
+   "price": 64.99,
    "strikethrough": 99.99,
    "asin": "B0DHSDMSWQ",
    "name": "Grogu™ met zweefkinderwagen",
@@ -5395,7 +5397,7 @@
    "age": 10,
    "pieces": 1048,
    "image": "https://www.lego.com/cdn/cs/set/assets/blt15f914b936f5b57a/75403_Prod_en-gb.png",
-   "checkedAt": "2026-11-24"
+   "checkedAt": "2026-12-21"
   },
   {
    "set": "75407",
@@ -5407,11 +5409,12 @@
    "age": 18,
    "pieces": 700,
    "image": "https://www.lego.com/cdn/cs/set/assets/blt9ae67d7d9f7f24cc/75407_Prod_en-gb.png",
-   "checkedAt": "2026-11-24"
+   "checkedAt": "2026-12-21",
+   "stock": "out"
   },
   {
    "set": "75408",
-   "price": 49.99,
+   "price": 53.99,
    "strikethrough": 79.99,
    "asin": "B0DHSBVRFM",
    "name": "Jango Fett™ helm",
@@ -5419,43 +5422,43 @@
    "age": 18,
    "pieces": 616,
    "image": "https://www.lego.com/cdn/cs/set/assets/blt855daa4a629583f3/75408_Prod_en-gb.png",
-   "checkedAt": "2026-11-24"
+   "checkedAt": "2026-12-21"
   },
   {
    "set": "75410",
-   "price": 17.95,
-   "strikethrough": 29.99,
+   "price": 34.72,
+   "strikethrough": null,
    "asin": "B0DHSBCB59",
    "name": "Mando en Grogu's N-1 Starfighter™",
    "theme": "overig",
    "age": 4,
    "pieces": 92,
    "image": "https://www.lego.com/cdn/cs/set/assets/bltfc8f5b203cd252ca/75410_Prod_en-gb.png",
-   "checkedAt": "2026-11-24"
+   "checkedAt": "2026-12-21"
   },
   {
    "set": "75412",
-   "price": 12.99,
-   "strikethrough": 19.99,
+   "price": 19.99,
+   "strikethrough": null,
    "asin": "B0DWF1N45H",
    "name": "Death Trooper en Night Trooper Battle Pack",
    "theme": "overig",
    "age": 6,
    "pieces": 119,
    "image": "https://www.lego.com/cdn/cs/set/assets/blt4b92bb842cd8561f/75412_Prod_en-gb.png",
-   "checkedAt": "2026-11-24"
+   "checkedAt": "2026-12-21"
   },
   {
    "set": "75414",
-   "price": 36.95,
-   "strikethrough": 49.99,
+   "price": 52.8,
+   "strikethrough": null,
    "asin": "B0DWDJPVC8",
    "name": "The Force Burner Snowspeeder™",
    "theme": "overig",
    "age": 7,
    "pieces": 349,
    "image": "https://www.lego.com/cdn/cs/set/assets/blt833d87a2b9baebda/75414_Prod_en-gb.png",
-   "checkedAt": "2026-11-24"
+   "checkedAt": "2026-12-21"
   },
   {
    "set": "75416",
@@ -5467,11 +5470,12 @@
    "age": 10,
    "pieces": 1039,
    "image": "https://www.lego.com/cdn/cs/set/assets/blt01e041de08bd7aa0/75416_Prod_en-gb.png",
-   "checkedAt": "2026-11-24"
+   "checkedAt": "2026-12-21",
+   "stock": "out"
   },
   {
    "set": "75419",
-   "price": 835.99,
+   "price": 900,
    "strikethrough": 999.99,
    "asin": "B0FPXFMGVT",
    "name": "Death Star™",
@@ -5479,11 +5483,11 @@
    "age": 18,
    "pieces": 9023,
    "image": "https://www.lego.com/cdn/cs/set/assets/blt725a94446f56dbe2/75419_Prod.png",
-   "checkedAt": "2026-11-24"
+   "checkedAt": "2026-12-21"
   },
   {
    "set": "75428",
-   "price": 129.99,
+   "price": 123.99,
    "strikethrough": null,
    "asin": "B0DWDQ58Y4",
    "name": "Battle Droid™ met STAP",
@@ -5491,11 +5495,11 @@
    "age": 12,
    "pieces": 1088,
    "image": "https://www.lego.com/cdn/cs/set/assets/blt5677559d5974a4f3/75428_Prod_en-gb.png",
-   "checkedAt": "2026-11-24"
+   "checkedAt": "2026-12-21"
   },
   {
    "set": "75432",
-   "price": 43.99,
+   "price": 44.99,
    "strikethrough": 64.99,
    "asin": "B0DWF4GPYK",
    "name": "V-19 Torrent starfighter",
@@ -5503,7 +5507,7 @@
    "age": 9,
    "pieces": 567,
    "image": "https://www.lego.com/cdn/cs/set/assets/blt28d411b5749c5e6e/75432_Prod_en-gb.png",
-   "checkedAt": "2026-11-24"
+   "checkedAt": "2026-12-21"
   },
   {
    "set": "75437",
@@ -5515,11 +5519,12 @@
    "age": 7,
    "pieces": 207,
    "image": "https://www.lego.com/cdn/cs/set/assets/blt74204d585275936e/75437_Prod_en-gb.png",
-   "checkedAt": "2026-11-24"
+   "checkedAt": "2026-12-21",
+   "stock": "out"
   },
   {
    "set": "75443",
-   "price": 12.99,
+   "price": 14.99,
    "strikethrough": 19.99,
    "asin": "B0FPXFP3PP",
    "name": "Grogu's thuis",
@@ -5527,11 +5532,11 @@
    "age": 4,
    "pieces": 107,
    "image": "https://www.lego.com/cdn/cs/set/assets/blt5cfc120f8db94ad2/75443_Prod_en-gb.png",
-   "checkedAt": "2026-11-24"
+   "checkedAt": "2026-12-21"
   },
   {
    "set": "75444",
-   "price": 29.24,
+   "price": 31.95,
    "strikethrough": 44.99,
    "asin": "B0FPXF2J99",
    "name": "AT-RT™ aanval",
@@ -5539,11 +5544,11 @@
    "age": 7,
    "pieces": 297,
    "image": "https://www.lego.com/cdn/cs/set/assets/blt043955a8ee1e2706/blt1a085f1ef4d5c931-75444_Prod_en-gb.png",
-   "checkedAt": "2026-11-24"
+   "checkedAt": "2026-12-21"
   },
   {
    "set": "75445",
-   "price": 44.97,
+   "price": 52.95,
    "strikethrough": 74.99,
    "asin": "B0FPXBTTHZ",
    "name": "Anzellan ruimteschip",
@@ -5551,11 +5556,11 @@
    "age": 9,
    "pieces": 701,
    "image": "https://www.lego.com/cdn/cs/set/assets/blt8ff7e21f8488b900/75445_Prod.png",
-   "checkedAt": "2026-11-24"
+   "checkedAt": "2026-12-21"
   },
   {
    "set": "75446",
-   "price": 71.99,
+   "price": 79.99,
    "strikethrough": 129.99,
    "asin": "B0FPXFMP3M",
    "name": "Grogu™ als leerling van de Mandalorian",
@@ -5563,7 +5568,7 @@
    "age": 10,
    "pieces": 1200,
    "image": "https://www.lego.com/cdn/cs/set/assets/bltb65ce1284755d194/blta8d62a90e62e020c-75446_Prod_en-gb.png",
-   "checkedAt": "2026-11-24"
+   "checkedAt": "2026-12-21"
   },
   {
    "set": "75448",
@@ -5575,11 +5580,12 @@
    "age": 6,
    "pieces": 151,
    "image": "https://www.lego.com/cdn/cs/set/assets/blte3c4366369f7bc63/75448_Prod_en-gb.png",
-   "checkedAt": "2026-11-24"
+   "checkedAt": "2026-12-21",
+   "stock": "out"
   },
   {
    "set": "75449",
-   "price": 12,
+   "price": 14.99,
    "strikethrough": 19.99,
    "asin": "B0FPXDBMC9",
    "name": "Beleg van Mandalore Battle Pack",
@@ -5587,11 +5593,11 @@
    "age": 6,
    "pieces": 116,
    "image": "https://www.lego.com/cdn/cs/set/assets/blt0fdf83e6bf4515e8/75449_Prod_en-gb.png",
-   "checkedAt": "2026-11-24"
+   "checkedAt": "2026-12-21"
   },
   {
    "set": "75451",
-   "price": 34.2,
+   "price": 34.33,
    "strikethrough": 49.99,
    "asin": "B0GGSRJ24F",
    "name": "Paleis van de Hutt Sentry Droid confrontatie",
@@ -5599,11 +5605,11 @@
    "age": 9,
    "pieces": 415,
    "image": "https://www.lego.com/cdn/cs/set/assets/bltcbdf08565d92df57/75451_Prod.png",
-   "checkedAt": "2026-11-24"
+   "checkedAt": "2026-12-21"
   },
   {
    "set": "75452",
-   "price": 54.99,
+   "price": 62.99,
    "strikethrough": 89.99,
    "asin": "B0FPXFW6PM",
    "name": "BB-8™ Astromech Droid",
@@ -5611,11 +5617,11 @@
    "age": 10,
    "pieces": 569,
    "image": "https://www.lego.com/cdn/cs/set/assets/bltaeaf94035320fce0/75452_Prod_en-gb.png",
-   "checkedAt": "2026-11-24"
+   "checkedAt": "2026-12-21"
   },
   {
    "set": "75456",
-   "price": 23.58,
+   "price": 29.9,
    "strikethrough": 34.99,
    "asin": "B0GGSK4J2N",
    "name": "LEGO® Star Wars™ Adventskalender 2026",
@@ -5623,12 +5629,11 @@
    "age": 6,
    "pieces": 293,
    "image": "https://www.lego.com/cdn/cs/set/assets/bltc5633fee6fa8abc1/blt691e598d84db744d-75456_Prod_en-gb.png",
-   "checkedAt": "2026-11-24",
-   "stock": "out"
+   "checkedAt": "2026-12-21"
   },
   {
    "set": "75636",
-   "price": 21.95,
+   "price": 28.9,
    "strikethrough": 29.99,
    "asin": "B0DWDRZQYP",
    "name": "Hut in Windmolendorp",
@@ -5636,12 +5641,11 @@
    "age": 8,
    "pieces": 299,
    "image": "https://www.lego.com/cdn/cs/set/assets/blt0feb85637d359729/75636_Prod_en-gb.png",
-   "checkedAt": "2026-11-24",
-   "stock": "out"
+   "checkedAt": "2026-12-21"
   },
   {
    "set": "75641",
-   "price": 23.69,
+   "price": 20.95,
    "strikethrough": 29.99,
    "asin": "B0GGPBWL13",
    "name": "De schuilplaats van Dr. Hiriluk",
@@ -5649,11 +5653,11 @@
    "age": 9,
    "pieces": 271,
    "image": "https://www.lego.com/cdn/cs/set/assets/blt59758844342bc6b4/blt8bb61c22405ce956-75641_Prod_en-gb.png",
-   "checkedAt": "2026-11-24"
+   "checkedAt": "2026-12-21"
   },
   {
    "set": "75644",
-   "price": 60.99,
+   "price": 56,
    "strikethrough": 79.99,
    "asin": "B0GGSL5HLJ",
    "name": "Dorry vs. Brogy – Reuzen van Kleine Gaarde",
@@ -5661,8 +5665,7 @@
    "age": 9,
    "pieces": 733,
    "image": "https://www.lego.com/cdn/cs/set/assets/blta76bbeaec518a27c/75644_Prod.png",
-   "checkedAt": "2026-11-24",
-   "stock": "out"
+   "checkedAt": "2026-12-21"
   },
   {
    "set": "75645",
@@ -5674,11 +5677,12 @@
    "age": 9,
    "pieces": 1038,
    "image": "https://www.lego.com/cdn/cs/set/assets/bltb82af25ae4f0e82b/blt6411630c5fe4ea67-75645_Prod_en-gb.png",
-   "checkedAt": "2026-11-24"
+   "checkedAt": "2026-12-21",
+   "stock": "out"
   },
   {
    "set": "75646",
-   "price": 117.99,
+   "price": 111,
    "strikethrough": 169.99,
    "asin": "B0GGSFQR8L",
    "name": "Het slagschip van Garp",
@@ -5686,7 +5690,7 @@
    "age": 9,
    "pieces": 1705,
    "image": "https://www.lego.com/cdn/cs/set/assets/blt42c8b85302b0039f/blt1bcd427fbf52cb6e-75646_Prod_en-gb.png",
-   "checkedAt": "2026-11-24"
+   "checkedAt": "2026-12-21"
   },
   {
    "set": "75684",
@@ -5698,19 +5702,19 @@
    "age": 9,
    "pieces": 945,
    "image": "https://www.lego.com/cdn/cs/set/assets/blt8733175bceb3eb21/75684_Prod.png",
-   "checkedAt": "2026-11-24"
+   "checkedAt": "2026-12-21"
   },
   {
    "set": "75685",
-   "price": 119,
-   "strikethrough": 149.99,
+   "price": 159.99,
+   "strikethrough": null,
    "asin": "B0DWDTVVTB",
    "name": "Emerald City muurkunst",
    "theme": "overig",
    "age": 18,
    "pieces": 1518,
    "image": "https://www.lego.com/cdn/cs/set/assets/blt6cb8355ed4a686b5/75685_Prod_en-gb.png",
-   "checkedAt": "2026-11-24"
+   "checkedAt": "2026-12-21"
   },
   {
    "set": "75687",
@@ -5722,24 +5726,24 @@
    "age": 7,
    "pieces": 228,
    "image": "https://www.lego.com/cdn/cs/set/assets/blt0a108775484ca5af/75687_Prod_en-gb.png",
-   "checkedAt": "2026-11-24"
+   "checkedAt": "2026-12-21",
+   "stock": "out"
   },
   {
    "set": "76303",
-   "price": 39.99,
-   "strikethrough": 59.99,
+   "price": 59.99,
+   "strikethrough": null,
    "asin": "B0DHSF4FYN",
    "name": "Batman™ Tumbler vs. Two-Face™ en The Joker™",
    "theme": "overig",
    "age": 8,
    "pieces": 429,
    "image": "https://www.lego.com/cdn/cs/set/assets/blt6f3ee52e95ff88f6/76303_Prod_en-gb.png",
-   "checkedAt": "2026-11-24",
-   "stock": "out"
+   "checkedAt": "2026-12-21"
   },
   {
    "set": "76304",
-   "price": 71.99,
+   "price": 64.95,
    "strikethrough": 99.99,
    "asin": "B0DWF67TQM",
    "name": "Batman Forever™ Batmobile™",
@@ -5747,24 +5751,23 @@
    "age": 12,
    "pieces": 909,
    "image": "https://www.lego.com/cdn/cs/set/assets/bltadc1db6fcaf2a3ad/76304_Prod.png",
-   "checkedAt": "2026-11-24"
+   "checkedAt": "2026-12-21"
   },
   {
    "set": "76307",
-   "price": 10.39,
-   "strikethrough": 14.99,
+   "price": 14.99,
+   "strikethrough": null,
    "asin": "B0DHSCHKV6",
    "name": "Iron Man mecha vs. Ultron",
    "theme": "overig",
    "age": 6,
    "pieces": 101,
    "image": "https://www.lego.com/cdn/cs/set/assets/blt43b12ae3fe64c2ca/76307_Prod_en-gb.png",
-   "checkedAt": "2026-11-24",
-   "stock": "out"
+   "checkedAt": "2026-12-21"
   },
   {
    "set": "76308",
-   "price": 13.99,
+   "price": 14.11,
    "strikethrough": 14.99,
    "asin": "B0DHSDFNW1",
    "name": "Spider-Man mecha vs. Anti-Venom",
@@ -5772,100 +5775,95 @@
    "age": 6,
    "pieces": 107,
    "image": "https://www.lego.com/cdn/cs/set/assets/blt329716dcd71e652a/76308_Prod_en-gb.png",
-   "checkedAt": "2026-11-24",
-   "stock": "out"
+   "checkedAt": "2026-12-21"
   },
   {
    "set": "76309",
-   "price": 19.99,
-   "strikethrough": 29.99,
+   "price": 29.99,
+   "strikethrough": null,
    "asin": "B0DHSC1BF8",
    "name": "Spider-Man vs. Venoms klassieke auto",
    "theme": "overig",
    "age": 7,
    "pieces": 254,
    "image": "https://www.lego.com/cdn/cs/set/assets/blte9af60604dfa1359/76309_Prod_en-gb.png",
-   "checkedAt": "2026-11-24",
-   "stock": "out"
+   "checkedAt": "2026-12-21"
   },
   {
    "set": "76315",
-   "price": 39.99,
-   "strikethrough": 54.99,
+   "price": 69.99,
+   "strikethrough": null,
    "asin": "B0DHSDK7GR",
    "name": "Iron Mans laboratorium: harnasruimte",
    "theme": "overig",
    "age": 8,
    "pieces": 384,
    "image": "https://www.lego.com/cdn/cs/set/assets/blt52605e2f8ad36100/76315_Prod_en-gb.png",
-   "checkedAt": "2026-11-24"
+   "checkedAt": "2026-12-21"
   },
   {
    "set": "76316",
-   "price": 44.95,
-   "strikethrough": 59.99,
+   "price": 64.99,
+   "strikethrough": null,
    "asin": "B0DHSCW9RX",
    "name": "Fantastic Four vs. Galactus bouwfiguur",
    "theme": "overig",
    "age": 9,
    "pieces": 427,
    "image": "https://www.lego.com/cdn/cs/set/assets/blt7b60d9815f14e762/76316_Prod.png",
-   "checkedAt": "2026-11-24",
-   "stock": "out"
+   "checkedAt": "2026-12-21"
   },
   {
    "set": "76319",
-   "price": 21.95,
-   "strikethrough": 34.99,
+   "price": 37.99,
+   "strikethrough": null,
    "asin": "B0DWF1VKLS",
    "name": "Captain America vs. Thanos",
    "theme": "overig",
    "age": 4,
    "pieces": 107,
    "image": "https://www.lego.com/cdn/cs/set/assets/bltcd2dffb9f234ca4e/76319_Prod.png",
-   "checkedAt": "2026-11-24"
+   "checkedAt": "2026-12-21"
   },
   {
    "set": "76320",
-   "price": 15.99,
-   "strikethrough": 19.99,
+   "price": 25.99,
+   "strikethrough": null,
    "asin": "B0DWF4HG57",
    "name": "Iron Man en War Machine vs. Hammer Drones",
    "theme": "overig",
    "age": 7,
    "pieces": 204,
    "image": "https://www.lego.com/cdn/cs/set/assets/blt432d46fc27e0198a/76320_Prod.png",
-   "checkedAt": "2026-11-24",
-   "stock": "out"
+   "checkedAt": "2026-12-21"
   },
   {
    "set": "76322",
-   "price": 34.99,
-   "strikethrough": 49.99,
+   "price": 53.99,
+   "strikethrough": null,
    "asin": "B0DWF1V6CT",
    "name": "Avengers: Endgame Thor vs. Chitauri",
    "theme": "overig",
    "age": 8,
    "pieces": 373,
    "image": "https://www.lego.com/cdn/cs/set/assets/blt4eadbda3e25bb536/76322_Prod.png",
-   "checkedAt": "2026-11-24",
-   "stock": "out"
+   "checkedAt": "2026-12-21"
   },
   {
    "set": "76327",
-   "price": 54.99,
-   "strikethrough": 59.99,
+   "price": 79.99,
+   "strikethrough": null,
    "asin": "B0DHZ5X3K3",
    "name": "Iron Man MK4 buste",
    "theme": "overig",
    "age": 18,
    "pieces": 436,
    "image": "https://www.lego.com/cdn/cs/set/assets/bltfa071cc60deb491e/76327_Prod_en-gb.png",
-   "checkedAt": "2026-11-24"
+   "checkedAt": "2026-12-21"
   },
   {
    "set": "76330",
-   "price": 46.99,
+   "price": 52.99,
    "strikethrough": 79.99,
    "asin": "B0FPXD2Y9T",
    "name": "Batman™ logo",
@@ -5873,11 +5871,11 @@
    "age": 12,
    "pieces": 678,
    "image": "https://www.lego.com/cdn/cs/set/assets/bltff7d13b0a317c0a6/76330_Prod_en-gb.png",
-   "checkedAt": "2026-11-24"
+   "checkedAt": "2026-12-21"
   },
   {
    "set": "76331",
-   "price": 19.99,
+   "price": 24.95,
    "strikethrough": 29.99,
    "asin": "B0FPXFHX1B",
    "name": "Batman v Superman™ Batmobile™",
@@ -5885,31 +5883,31 @@
    "age": 9,
    "pieces": 220,
    "image": "https://www.lego.com/cdn/cs/set/assets/blt317e9db487b5d4a2/76331_Prod_en-gb.png",
-   "checkedAt": "2026-11-24"
+   "checkedAt": "2026-12-21"
   },
   {
    "set": "76332",
-   "price": 24.95,
-   "strikethrough": 29.99,
+   "price": 30.19,
+   "strikethrough": null,
    "asin": "B0FPXG53K5",
    "name": "The Batman – Batmobile™",
    "theme": "overig",
    "age": 9,
    "pieces": 330,
    "image": "https://www.lego.com/cdn/cs/set/assets/bltabe47b64c2db06e9/76332_Prod_en-gb.png",
-   "checkedAt": "2026-11-24"
+   "checkedAt": "2026-12-21"
   },
   {
    "set": "76336",
-   "price": 16.95,
-   "strikethrough": 19.99,
+   "price": 25.99,
+   "strikethrough": null,
    "asin": "B0FPXLGSNX",
    "name": "Spider-Man auto vs. Venomized Wolverine",
    "theme": "overig",
    "age": 7,
    "pieces": 134,
    "image": "https://www.lego.com/cdn/cs/set/assets/blte4034fd5a66d2eb3/76336_Prod_en-gb.png",
-   "checkedAt": "2026-11-24"
+   "checkedAt": "2026-12-21"
   },
   {
    "set": "76337",
@@ -5921,7 +5919,8 @@
    "age": 6,
    "pieces": 135,
    "image": "https://www.lego.com/cdn/cs/set/assets/blt071362fc54fbb4e1/76337_Prod_en-gb.png",
-   "checkedAt": "2026-11-24"
+   "checkedAt": "2026-12-21",
+   "stock": "out"
   },
   {
    "set": "76338",
@@ -5933,11 +5932,12 @@
    "age": 6,
    "pieces": 315,
    "image": "https://www.lego.com/cdn/cs/set/assets/blt998df642757b7cdf/76338_Prod_en-gb.png",
-   "checkedAt": "2026-11-24"
+   "checkedAt": "2026-12-21",
+   "stock": "out"
   },
   {
    "set": "76339",
-   "price": 43.98,
+   "price": 44.85,
    "strikethrough": 69.99,
    "asin": "B0GGSL87HR",
    "name": "The Fantastic Four H.E.R.B.I.E.",
@@ -5945,32 +5945,31 @@
    "age": 10,
    "pieces": 747,
    "image": "https://www.lego.com/cdn/cs/set/assets/blt085f29171651abc0/76339_Prod.png",
-   "checkedAt": "2026-11-24"
+   "checkedAt": "2026-12-21"
   },
   {
    "set": "76340",
-   "price": 23.58,
-   "strikethrough": 34.99,
+   "price": 49.99,
+   "strikethrough": null,
    "asin": "B0GGSM14GC",
    "name": "LEGO® ǀ Marvel Adventskalender 2026",
    "theme": "overig",
    "age": 6,
    "pieces": 317,
    "image": "https://www.lego.com/cdn/cs/set/assets/blt2a7ca384045cfc3e/blt91ca18fede88b80f-76340_Box1_v39_en-gb.png",
-   "checkedAt": "2026-11-24",
-   "stock": "out"
+   "checkedAt": "2026-12-21"
   },
   {
    "set": "76341",
-   "price": 35.99,
-   "strikethrough": 59.99,
+   "price": 64.34,
+   "strikethrough": null,
    "asin": "B0FPXF62K2",
    "name": "Groot in Ravager jumpsuit",
    "theme": "overig",
    "age": 10,
    "pieces": 604,
    "image": "https://www.lego.com/cdn/cs/set/assets/bltfdc3dfd99aac9d44/76341_Prod.png",
-   "checkedAt": "2026-11-24"
+   "checkedAt": "2026-12-21"
   },
   {
    "set": "76342",
@@ -5982,19 +5981,20 @@
    "age": 10,
    "pieces": 781,
    "image": "https://www.lego.com/cdn/cs/set/assets/blt74be7e0374bd82ac/76342_Prod_en-gb.png",
-   "checkedAt": "2026-11-24"
+   "checkedAt": "2026-12-21",
+   "stock": "out"
   },
   {
    "set": "76343",
-   "price": 38.66,
-   "strikethrough": 49.99,
+   "price": 57.14,
+   "strikethrough": null,
    "asin": "B0FPXFWSHG",
    "name": "Ultieme strijd: Hulkbuster vs. Hulk",
    "theme": "overig",
    "age": 9,
    "pieces": 413,
    "image": "https://www.lego.com/cdn/cs/set/assets/blt0cd25e92e7f9ad5c/76343_Prod_en-gb.png",
-   "checkedAt": "2026-11-24"
+   "checkedAt": "2026-12-21"
   },
   {
    "set": "76344",
@@ -6006,12 +6006,12 @@
    "age": 18,
    "pieces": 1297,
    "image": "https://www.lego.com/cdn/cs/set/assets/bltce8022e1d28c430d/76344_Prod_en-gb.png",
-   "checkedAt": "2026-11-24",
+   "checkedAt": "2026-12-21",
    "stock": "out"
   },
   {
    "set": "76345",
-   "price": 41.95,
+   "price": 34.95,
    "strikethrough": 49.99,
    "asin": "B0GGSBQKYV",
    "name": "Doctor Doom buste",
@@ -6019,7 +6019,7 @@
    "age": 18,
    "pieces": 379,
    "image": "https://www.lego.com/cdn/cs/set/assets/blta7a2a9ec28607b76/bltaa1f5d2205b08b15-76345_Prod_en-gb.png",
-   "checkedAt": "2026-11-24"
+   "checkedAt": "2026-12-21"
   },
   {
    "set": "76346",
@@ -6031,7 +6031,8 @@
    "age": 12,
    "pieces": 813,
    "image": "https://www.lego.com/cdn/cs/set/assets/blt585a9a54e5181812/76346_Prod.png",
-   "checkedAt": "2026-11-24"
+   "checkedAt": "2026-12-21",
+   "stock": "out"
   },
   {
    "set": "76347",
@@ -6043,21 +6044,20 @@
    "age": 9,
    "pieces": 433,
    "image": "https://www.lego.com/cdn/cs/set/assets/bltbfa25eafbbe050a9/blt0b01e7e47f3494e9-76347_Prod_en-gb.png",
-   "checkedAt": "2026-11-24",
+   "checkedAt": "2026-12-21",
    "stock": "out"
   },
   {
    "set": "76350",
-   "price": 66.32,
-   "strikethrough": 89.99,
+   "price": 90.99,
+   "strikethrough": null,
    "asin": "B0FTFSDHK7",
    "name": "Spider-Man vs. Hulk ultieme confrontatie",
    "theme": "overig",
    "age": 8,
    "pieces": 534,
    "image": "https://www.lego.com/cdn/cs/set/assets/bltdebaf770fcfbc39e/76350_Prod.png",
-   "checkedAt": "2026-11-24",
-   "stock": "out"
+   "checkedAt": "2026-12-21"
   },
   {
    "set": "76352",
@@ -6069,36 +6069,36 @@
    "age": 12,
    "pieces": 954,
    "image": "https://www.lego.com/cdn/cs/set/assets/bltf041c34546857793/76352_Prod.png",
-   "checkedAt": "2026-11-24"
+   "checkedAt": "2026-12-21",
+   "stock": "out"
   },
   {
    "set": "76442",
-   "price": 14.99,
-   "strikethrough": 19.99,
+   "price": 19.99,
+   "strikethrough": null,
    "asin": "B0DHSFF382",
    "name": "Kasteel Zweinstein™: toverspreukenles",
    "theme": "overig",
    "age": 8,
    "pieces": 204,
    "image": "https://www.lego.com/cdn/cs/set/assets/blt271da676b8133ad2/76442_Prod_en-gb.png",
-   "checkedAt": "2026-11-24",
-   "stock": "out"
+   "checkedAt": "2026-12-21"
   },
   {
    "set": "76459",
-   "price": 12,
-   "strikethrough": 19.99,
+   "price": 25.02,
+   "strikethrough": null,
    "asin": "B0FPXG2R7J",
    "name": "Hagrid™ en Harry's Ligusterlaan ontsnapping",
    "theme": "overig",
    "age": 8,
    "pieces": 124,
    "image": "https://www.lego.com/cdn/cs/set/assets/bltd5fb54bc5265b6e9/76459_Prod_en-gb.png",
-   "checkedAt": "2026-11-24"
+   "checkedAt": "2026-12-21"
   },
   {
    "set": "76460",
-   "price": 12.99,
+   "price": 10.99,
    "strikethrough": 14.99,
    "asin": "B0FPXDX74V",
    "name": "Kasteel Zweinstein™: Sorteerhoedceremonie",
@@ -6106,11 +6106,11 @@
    "age": 7,
    "pieces": 124,
    "image": "https://www.lego.com/cdn/cs/set/assets/blt9a5bc9861ba9f600/76460_Prod_en-gb.png",
-   "checkedAt": "2026-11-24"
+   "checkedAt": "2026-12-21"
   },
   {
    "set": "76461",
-   "price": 19.99,
+   "price": 20.95,
    "strikethrough": 29.99,
    "asin": "B0FPXGPT4J",
    "name": "Keltisch Aardmannetje",
@@ -6118,7 +6118,7 @@
    "age": 8,
    "pieces": 320,
    "image": "https://www.lego.com/cdn/cs/set/assets/blt928a2eac4f906fc2/76461_Prod_en-gb.png",
-   "checkedAt": "2026-11-24"
+   "checkedAt": "2026-12-21"
   },
   {
    "set": "76462",
@@ -6130,19 +6130,20 @@
    "age": 12,
    "pieces": 545,
    "image": "https://www.lego.com/cdn/cs/set/assets/bltd44742be587c1885/blt8109326057a1ec3f-76462_Prod_en-gb.png",
-   "checkedAt": "2026-11-24"
+   "checkedAt": "2026-12-21",
+   "stock": "out"
   },
   {
    "set": "76464",
-   "price": 39.99,
-   "strikethrough": 59.99,
+   "price": 62.53,
+   "strikethrough": null,
    "asin": "B0FPVT4VG7",
    "name": "Ketel met geheim toverdrankenklaslokaal",
    "theme": "overig",
    "age": 10,
    "pieces": 652,
    "image": "https://www.lego.com/cdn/cs/set/assets/blt4569ff27af2c7298/76464_Prod_en-gb.png",
-   "checkedAt": "2026-11-24"
+   "checkedAt": "2026-12-21"
   },
   {
    "set": "76469",
@@ -6154,23 +6155,24 @@
    "age": 8,
    "pieces": 379,
    "image": "https://www.lego.com/cdn/cs/set/assets/bltad700a75d2fe47e4/blt46c340d866ff0c2f-76469_Prod_en-gb.png",
-   "checkedAt": "2026-11-24"
+   "checkedAt": "2026-12-21",
+   "stock": "out"
   },
   {
    "set": "76784",
-   "price": 14.99,
-   "strikethrough": 24.99,
+   "price": 31.99,
+   "strikethrough": null,
    "asin": "B0DWDWWLZT",
    "name": "Zwarte dahlia",
    "theme": "overig",
    "age": 9,
    "pieces": 358,
    "image": "https://www.lego.com/cdn/cs/set/assets/blt7b4451ac435d0976/76784_Prod.png",
-   "checkedAt": "2026-11-24"
+   "checkedAt": "2026-12-21"
   },
   {
    "set": "76787",
-   "price": 30.35,
+   "price": 29.95,
    "strikethrough": 39.99,
    "asin": "B0GGSZKM7Z",
    "name": "Wednesdays rugzak",
@@ -6178,7 +6180,7 @@
    "age": 9,
    "pieces": 401,
    "image": "https://www.lego.com/cdn/cs/set/assets/blt454ff9d60950120b/76787_Prod.png",
-   "checkedAt": "2026-11-24"
+   "checkedAt": "2026-12-21"
   },
   {
    "set": "76788",
@@ -6190,33 +6192,31 @@
    "age": 10,
    "pieces": 890,
    "image": "https://www.lego.com/cdn/cs/set/assets/bltf1f4a0b23741fb92/76788_Prod.png",
-   "checkedAt": "2026-11-24"
+   "checkedAt": "2026-12-21"
   },
   {
    "set": "76969",
-   "price": 29.85,
-   "strikethrough": 44.99,
+   "price": 45.11,
+   "strikethrough": null,
    "asin": "B0DHSDPD93",
    "name": "Dinosaurusfossielen: Triceratops schedel",
    "theme": "overig",
    "age": 9,
    "pieces": 468,
    "image": "https://www.lego.com/cdn/cs/set/assets/blta858c81e5621fe72/76969_Prod.png",
-   "checkedAt": "2026-11-24",
-   "stock": "out"
+   "checkedAt": "2026-12-21"
   },
   {
    "set": "76972",
-   "price": 24.99,
-   "strikethrough": 34.99,
+   "price": 41.99,
+   "strikethrough": null,
    "asin": "B0DNZS14DR",
    "name": "Offroad raptorontsnapping",
    "theme": "overig",
    "age": 6,
    "pieces": 285,
    "image": "https://www.lego.com/cdn/cs/set/assets/bltebfe2970ef5976fe/76972_Prod.png",
-   "checkedAt": "2026-11-24",
-   "stock": "out"
+   "checkedAt": "2026-12-21"
   },
   {
    "set": "76975",
@@ -6625,7 +6625,8 @@
    "age": 5,
    "pieces": 112,
    "image": "https://www.lego.com/cdn/cs/set/assets/blt46e248e8f0fcec94/60304.jpg",
-   "checkedAt": "2026-12-02"
+   "checkedAt": "2026-12-21",
+   "strikethrough": null
   },
   {
    "set": "76424",
@@ -6636,7 +6637,8 @@
    "age": 7,
    "pieces": 165,
    "image": "https://www.lego.com/cdn/cs/set/assets/blt44c922efc70452ac/76424.png",
-   "checkedAt": "2026-12-02"
+   "checkedAt": "2026-12-21",
+   "stock": "out"
   }
  ]
 }

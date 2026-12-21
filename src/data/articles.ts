@@ -4683,4 +4683,125 @@ export const ARTICLES: Article[] = [
       }
     }
   },
+  {
+    "id": "bol-below-rrp-2026-12-21",
+    "published": "2026-12-21T08:10:00.000Z",
+    "updated": "2026-12-21T08:10:00.000Z",
+    "text": {
+      "nl": {
+        "slug": "lego-sets-bij-bol-onder-de-adviesprijs-21-december",
+        "title": "Vijf LEGO-sets die bij bol minstens 43 procent onder de adviesprijs staan",
+        "summary": "Vijf LEGO-sets staan op 21 december bij bol.com/be minstens 43 procent onder de adviesprijs, van de helm van Lando Norris tot de Empire State Building.",
+        "body": [
+          {
+            "p": "Op 21 december 2026 staan er opnieuw LEGO-sets ruim onder de adviesprijs bij bol.com/be. Hieronder staan vijf sets die bol zelf verkoopt en die minstens 43 procent onder de adviesprijs staan. Sets uit eerdere overzichten laten we weg. De verzending is bij alle vijf inbegrepen, want elke set kost meer dan € 25."
+          },
+          {
+            "h2": "De vijf sets, van groot naar klein verschil in procent"
+          },
+          {
+            "ul": [
+              "McLaren Mastercard F1® Team helm van Lando Norris (43023): € 43,99 bij bol, adviesprijs € 89,99. Dat is € 46,00 lager, ongeveer 51 procent.",
+              "Empire State Building (21046): € 183,50 bij bol, adviesprijs € 357,54. Dat is € 174,04 lager, ongeveer 49 procent.",
+              "Stitch (43249): € 34,99 bij bol, adviesprijs € 64,99. Dat is € 30,00 lager, ongeveer 46 procent.",
+              "Bloemenwand (11503): € 49,99 bij bol, adviesprijs € 89,99. Dat is € 40,00 lager, ongeveer 44 procent.",
+              "15-jarig jubileum: X-1 Ninja Charger (71867): € 44,99 bij bol, adviesprijs € 79,99. Dat is € 35,00 lager, ongeveer 44 procent."
+            ]
+          },
+          {
+            "h2": "Wat opvalt"
+          },
+          {
+            "ul": [
+              "De Empire State Building (21046) heeft met € 174,04 het grootste verschil in euro. De adviesprijs is hier die van de bol-pagina.",
+              "De Bloemenwand (11503) is met 18 jaar en ouder een set voor volwassen bouwers.",
+              "De helm van Lando Norris (43023) en de X-1 Ninja Charger (71867) zijn sets vanaf 14 jaar, Stitch (43249) is een set vanaf 9 jaar."
+            ]
+          },
+          {
+            "h2": "Zo lees je deze prijzen"
+          },
+          {
+            "p": "De adviesprijs is de prijs die bol bij de set toont. Een winkel mag zelf kiezen wat hij vraagt en past prijzen vaak van dag tot dag aan. Alle bedragen komen uit onze prijscontrole van 21 december 2026 bij bol.com/be. Kijk de actuele prijs dus altijd na bij de winkel voor je bestelt. Op buildthatset zie je per set de prijzen van de shops naast elkaar."
+          }
+        ]
+      },
+      "fr": {
+        "slug": "sets-lego-chez-bol-sous-le-prix-conseille-21-decembre",
+        "title": "Cinq sets LEGO au moins 43 % sous le prix conseillé chez bol",
+        "summary": "Le 21 décembre, cinq sets LEGO sont au moins 43 % sous le prix conseillé chez bol.com/be, du casque de Lando Norris à l’Empire State Building.",
+        "body": [
+          {
+            "p": "Le 21 décembre 2026, plusieurs sets LEGO sont de nouveau nettement sous le prix conseillé chez bol.com/be. Voici cinq sets que bol vend lui-même et qui sont au moins 43 % sous le prix conseillé. Nous avons écarté les sets d’aperçus précédents. La livraison est comprise pour les cinq, car chaque set coûte plus de 25 €."
+          },
+          {
+            "h2": "Les cinq sets, de l’écart le plus fort au plus faible en pourcentage"
+          },
+          {
+            "ul": [
+              "McLaren Mastercard F1® Team Casque de Lando Norris (43023) : 43,99 € chez bol, prix conseillé 89,99 €. Soit 46,00 € de moins, environ 51 %.",
+              "L’Empire State Building (21046) : 183,50 € chez bol, prix conseillé 357,54 €. Soit 174,04 € de moins, environ 49 %.",
+              "Stitch (43249) : 34,99 € chez bol, prix conseillé 64,99 €. Soit 30,00 € de moins, environ 46 %.",
+              "Le mur de fleurs (11503) : 49,99 € chez bol, prix conseillé 89,99 €. Soit 40,00 € de moins, environ 44 %.",
+              "Le chargeur Ninja X-1 : 15e anniversaire (71867) : 44,99 € chez bol, prix conseillé 79,99 €. Soit 35,00 € de moins, environ 44 %."
+            ]
+          },
+          {
+            "h2": "Ce qui ressort"
+          },
+          {
+            "ul": [
+              "L’Empire State Building (21046) affiche le plus grand écart en euros (174,04 €). Le prix conseillé est ici celui de la page bol.",
+              "Le mur de fleurs (11503) est un set pour constructeurs adultes, à partir de 18 ans.",
+              "Le casque de Lando Norris (43023) et le chargeur Ninja X-1 (71867) s’adressent aux jeunes à partir de 14 ans, Stitch (43249) aux enfants à partir de 9 ans."
+            ]
+          },
+          {
+            "h2": "Comment lire ces prix"
+          },
+          {
+            "p": "Le prix conseillé est celui que bol affiche sur la fiche du set. Un magasin fixe lui-même son prix et le modifie souvent d’un jour à l’autre. Tous les montants viennent de notre contrôle des prix du 21 décembre 2026 chez bol.com/be. Vérifiez donc toujours le prix actuel dans la boutique avant de commander. Sur buildthatset, vous voyez pour chaque set les prix des boutiques côte à côte."
+          }
+        ]
+      },
+      "en": {
+        "slug": "lego-sets-at-bol-below-the-recommended-price-21-december",
+        "title": "Five LEGO sets at least 43 percent below the recommended price at bol",
+        "summary": "On 21 December, five LEGO sets at bol.com/be sit at least 43 percent below the recommended price, including the Empire State Building.",
+        "body": [
+          {
+            "p": "On 21 December 2026, more LEGO sets at bol.com/be sit well below the recommended price. Below are five sets that bol sells itself and that sit at least 43 percent below the recommended price. We left out sets from earlier overviews. Shipping is included for all five, because every set costs more than €25."
+          },
+          {
+            "h2": "The five sets, from biggest to smallest difference in percent"
+          },
+          {
+            "ul": [
+              "McLaren Mastercard F1® Team Lando Norris Helmet (43023): €43.99 at bol, recommended price €89.99. That is €46.00 lower, about 51 percent.",
+              "Empire State Building (21046): €183.50 at bol, recommended price €357.54. That is €174.04 lower, about 49 percent.",
+              "Stitch (43249): €34.99 at bol, recommended price €64.99. That is €30.00 lower, about 46 percent.",
+              "Flower Wall (11503): €49.99 at bol, recommended price €89.99. That is €40.00 lower, about 44 percent.",
+              "X-1 Ninja Charger 15th Anniversary (71867): €44.99 at bol, recommended price €79.99. That is €35.00 lower, about 44 percent."
+            ]
+          },
+          {
+            "h2": "What stands out"
+          },
+          {
+            "ul": [
+              "The Empire State Building (21046) has the biggest difference in euros (€174.04). The recommended price here is the one on the bol page.",
+              "The Flower Wall (11503) is a set for adult builders, aged 18 and up.",
+              "The Lando Norris helmet (43023) and the X-1 Ninja Charger (71867) are sets for ages 14 and up, Stitch (43249) is a set for ages 9 and up."
+            ]
+          },
+          {
+            "h2": "How to read these prices"
+          },
+          {
+            "p": "The recommended price is the one bol shows on the set page. A shop is free to choose what it charges and often changes prices from one day to the next. All amounts come from our price check of 21 December 2026 at bol.com/be. Always check the current price at the shop before you order. On buildthatset you see the shop prices for each set side by side."
+          }
+        ]
+      }
+    }
+  },
 ];

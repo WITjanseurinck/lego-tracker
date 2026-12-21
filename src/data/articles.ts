@@ -89,6 +89,57 @@ export const ARTICLES: Article[] = [
           { p: 'Décidez à l’avance quel prix vous semble raisonnable, par exemple un certain montant sous le prix conseillé. Comparez ensuite les boutiques. Si vous attendez plus longtemps que prévu, vérifiez aussi que le set est encore disponible. Sur buildthatset, vous voyez pour chaque set ce que demandent les boutiques, côte à côte.' },
         ],
       },
+      de: {
+        "slug": "lego-set-jetzt-kaufen-oder-warten",
+        "title": "LEGO-Set kaufen: jetzt oder auf einen niedrigeren Preis warten?",
+        "summary": "Was wir über die Preisentwicklung von LEGO-Sets wissen, wann sich Warten lohnt und wann du besser gleich bestellst.",
+        "body": [
+          {
+            "h2": "Jeder Shop bestimmt seinen eigenen Preis"
+          },
+          {
+            "p": "LEGO gibt eine unverbindliche Preisempfehlung, doch jeder Shop darf selbst entscheiden, was er verlangt. Deshalb kann dasselbe Set im einen Shop mehr oder weniger kosten als im anderen. Bei neuen Sets liegen die Preise oft nah beieinander. Später gehen die Shops eigene Wege, etwa mit Aktionen rund um die Feiertage oder beim Räumen des Lagers. Eine feste Regel für den Preisverlauf gibt es nicht."
+          },
+          {
+            "h2": "Wie lange ein Set im Handel bleibt"
+          },
+          {
+            "p": "LEGO nimmt Sets nach einer Weile aus dem Sortiment. Sammlerseiten schätzen im Schnitt etwa zwei Jahre, beliebte Sets bleiben manchmal vier Jahre oder länger. Wann ein Set verschwindet, kündigt LEGO selten im Voraus an. Ein großer Rabatt kann ein Zeichen sein, dass das Ende naht, sicher ist das aber nie."
+          },
+          {
+            "h2": "Was passiert, wenn ein Set verschwindet"
+          },
+          {
+            "p": "Sind die Lager der Shops leer, findest du das Set nur noch auf dem Gebrauchtmarkt. Eine Studie der HSE University zu Sets aus den Jahren 1987 bis 2015 ergab, dass die Preise dort im Schnitt um etwa 10 bis 11 Prozent pro Jahr stiegen, oft erst zwei bis drei Jahre nach dem Verschwinden aus dem Handel. Sammlerseiten weisen aber auch darauf hin, dass viele Sets gleich bleiben oder an Wert verlieren. Rechne also nicht damit, dass ein Set mehr wert wird."
+          },
+          {
+            "h2": "Wann sich Warten lohnt"
+          },
+          {
+            "ul": [
+              "Du hast keine Eile und das Set ist überall gut erhältlich.",
+              "Das Set liegt noch auf oder nahe der Preisempfehlung.",
+              "Du hast einen Zielpreis im Kopf und vergleichst mehrere Shops."
+            ]
+          },
+          {
+            "h2": "Wann du besser gleich bestellst"
+          },
+          {
+            "ul": [
+              "Du brauchst das Set für einen Geburtstag oder ein anderes festes Datum.",
+              "Das Set ist fast ausverkauft oder läuft laut Shop bald aus.",
+              "Du siehst schon einen Preis, der deutlich unter der Preisempfehlung liegt."
+            ]
+          },
+          {
+            "h2": "So gehst du clever vor"
+          },
+          {
+            "p": "Leg vorher fest, welchen Preis du angemessen findest, zum Beispiel einen bestimmten Betrag unter der Preisempfehlung. Vergleiche dann die Shops. Wartest du länger als geplant, prüf auch, ob das Set noch vorrätig ist. Auf buildthatset siehst du bei jedem Set nebeneinander, was die Shops verlangen."
+          }
+        ]
+      },
       en: {
         slug: 'buy-lego-set-now-or-wait',
         title: 'Buying a LEGO set: now or wait for a lower price?',
@@ -163,6 +214,42 @@ export const ARTICLES: Article[] = [
           { p: 'Une fois le set choisi, comparez les boutiques. Le même set peut coûter un prix différent d’une boutique à l’autre. Sur buildthatset, vous voyez côte à côte ce que demandent les boutiques.' },
         ],
       },
+      de: {
+        "slug": "lego-set-nach-alter-waehlen",
+        "title": "LEGO für Kinder auswählen: So liest du die Altersangabe",
+        "summary": "Was die Zahl auf der Schachtel aussagt, wo der Sicherheitshinweis für kleine Kinder beginnt und worauf du beim Geschenkkauf achtest.",
+        "body": [
+          {
+            "h2": "Was die Altersangabe aussagt"
+          },
+          {
+            "p": "Auf jeder LEGO-Schachtel steht ein Alter, etwa 4+, 6+ oder 9+. Es hilft dir einzuschätzen, wie schwierig ein Set ist. Die Teilezahl allein sagt darüber wenig, denn auch der Detailgrad und die Größe des Sets spielen mit. Die Angabe ist ein Richtwert. Manche Kinder bauen Sets über ihrem empfohlenen Alter ohne Mühe."
+          },
+          {
+            "h2": "Ganz kleine Kinder"
+          },
+          {
+            "p": "LEGO DUPLO ist für Kinder von etwa anderthalb bis fünf Jahren gedacht. Die Steine sind in jede Richtung doppelt so groß wie normale LEGO Steine, dadurch lassen sie sich leichter greifen und schwerer verschlucken. Normale Sets mit kleinen Teilen eignen sich nicht für Kinder unter drei Jahren, auch nicht unter Aufsicht. Einige Reihen mit normalen Steinen beginnen bei 4 Jahren. Die genaue Empfehlung steht immer auf der Schachtel."
+          },
+          {
+            "h2": "Tipps für ein Geschenk"
+          },
+          {
+            "ul": [
+              "Wähle ein Thema, das das Kind schon kennt, etwa einen Film, ein Fahrzeug oder ein Tier.",
+              "Ein etwas kleineres Set, das das Kind allein fertig bauen kann, ist besser als ein großes Set, das in der Schachtel bleibt.",
+              "Sets mit 18+ auf der Schachtel richten sich an erwachsene Fans.",
+              "Sieh dir im Shop das Bild und die Teilezahl an, damit du weißt, was du nach Hause holst."
+            ]
+          },
+          {
+            "h2": "Dann den Preis vergleichen"
+          },
+          {
+            "p": "Hast du ein Set gewählt, vergleiche die Shops. Dasselbe Set kann von Shop zu Shop unterschiedlich viel kosten. Auf buildthatset siehst du nebeneinander, was die Shops verlangen."
+          }
+        ]
+      },
       en: {
         slug: 'choose-lego-set-for-child-age',
         title: 'Choosing LEGO for a child: how to read the age rating',
@@ -233,6 +320,48 @@ export const ARTICLES: Article[] = [
           { h2: 'Le même set, plusieurs prix' },
           { p: 'Sur buildthatset, vous voyez pour chaque set les prix des boutiques côte à côte. Vous repérez ainsi tout de suite où le même set est le moins cher.' },
         ],
+      },
+      de: {
+        "slug": "guter-preis-lego-set-preis-pro-teil",
+        "title": "Was ist ein guter Preis für ein LEGO-Set? Rechne pro Teil",
+        "summary": "Eine einfache Division zeigt, ob ein Set teuer oder günstig ist, und wann diese Faustregel weniger gut funktioniert.",
+        "body": [
+          {
+            "h2": "So berechnest du den Preis pro Teil"
+          },
+          {
+            "p": "Teile den Preis des Sets durch die Anzahl der Teile. Ein Set mit 1000 Teilen für 100 Euro kostet 10 Cent pro Teil. Dasselbe Set für 80 Euro kommt auf 8 Cent pro Teil. Die Teilezahl steht auf der Schachtel und in den Produktdetails jedes Shops."
+          },
+          {
+            "h2": "Eine Faustregel zum Vergleichen"
+          },
+          {
+            "p": "Unter LEGO-Fans gelten etwa 10 Cent pro Teil als guter Preis. Die Website Brickset nennt Sets unter dieser Grenze ein gutes Geschäft. Bei Lizenzsets wie Star Wars lag der Preis oft zwischen 12 und 20 Cent. Diese Zahlen sind in US-Dollar, nimm sie für Belgien also als groben Anhaltspunkt."
+          },
+          {
+            "h2": "Wann die Faustregel weniger gut funktioniert"
+          },
+          {
+            "ul": [
+              "Große Sets kommen oft unter 10 Cent pro Teil. Kleine Sets liegen oft darüber, weil Verpackung und Design stärker ins Gewicht fallen.",
+              "Lizenzsets, etwa zu einem Film oder einem Sportstar, kosten pro Teil oft mehr. Reihen ohne Lizenz wie Technic, Creator, Ninjago und Friends schneiden laut Brickset oft besser ab.",
+              "Teile sind unterschiedlich groß. Ein Set mit großen Formteilen zählt anders als ein Set mit vielen kleinen Teilen.",
+              "Minifiguren und besondere Teile sind für viele ein Kaufgrund, auch wenn der Preis pro Teil hoch ist."
+            ]
+          },
+          {
+            "h2": "So beurteilst du Rabatte"
+          },
+          {
+            "p": "Der Preis pro Teil hilft dir zu sehen, ob sich ein Rabatt wirklich lohnt. Ein durchgestrichener Preis verrät nicht immer, was das Set vorher gekostet hat. Rechne also selbst aus, was du pro Teil zahlst."
+          },
+          {
+            "h2": "Dasselbe Set, mehrere Preise"
+          },
+          {
+            "p": "Auf buildthatset siehst du bei jedem Set die Preise der Shops nebeneinander. So erkennst du sofort, wo dasselbe Set am günstigsten ist."
+          }
+        ]
       },
       en: {
         slug: 'good-price-lego-set',
@@ -317,6 +446,47 @@ export const ARTICLES: Article[] = [
           { p: 'Le prix conseillé est celui que LEGO recommande, tel que bol l’affiche sur la fiche produit. Un magasin fixe lui-même son prix et le modifie souvent d’un jour à l’autre. Les montants ci-dessus valent pour le 19 octobre 2026. Vérifiez donc toujours le prix actuel avant de commander. Sur buildthatset, vous voyez pour chaque set les prix des boutiques côte à côte.' },
         ],
       },
+      de: {
+        "slug": "lego-sets-bei-bol-unter-der-preisempfehlung-19-oktober",
+        "title": "Acht LEGO-Sets bei bol deutlich unter der Preisempfehlung",
+        "summary": "Am 19. Oktober 2026 liegen acht LEGO-Sets bei bol.com/be ein Drittel oder mehr unter der Preisempfehlung, von Kevin und Dug bis zum Hubble-Teleskop.",
+        "body": [
+          {
+            "p": "Am 19. Oktober 2026 liegen einige LEGO-Sets bei bol deutlich unter dem Preis, den LEGO empfiehlt. Wir haben jeden Preis auf der Produktseite von bol.com/be geprüft. bol verkauft alle acht Sets selbst, sie sind vorrätig und der Versand ist inbegriffen."
+          },
+          {
+            "h2": "Die acht Sets, vom größten zum kleinsten Unterschied"
+          },
+          {
+            "ul": [
+              "Disney Kevin und Dug (43290): 29,99 € bei bol, Preisempfehlung 59,99 €. Das sind 30,00 € weniger, etwa 50 Prozent.",
+              "Botanicals Blumenwand (11503): 49,99 € bei bol, Preisempfehlung 89,99 €. Das sind 40,00 € weniger, etwa 44 Prozent.",
+              "Star Wars Grogu (75446): 79,00 € bei bol, Preisempfehlung 129,99 €. Das sind 50,99 € weniger, etwa 39 Prozent.",
+              "McLaren MP4/4 und Ayrton Senna (10330): 51,28 € bei bol, Preisempfehlung 79,99 €. Das sind 28,71 € weniger, etwa 36 Prozent.",
+              "KPop Demon Hunters Derpy Tiger und Sussie Bird (72537): 44,99 € bei bol, Preisempfehlung 69,99 €. Das sind 25,00 € weniger, etwa 36 Prozent.",
+              "Botanicals Sonnenblumenstrauß (11502): 38,99 € bei bol, Preisempfehlung 59,99 €. Das sind 21,00 € weniger, etwa 35 Prozent.",
+              "Scuderia Ferrari HP: Helm von Lewis Hamilton (43022): 59,99 € bei bol, Preisempfehlung 89,99 €. Das sind 30,00 € weniger, etwa 33 Prozent.",
+              "Icons Hubble-Weltraumteleskop (11382): 87,77 € bei bol, Preisempfehlung 129,99 €. Das sind 42,22 € weniger, etwa 32 Prozent."
+            ]
+          },
+          {
+            "h2": "Was auffällt"
+          },
+          {
+            "ul": [
+              "Zwei Botanicals-Sets stehen in der Liste: die Blumenwand und der Sonnenblumenstrauß.",
+              "Der Ferrari-Helm von Lewis Hamilton liegt ein Drittel unter der Preisempfehlung. Die anderen Helme derselben Reihe haben wir nicht geprüft.",
+              "Das Grogu-Set mit 1200 Teilen hat den größten Unterschied in Euro: mehr als 50 Euro."
+            ]
+          },
+          {
+            "h2": "So liest du diese Preise"
+          },
+          {
+            "p": "Die Preisempfehlung ist der Preis, den LEGO vorschlägt, so wie bol ihn auf der Produktseite zeigt. Ein Shop darf frei wählen, was er verlangt, und ändert Preise oft von einem Tag auf den anderen. Die Beträge oben gelten am 19. Oktober 2026, prüf also immer den aktuellen Preis, bevor du bestellst. Auf buildthatset siehst du bei jedem Set die Preise der Shops nebeneinander."
+          }
+        ]
+      },
       en: {
         slug: 'lego-sets-at-bol-below-the-recommended-price-19-october',
         title: 'Eight LEGO sets priced well below the recommended price at bol',
@@ -394,6 +564,46 @@ export const ARTICLES: Article[] = [
           { h2: 'Comment s’y prendre' },
           { p: 'Pour un nouveau set, les prix restent souvent proches du prix conseillé, et deux de ces sets sont déjà nettement plus bas chez bol. Si vous réservez un set qui n’arrive que plus tard, vérifiez encore le prix et la date de livraison dans la boutique avant de commander. Les montants ci-dessus valent pour le 19 octobre 2026.' },
         ],
+      },
+      de: {
+        "slug": "neue-lego-sets-oktober-2026-preise-bei-bol",
+        "title": "Neue LEGO-Sets im Oktober: was sie bei bol kosten und wann sie kommen",
+        "summary": "Avengers: Doomsday, Buchhandlung, Downton Abbey und Executor: was die neuen LEGO-Sets vom Oktober 2026 bei bol.com/be kosten und wann du sie bekommst.",
+        "body": [
+          {
+            "p": "LEGO hat für Oktober 2026 rund zwanzig neue Sets und Extras geplant, darunter Avengers: Doomsday, Winter Village und Downton Abbey. Am 19. Oktober haben wir geprüft, was fünf davon bei bol.com/be kosten und wann du sie bekommst. bol verkauft jedes Set selbst, außer wir sagen etwas anderes."
+          },
+          {
+            "h2": "Jetzt bei bol erhältlich"
+          },
+          {
+            "ul": [
+              "Buchhandlung: Book Nook (11379): 105,59 €, Preisempfehlung 129,99 €. Vorrätig, Versand inbegriffen, morgen bei dir, wenn du vor 23:59 Uhr bestellst.",
+              "Marvel Epic Battle: Avengers: Doomsday (76348): 77,99 €, Preisempfehlung 99,99 €. Vorrätig, Versand inbegriffen."
+            ]
+          },
+          {
+            "h2": "Bei bol vorbestellbar"
+          },
+          {
+            "ul": [
+              "Downton Abbey (21373): 289,99 € bei bol, Preisempfehlung 299,99 €. bol zeigt „noch nicht erschienen“ mit dem 4. Januar 2027 als Verfügbarkeitsdatum.",
+              "Executor Super Star Destroyer (75457): 749,00 € bei bol, Preisempfehlung 749,99 €. bol zeigt „noch nicht erschienen“ mit dem 1. Februar 2027 als Verfügbarkeitsdatum."
+            ]
+          },
+          {
+            "h2": "Bei bol nicht erhältlich"
+          },
+          {
+            "p": "Wallace & Gromit (21371) steht am 19. Oktober bei bol als nicht erhältlich, mit der Möglichkeit, eine Benachrichtigung anzufordern. Die Preisempfehlung beträgt 99,99 €."
+          },
+          {
+            "h2": "So gehst du damit um"
+          },
+          {
+            "p": "Bei neuen Sets liegen die Preise oft nah an der Preisempfehlung, und zwei dieser Sets sind bei bol schon ein gutes Stück günstiger. Reservierst du ein Set, das erst später kommt, prüf Preis und Lieferdatum im Shop noch einmal, bevor du bestellst. Die Beträge oben gelten am 19. Oktober 2026."
+          }
+        ]
       },
       en: {
         slug: 'new-lego-sets-october-2026-prices-at-bol',
@@ -474,6 +684,61 @@ export const ARTICLES: Article[] = [
           { p: 'Bol livre gratuitement à partir de 25 €. City et Friends, à 21,99 €, sont juste en dessous de ce seuil : si vous en commandez un seul, les frais de livraison s’ajoutent. Avec deux calendriers, ou un autre article en plus, la livraison est gratuite. Les prix valent pour le 19 octobre 2026 : vérifiez donc toujours le prix actuel dans la boutique.' },
         ],
       },
+      de: {
+        "slug": "lego-adventskalender-2026-im-vergleich",
+        "title": "Alle LEGO-Adventskalender 2026 nebeneinander: Preis und Inhalt bei bol",
+        "summary": "Fünf LEGO-Adventskalender 2026 nebeneinander: Star Wars, Marvel, Disney Princess, City und Friends, mit dem Preis bei bol.com/be und dem Inhalt.",
+        "body": [
+          {
+            "p": "Bei bol.com/be gibt es fünf LEGO-Adventskalender für 2026. Wir stellen sie nebeneinander, mit dem Preis vom 19. Oktober 2026 und dem, was du hinter den 24 Türchen findest. bol verkauft sie selbst und alle fünf sind vorrätig."
+          },
+          {
+            "h2": "LEGO Star Wars (75456): 27,99 €"
+          },
+          {
+            "p": "Preisempfehlung 34,99 €, 293 Teile, ab 6 Jahren. Du bekommst Minifiguren vom Mandalorianer, Moff Gideon, Grogu, einem Pit Droid, Carson Teva, einem Jawa und IG-11 in Weihnachtsoutfits, dazu sieben Mini-Fahrzeuge, darunter die Razor Crest und einen X-Wing in Weihnachtsfarben."
+          },
+          {
+            "h2": "LEGO Marvel (76340): 27,99 €"
+          },
+          {
+            "p": "Preisempfehlung 34,99 €, 317 Teile, ab 6 Jahren. Sechs Minifiguren mit winterlichen Details: Spider-Man, Iron Man, Dr. Doom, Ghost-Spider, Captain America und Wolverine, dazu kleine Modelle wie eine Schneeballkanone, ein Hubschrauber und ein X-Jet-Schlitten."
+          },
+          {
+            "h2": "LEGO Disney Princess (43298): 27,99 €"
+          },
+          {
+            "p": "Preisempfehlung 34,99 €, 290 Teile, ab 5 Jahren. Unter anderem mit Arielle, Sebastian, Cinderella, Vaiana, Pua, Mulan und Mushu. Die Schachtel wird zu einem Brettspiel mit Drehrad für bis zu acht Spieler."
+          },
+          {
+            "h2": "LEGO City (60510): 21,99 €"
+          },
+          {
+            "p": "Preisempfehlung 26,99 €, 252 Teile, ab 5 Jahren. Der Weihnachtsmann, Frau Weihnachtsmann, drei Elfen, ein Schneemann und ein Rentierbaby, mit einer Spielmatte der Weihnachtswerkstatt."
+          },
+          {
+            "h2": "LEGO Friends (42698): 21,99 €"
+          },
+          {
+            "p": "Preisempfehlung 26,99 €, 211 Teile, ab 6 Jahren. Drei Minifiguren (Nova, Liann und Aliya) und sechs kleine Tiere: eine Robbe, ein Pony, ein Wiesel, ein Eisbär, ein Pinguin und ein Häschen."
+          },
+          {
+            "h2": "Preis pro Türchen"
+          },
+          {
+            "ul": [
+              "City und Friends: etwa 0,92 € pro Türchen.",
+              "Star Wars, Marvel und Disney Princess: etwa 1,17 € pro Türchen."
+            ]
+          },
+          {
+            "h2": "Versand"
+          },
+          {
+            "p": "bol liefert ab 25 € versandkostenfrei. City und Friends liegen mit 21,99 € knapp darunter: Bestellst du einen davon allein, kommen Versandkosten dazu. Nimmst du zwei oder legst du noch etwas dazu, zahlst du keinen Versand. Die Preise gelten am 19. Oktober 2026, prüf also immer den aktuellen Preis im Shop."
+          }
+        ]
+      },
       en: {
         slug: 'lego-advent-calendars-2026-compared',
         title: 'All LEGO advent calendars of 2026 side by side: price and contents at bol',
@@ -553,6 +818,54 @@ export const ARTICLES: Article[] = [
           { h2: 'Comparez le prix ici aussi' },
           { p: 'Une réduction par rapport au prix conseillé ne signifie pas automatiquement une bonne affaire, surtout s’il manque des pièces ou si le set se trouve encore neuf ailleurs. Vérifiez donc aussi ce que coûte le set à l’état neuf avant de vous décider. Sur buildthatset, vous voyez pour chaque set les prix des boutiques côte à côte.' },
         ],
+      },
+      de: {
+        "slug": "gebrauchtes-lego-kaufen-worauf-achten",
+        "title": "Gebrauchtes LEGO kaufen: worauf du achten solltest",
+        "summary": "Eine ordentliche Schachtel sagt wenig aus. So prüfst du, ob ein gebrauchtes LEGO-Set vollständig und echt ist und seinen Preis wert.",
+        "body": [
+          {
+            "h2": "Eine ordentliche Schachtel sagt wenig aus"
+          },
+          {
+            "p": "Du findest ein Set auf einer Gebrauchtwarenseite. Die Fotos sehen gut aus, der Verkäufer antwortet schnell. Trotzdem weißt du in dem Moment noch nichts darüber, was wirklich in dem Beutel mit Teilen steckt. Das erfährst du erst, wenn du ein paar Fragen stellst und selbst hinschaust."
+          },
+          {
+            "h2": "Prüf die Teileliste"
+          },
+          {
+            "p": "Jedes Set hat eine feste Teileliste, die du neben der Bauanleitung auf lego.com oder auf einer Fanseite wie Rebrickable findest. Geh diese Liste durch oder bitte den Verkäufer um ein Foto aller Teile zusammen. Achte besonders auf die einzigartigen Teile, etwa ein speziell geformtes Paneel oder eine Minifigur, die es nur in diesem Set gibt. Die sind schwerer zu ersetzen als ein gewöhnlicher Stein."
+          },
+          {
+            "h2": "Sieh dir die Teile selbst an"
+          },
+          {
+            "ul": [
+              "Kratzer oder Verfärbungen, vor allem bei Weiß und hellen Farben.",
+              "Biss- oder Zahnspuren, ein Zeichen, dass kleine Kinder mit dem Set gespielt haben.",
+              "Feine Risse in empfindlichen Teilen wie Scharnieren und Clips.",
+              "Bei Minifiguren: Kopf, Oberkörper, Beine und Zubehör zusammen, nicht verstreut."
+            ]
+          },
+          {
+            "h2": "Ist es wirklich LEGO"
+          },
+          {
+            "p": "Echte Teile tragen das LEGO Logo auf dem Noppen. Bei Nachbauten fehlt es oft, oder es ist unscharf. Schachtel und Anleitung in gutem Zustand sind ein Plus, sagen für sich aber nichts über den Inhalt. Verlass dich auf die Teile, nicht auf die Verpackung."
+          },
+          {
+            "h2": "Fehlt ein Teil? Das lässt sich meist lösen"
+          },
+          {
+            "p": "Ein paar fehlende Teile sind kein Grund, abzuspringen. Über den LEGO Service Bricks & Pieces bestellst du einzelne Teile mit der achtstelligen Setnummer, meist für einen kleinen Betrag pro Teil plus Versand. Fehlen ganze Beutel, wende dich besser mit der Setnummer und dem fehlenden Beutel an den Kundenservice. Gut zu wissen: Beschädigte oder schimmlige Teile ersetzt LEGO manchmal kostenlos, Teile, die du selbst verloren hast, bezahlst du."
+          },
+          {
+            "h2": "Vergleiche auch hier den Preis"
+          },
+          {
+            "p": "Ein Rabatt gegenüber der Preisempfehlung heißt nicht automatisch, dass sich der Kauf lohnt, vor allem wenn Teile fehlen oder das Set anderswo noch neu erhältlich ist. Prüf also, was das Set neu kostet, bevor du zusagst. Auf buildthatset siehst du bei jedem Set die Preise der Shops nebeneinander."
+          }
+        ]
       },
       en: {
         slug: 'buying-secondhand-lego-what-to-check',
@@ -664,6 +977,47 @@ export const ARTICLES: Article[] = [
           },
           {
             "p": "Nous comparons avec le prix conseillé que bol affiche pour le set, ce qui n’est pas toujours le prix le plus bas des derniers mois. Les prix changent souvent, parfois en une journée. Tous les montants ont été vérifiés le 26 octobre 2026 sur la page produit de bol.com/be. Vérifiez toujours le prix actuel avant de commander."
+          }
+        ]
+      },
+      de: {
+        "slug": "lego-sets-bei-bol-unter-der-preisempfehlung-26-oktober",
+        "title": "Acht LEGO-Sets bei bol mindestens ein Viertel unter der Preisempfehlung",
+        "summary": "Am 26. Oktober 2026 liegen acht LEGO-Sets bei bol.com/be mindestens ein Viertel unter der Preisempfehlung, vom Osterei bis zu Pikachu und Pokéball.",
+        "body": [
+          {
+            "p": "Am 26. Oktober 2026 hat bol wieder LEGO-Sets deutlich unter dem Preis, den LEGO empfiehlt. Wir haben jeden Preis auf der Produktseite von bol.com/be abgelesen. bol verkauft alle acht Sets selbst und alle sind vorrätig. Bei Sets unter 25 € kommen 2,99 € Versand dazu, die anderen werden kostenlos geliefert."
+          },
+          {
+            "h2": "Die acht Sets, vom größten zum kleinsten Unterschied"
+          },
+          {
+            "ul": [
+              "Osterei verzieren (40816): 10,39 € bei bol, Preisempfehlung 19,99 €. Das sind 9,60 € weniger, etwa 48 Prozent. Mit Versand 13,38 €.",
+              "Editions Lionel Messi (43018): 99,99 € bei bol, Preisempfehlung 179,99 €. Das sind 80,00 € weniger, etwa 44 Prozent.",
+              "Editions Lionel Messi, Fußball-Highlights (43011): 16,99 € bei bol, Preisempfehlung 29,99 €. Das sind 13,00 € weniger, etwa 43 Prozent. Mit Versand 19,98 €.",
+              "Pokémon Pikachu und Pokéball (72152): 115,00 € bei bol, Preisempfehlung 199,99 €. Das sind 84,99 € weniger, etwa 42 Prozent.",
+              "Editions Lionel Messi, Fußballlegende (43015): 49,99 € bei bol, Preisempfehlung 79,99 €. Das sind 30,00 € weniger, etwa 38 Prozent.",
+              "Editions Scuderia Ferrari HP, Helm von Charles Leclerc (43014): 59,99 € bei bol, Preisempfehlung 89,99 €. Das sind 30,00 € weniger, etwa 33 Prozent.",
+              "Editions Vinicius Jr., Sammlerplakette (43027): 19,99 € bei bol, Preisempfehlung 29,99 €. Das sind 10,00 € weniger, etwa 33 Prozent. Mit Versand 22,98 €.",
+              "Speed Champions Jaguar Project 7 und Land Rover Defender (77264): 40,00 € bei bol, Preisempfehlung 54,99 €. Das sind 14,99 € weniger, etwa 27 Prozent."
+            ]
+          },
+          {
+            "h2": "Was auffällt"
+          },
+          {
+            "ul": [
+              "Fünf der acht Sets stammen aus der Editions-Reihe rund um Fußball und Formel 1, drei davon drehen sich um Lionel Messi.",
+              "Pikachu und Pokéball hat den größten Unterschied in Euro: fast 85 € unter der Preisempfehlung.",
+              "Zwei Sets, die in unserer Liste über der Grenze zu liegen schienen, sind herausgefallen. Cristiano Ronaldo, Fußballlegende (43016) kostet 60,04 €, knapp weniger als ein Viertel unter der Preisempfehlung von 79,99 €. Der F1 Academy Rennwagen (77258) kostet 21,99 € bei einer Preisempfehlung von 27,99 €."
+            ]
+          },
+          {
+            "h2": "So liest du diese Preise"
+          },
+          {
+            "p": "Wir vergleichen mit der Preisempfehlung, die bol für das Set zeigt. Das ist nicht immer der niedrigste Preis der letzten Monate. Preise ändern sich oft, manchmal innerhalb eines Tages. Alle Beträge wurden am 26. Oktober 2026 auf der Produktseite von bol.com/be geprüft. Prüf immer den aktuellen Preis, bevor du bestellst."
           }
         ]
       },
@@ -816,6 +1170,58 @@ export const ARTICLES: Article[] = [
           },
           {
             "p": "Les prix changent souvent, parfois en une journée. Tous les montants ont été vérifiés le 26 octobre 2026 sur la page produit de bol.com/be. Vérifiez toujours le prix actuel avant de commander."
+          }
+        ]
+      },
+      de: {
+        "slug": "neue-lego-sets-wednesday-avengers-wallace-gromit-bei-bol",
+        "title": "Neue LEGO-Sets im Oktober, Teil zwei: Wednesday, Avengers und Wallace & Gromit bei bol",
+        "summary": "Wednesday, Avengers: Doomsday und Wallace & Gromit: was diese neuen LEGO-Sets bei bol.com/be kosten und welche du jetzt bestellen kannst. Geprüft am 26. Oktober.",
+        "body": [
+          {
+            "p": "Letzte Woche haben wir uns fünf neue Sets vom Oktober angesehen. Laut der Liste von New Elementary gehören auch diese fünf zu den LEGO-Neuheiten vom Oktober 2026. Am 26. Oktober haben wir bei bol.com/be geprüft, was sie kosten und ob du sie bestellen kannst."
+          },
+          {
+            "h2": "Jetzt bei bol erhältlich"
+          },
+          {
+            "ul": [
+              "Wednesday Rucksack (76787), 401 Teile: 32,49 €, Preisempfehlung 39,99 €. Vorrätig, Versand inbegriffen.",
+              "Wednesday Nevermore Academy (76788), 890 Teile und 3 Figuren: 53,13 €, Preisempfehlung 69,99 €. Vorrätig, Versand inbegriffen.",
+              "Marvel Avengers: Doomsday Quinjet (76347): 45,54 €, Preisempfehlung 59,99 €. Vorrätig, Versand inbegriffen.",
+              "Marvel Avengers: Doomsday New Avengers Tower (76352): 87,00 €, Preisempfehlung 109,99 €. Vorrätig, Versand inbegriffen."
+            ]
+          },
+          {
+            "p": "bol verkauft alle vier selbst, und auf der Seite steht „morgen geliefert“ bei einer Bestellung vor dem Bestellschluss."
+          },
+          {
+            "h2": "Noch nicht erhältlich"
+          },
+          {
+            "ul": [
+              "Ideas Wallace & Gromit (21371): bol zeigt das Set als nicht erhältlich, ohne Preis oder Datum. Du kannst dich benachrichtigen lassen."
+            ]
+          },
+          {
+            "h2": "Was auffällt"
+          },
+          {
+            "p": "Alle vier erhältlichen Sets liegen unter der Preisempfehlung, zwischen 19 und 24 Prozent. Der Avengers Tower hat den größten Unterschied in Euro: 22,99 €, etwa 21 Prozent. In Prozent liegen die Nevermore Academy und der Quinjet vorne, mit etwa 24 Prozent. Preise können sich schnell ändern."
+          },
+          {
+            "h2": "Quellen"
+          },
+          {
+            "src": [
+              {
+                "label": "New Elementary: new October 2026 LEGO sets and gifts",
+                "url": "https://www.newelementary.com/2026/10/new-october-2026-lego-sets-and-gifts.html"
+              }
+            ]
+          },
+          {
+            "p": "Preise ändern sich oft, manchmal innerhalb eines Tages. Alle Beträge wurden am 26. Oktober 2026 auf der Produktseite von bol.com/be geprüft. Prüf immer den aktuellen Preis, bevor du bestellst."
           }
         ]
       },
@@ -984,6 +1390,59 @@ export const ARTICLES: Article[] = [
           }
         ]
       },
+      de: {
+        "slug": "lego-weihnachtssets-2026-preis-pro-teil-bei-bol",
+        "title": "Fünf LEGO-Weihnachtssets für Tisch und Baum: Preis und Preis pro Teil bei bol",
+        "summary": "Fünf LEGO-Weihnachtssets bei bol.com/be von 9,00 € bis 119,99 €, mit Teilezahl und Preis pro Teil. Geprüft am 26. Oktober 2026.",
+        "body": [
+          {
+            "p": "Mit Nikolaus und Weihnachten in Sicht haben wir fünf LEGO-Sets mit Festtagsstimmung zusammengestellt, von klein bis groß. bol verkauft alle fünf selbst und alle sind vorrätig. Der Preis pro Teil ist der Setpreis geteilt durch die Teilezahl, ohne Versand."
+          },
+          {
+            "h2": "Schneemann-Anhänger (40812): etwa 0,05 € pro Teil"
+          },
+          {
+            "p": "Zwei Schneemänner zum Aufhängen mit 168 Teilen für 9,00 €, Preisempfehlung 12,99 €. Unter 25 € kommen 2,99 € Versand dazu, insgesamt 11,99 €."
+          },
+          {
+            "h2": "Weihnachtliche Tischdeko mit Kerze und Sternen (40743): etwa 0,08 € pro Teil"
+          },
+          {
+            "p": "433 Teile für 32,99 €, Preisempfehlung 39,99 €, Versand inbegriffen. bol versieht das Set mit dem Hinweis „LEGO letzte Chance“."
+          },
+          {
+            "h2": "2-in-1-Weihnachtshaus mit Zimmer des Weihnachtsmanns (40809): etwa 0,07 € pro Teil"
+          },
+          {
+            "p": "498 Teile für 32,99 €, Preisempfehlung 39,99 €, Versand inbegriffen."
+          },
+          {
+            "h2": "Icons Weihnachtsstern (10370): etwa 0,08 € pro Teil"
+          },
+          {
+            "p": "608 Teile für 49,99 €, Versand inbegriffen. bol zeigt keine Preisempfehlung."
+          },
+          {
+            "h2": "Icons Festlicher Weihnachtszug (10361): etwa 0,13 € pro Teil"
+          },
+          {
+            "p": "956 Teile für 119,99 €, Versand inbegriffen. bol zeigt keine Preisempfehlung. Das ist das größte der fünf Sets."
+          },
+          {
+            "h2": "So wählst du"
+          },
+          {
+            "ul": [
+              "Für ein kleines Nikolausgeschenk passt das Schneemann-Duo, vor allem mit einem zweiten Set, damit der Versand wegfällt.",
+              "Für den Weihnachtstisch schau dir die Tischdeko oder das Weihnachtshaus an, beide zum gleichen Preis.",
+              "Für ein Bauprojekt für Erwachsene sind der Weihnachtsstern und der Weihnachtszug die Icons-Sets in dieser Liste."
+            ]
+          },
+          {
+            "p": "Preise ändern sich oft, manchmal innerhalb eines Tages. Alle Beträge wurden am 26. Oktober 2026 auf der Produktseite von bol.com/be geprüft. Prüf immer den aktuellen Preis, bevor du bestellst."
+          }
+        ]
+      },
       "en": {
         "slug": "lego-christmas-sets-2026-price-per-piece-at-bol",
         "title": "Five LEGO Christmas sets for table and tree: price and price per piece at bol",
@@ -1142,6 +1601,55 @@ export const ARTICLES: Article[] = [
           }
         ]
       },
+      de: {
+        "slug": "lego-sets-bei-bol-unter-der-preisempfehlung-3-november",
+        "title": "Neun LEGO-Sets bei bol mindestens ein Viertel unter der Preisempfehlung",
+        "summary": "Am 3. November 2026 liegen neun LEGO-Sets bei bol.com/be mindestens ein Viertel unter der Preisempfehlung, von R2-D2 bis zum McLaren P1 und Neuschwanstein.",
+        "body": [
+          {
+            "p": "Am 3. November 2026 haben wir den Preis von neun LEGO-Sets auf der Produktseite von bol.com/be abgelesen. bol verkauft sie selbst, sie sind vorrätig und liegen mindestens ein Viertel unter der Preisempfehlung von LEGO. Bei allen neun ist der Versand inbegriffen, weil jedes Set mehr als 25 € kostet."
+          },
+          {
+            "h2": "Die neun Sets, vom größten zum kleinsten Unterschied"
+          },
+          {
+            "ul": [
+              "Technic McLaren P1 (42172): 309,00 € bei bol, Preisempfehlung 449,99 €. Das sind 140,99 € weniger, etwa 31 Prozent.",
+              "One Piece Schwimmendes Restaurant Baratie (75640): 208,07 € bei bol, Preisempfehlung 299,99 €. Das sind 91,92 € weniger, etwa 31 Prozent.",
+              "Technic Volvo EC500 Hybrid-Bagger (42215): 279,00 € bei bol, Preisempfehlung 399,99 €. Das sind 120,99 € weniger, etwa 30 Prozent.",
+              "Architecture Schloss Neuschwanstein (21063): 188,78 € bei bol, Preisempfehlung 269,99 €. Das sind 81,21 € weniger, etwa 30 Prozent.",
+              "Star Wars R2-D2 (75379): 69,99 € bei bol, Preisempfehlung 99,99 €. Das sind 30,00 € weniger, etwa 30 Prozent.",
+              "Rave Cave (interaktive Achterbahn) (77082): 141,49 € bei bol, Preisempfehlung 199,99 €. Das sind 58,50 € weniger, etwa 29 Prozent.",
+              "Marvel S.H.I.E.L.D.-Hubschrauber (76354): 270,00 € bei bol, Preisempfehlung 369,99 €. Das sind 99,99 € weniger, etwa 27 Prozent.",
+              "Technic Mercedes-Benz G 500 Professional Line (42177): 183,74 € bei bol, Preisempfehlung 249,99 €. Das sind 66,25 € weniger, etwa 27 Prozent.",
+              "Technic Megacar mit V8-Motor (42232): 337,46 € bei bol, Preisempfehlung 449,99 €. Das sind 112,53 € weniger, etwa 25 Prozent."
+            ]
+          },
+          {
+            "h2": "Was auffällt"
+          },
+          {
+            "ul": [
+              "Der McLaren P1 hat den größten Unterschied in Euro: fast 141 € unter der Preisempfehlung. Der Volvo-Bagger folgt mit fast 121 €.",
+              "Vier der neun sind Technic-Sets: der McLaren P1, der Volvo EC500, der Mercedes-Benz G 500 und das Megacar.",
+              "R2-D2 liegt genau 30 Prozent unter der Preisempfehlung und hat mit 69,99 € den niedrigsten Preis dieser Liste.",
+              "Mit 25,0 Prozent liegt das Megacar genau an der Grenze von einem Viertel."
+            ]
+          },
+          {
+            "h2": "Zwei Sets von Partnerverkäufern"
+          },
+          {
+            "p": "Auf bol verkaufen auch Partner LEGO-Sets. Sie legen ihre eigene Preisempfehlung fest, ein Betrag darunter sagt also weniger aus als bei einem Set, das bol selbst verkauft. Am 3. November sahen wir zwei große Sets von einem Partner: den Todesstern (75419) für 928,25 € bei einer angezeigten Preisempfehlung von 1.395,81 € und Schloss Hogwarts, der Hauptturm (76454) für 174,99 € statt 249,99 €. bol gibt bei beiden an, dass der Versand inbegriffen ist. Prüf das beim Todesstern im Warenkorb, denn die Seite macht dort einen Vorbehalt."
+          },
+          {
+            "h2": "So liest du diese Preise"
+          },
+          {
+            "p": "Wir vergleichen mit der Preisempfehlung, die bol für das Set zeigt. Das ist nicht immer der niedrigste Preis der letzten Monate. Preise ändern sich oft, manchmal innerhalb eines Tages. Aus den Sets unserer Liste haben wir die größten Unterschiede live abgelesen, und nur was standhielt, steht hier. Alle Beträge wurden am 3. November 2026 auf der Produktseite von bol.com/be geprüft. Prüf immer den aktuellen Preis, bevor du bestellst."
+          }
+        ]
+      },
       "en": {
         "slug": "lego-sets-at-bol-below-recommended-price-3-november",
         "title": "Nine LEGO sets at least a quarter below the recommended price at bol",
@@ -1293,6 +1801,55 @@ export const ARTICLES: Article[] = [
           },
           {
             "p": "Les prix changent souvent, parfois en une journée. Toutes les données de bol ont été vérifiées le 4 novembre 2026 sur bol.com/be. Vérifiez toujours le prix et le statut actuels avant de commander."
+          }
+        ]
+      },
+      de: {
+        "slug": "neue-lego-sets-november-2026-cozy-plants-bei-bol",
+        "title": "Neue LEGO-Sets im November: Cozy Plants bei bol vorbestellbar, drei große Sets noch nicht gefunden",
+        "summary": "Vier neue LEGO-Sets im November 2026. Cozy Plants kannst du bei bol.com/be für 19,99 € reservieren. Für die anderen drei fanden wir noch keine bol-Seite.",
+        "body": [
+          {
+            "p": "Laut Jay's Brick Blog kommen im November 2026 vier neue LEGO-Sets: Dragon Ball Shenron & Goku (11390, 139,99 €), Sagrada Família (21065, 749,99 €), Venezianisches Viertel (11388, 499,99 €) und Botanicals Cozy Plants (10371, 19,99 €). Die Quelle nennt den 1. November als Erscheinungstag, bei zwei der vier mit früherem Zugang für Insiders. Am 4. November haben wir geprüft, was bol.com/be davon hat."
+          },
+          {
+            "h2": "Bei bol vorbestellbar"
+          },
+          {
+            "ul": [
+              "Botanicals Cozy Plants (10371), 248 Teile, ab 9 Jahren: 19,99 € bei bol.com/be. Verkäufer ist bol selbst. Die Seite zeigt „nog niet verschenen“ (noch nicht erschienen) mit der Möglichkeit, ein Exemplar zu reservieren, und nennt den 3. November 2026 als Verfügbarkeitsdatum. Dieses Datum ist schon vorbei. Unter 25 € kommen Versandkosten dazu, denn bol liefert ab 25 € kostenlos."
+            ]
+          },
+          {
+            "p": "Das sind etwa 8 Cent pro Teil, ohne Versand. Eine andere bol-Liste zeigte dasselbe Set an diesem Tag als „vorrätig“. Der Status ändert sich, ob du bestellen kannst, zeigt also die Produktseite selbst."
+          },
+          {
+            "h2": "Drei Sets ohne bol-Seite"
+          },
+          {
+            "ul": [
+              "Dragon Ball Shenron & Goku (11390), Sagrada Família (21065) und Venezianisches Viertel (11388): Am 4. November fanden wir für diese drei keine Produktseite bei bol.com/be. Deshalb nennen wir keinen bol-Preis und keinen Lieferstatus. Die Beträge im ersten Absatz sind die Preise der Quelle, nicht die eines Shops."
+            ]
+          },
+          {
+            "h2": "Was das bedeutet"
+          },
+          {
+            "p": "Möchtest du das Botanicals-Set, kannst du es bei bol jetzt reservieren oder bestellen, je nachdem, was die Seite zeigt. Bei den großen Sets heißt es warten. Wir schauen wieder nach, sobald bol sie anbietet."
+          },
+          {
+            "h2": "Quellen"
+          },
+          {
+            "src": [
+              {
+                "label": "Jay's Brick Blog: every new LEGO set releasing in November 2026",
+                "url": "https://jaysbrickblog.com/lego-november-2026-sets/"
+              }
+            ]
+          },
+          {
+            "p": "Preise ändern sich oft, manchmal innerhalb eines Tages. Alle bol-Angaben wurden am 4. November 2026 auf bol.com/be geprüft. Prüf immer den aktuellen Preis und Status, bevor du bestellst."
           }
         ]
       },
@@ -1469,6 +2026,76 @@ export const ARTICLES: Article[] = [
           },
           {
             "h2": "Sources"
+          },
+          {
+            "src": [
+              {
+                "label": "Jay's Brick Blog: every new LEGO set releasing in November 2026",
+                "url": "https://jaysbrickblog.com/lego-november-2026-sets/"
+              },
+              {
+                "label": "Stonewars: LEGO November 2026 new releases",
+                "url": "https://stonewars.com/news/lego-november-2026-new-releases/"
+              },
+              {
+                "label": "TheGamer: every LEGO set release in November 2026",
+                "url": "https://www.thegamer.com/every-lego-set-release-november-2026/"
+              },
+              {
+                "label": "MonsterDealz: LEGO Black Friday 2026",
+                "url": "https://www.monsterdealz.de/magazin/lego-black-friday"
+              }
+            ]
+          }
+        ]
+      },
+      de: {
+        "slug": "neue-lego-sets-november-2026-teil-zwei-black-friday",
+        "title": "Neue LEGO-Sets im November, Teil zwei: was andere Seiten berichten und was für Black Friday feststeht",
+        "summary": "Vier November-Sets und Godzilla laut drei Seiten, dazu die Daten von Insiders Weekend und Black Friday. Noch keine Angebote live. Gelesen am 11.11.2026.",
+        "body": [
+          {
+            "p": "Am 4. November haben wir über die vier LEGO-Sets vom November laut Jay's Brick Blog geschrieben. Jetzt stellen wir das neben zwei andere Seiten, Stonewars und TheGamer, und schauen, was für Black Friday schon feststeht. Alles unten stammt aus diesen Quellen, gelesen am 11. November 2026. bol.com/be konnten wir heute nicht abrufen, deshalb nennen wir für kein Set einen bol-Preis oder Lieferstatus."
+          },
+          {
+            "h2": "Die vier November-Sets in drei Quellen"
+          },
+          {
+            "ul": [
+              "Venezianisches Viertel (11388): 499,99 € laut Jay's Brick Blog. Stonewars und TheGamer nennen 5.682 Teile. Insiders konnten ab dem 1. November bestellen. Laut TheGamer beginnt der allgemeine Verkauf am 4. November.",
+              "Dragon Ball Shenron & Goku (11390): 139,99 € laut Jay's Brick Blog, mit 1.764 Teilen und einer Minifigur laut Stonewars und TheGamer. Es ist das erste Set im Dragon-Ball-Thema. Insiders konnten ab dem 1. November bestellen.",
+              "Sagrada Família (21065): 749,99 € laut Jay's Brick Blog, mit 12.060 Teilen laut Stonewars und TheGamer. Alle drei Quellen nennen den 1. November als Erscheinungstag.",
+              "Botanicals Cozy Plants (10371): 19,99 € laut Jay's Brick Blog, mit 248 Teilen laut Stonewars und TheGamer. Erscheinungstag 1. November. Stonewars schreibt, dass dieses Set auf LEGO.com und bei ausgewählten Händlern verkauft wird."
+            ]
+          },
+          {
+            "p": "Bei diesen vier Sets widersprechen sich die Quellen nicht, bis auf einen Punkt: Für den allgemeinen Verkaufsstart des Venezianischen Viertels nennt nur TheGamer den 4. November. Stonewars schreibt, dass die neuen Sets in Europa zuerst nur bei LEGO verkauft werden. Das würde erklären, warum wir sie am 4. November nicht bei bol fanden. Ob sich das geändert hat, wissen wir nicht."
+          },
+          {
+            "h2": "Godzilla (21375) folgt am 27. November"
+          },
+          {
+            "p": "Stonewars und TheGamer nennen für LEGO Ideas Godzilla beide den 27. November als Erscheinungstag, den Tag von Black Friday. Der Preis beträgt laut beiden 449,99 US-Dollar. Einen Europreis fanden wir nicht. Bei der Teilezahl gehen die Quellen auseinander: Stonewars nennt 5.463 und stützt sich auf Gerüchte, TheGamer nennt 5.363 und hat die Zahl von der Shopseite. TheGamer schreibt außerdem, dass Bestellungen vor dem 30. November ein Geschenk bekommen. Ob das auch in Belgien gilt, sagt die Quelle nicht."
+          },
+          {
+            "h2": "Was für Black Friday feststeht"
+          },
+          {
+            "ul": [
+              "LEGO Insiders Weekend: Samstag, 21., und Sonntag, 22. November 2026, nur für Mitglieder des kostenlosen Insiders-Programms.",
+              "LEGO Black Friday: Freitag, 27., bis Montag, 30. November 2026, solange der Vorrat reicht.",
+              "Angebote, die schon live sind: Die gelesenen Quellen nennen keine. Wir fanden auch keine Ankündigung eines belgischen oder niederländischen Händlers mit frühen LEGO-Angeboten zum Black Friday. Die Quelle mit den Daten stammt von Ende Oktober und betrifft den deutschen LEGO Store.",
+              "Die kommenden Angebote und Geschenke sind nicht bestätigt. Als Beispiel aus der Vergangenheit: 2025 gab LEGO Deutschland ab einem Bestellwert von 170 € ein Set gratis dazu. Das sagt nichts Sicheres über 2026 oder über Belgien."
+            ]
+          },
+          {
+            "h2": "Was das für dich bedeutet"
+          },
+          {
+            "p": "Möchtest du eines dieser Sets, behalte die Produktseite bei bol im Auge und vergleiche den Preis mit der Preisempfehlung von LEGO. Wartest du auf Black Friday, denk daran, dass gerade erschienene Sets selten sofort weit unter die Preisempfehlung fallen. Das ist eine allgemeine Beobachtung und kein Versprechen. Sobald echte Angebote auftauchen, berichten wir darüber, nachdem wir die Preise geprüft haben."
+          },
+          {
+            "h2": "Quellen"
           },
           {
             "src": [
@@ -1687,6 +2314,65 @@ export const ARTICLES: Article[] = [
           }
         ]
       },
+      de: {
+        "slug": "lego-blumen-und-pflanzen-preis-pro-teil-bei-bol",
+        "title": "Sechs LEGO-Blumen- und Pflanzensets für Erwachsene: Preis und Preis pro Teil bei bol",
+        "summary": "Sechs LEGO-Sets aus Icons und Botanicals bei bol.com/be mit Preis, Teilezahl und Preis pro Teil. Preise aus der Preisprüfung vom 13. November 2026.",
+        "body": [
+          {
+            "p": "LEGO-Blumen und -Pflanzen sind eine sichere Wahl, wenn du etwas fürs Wohnzimmer bauen willst. Bei bol.com/be gibt es sechs Sets aus den Reihen Icons und Botanicals, alle für Erwachsene (18+). Wir listen sie vom niedrigsten zum höchsten Preis pro Teil. bol verkauft alle sechs selbst, in unseren Preisdaten sind sie vorrätig. Der Preis pro Teil ist der Setpreis geteilt durch die Teilezahl. Alle sechs kosten mehr als 25 €, der Versand ist also kostenlos. Alle Preise stammen aus unserer Preisprüfung vom 13. November 2026."
+          },
+          {
+            "h2": "Wildblumenstrauß (10313): etwa 0,04 € pro Teil"
+          },
+          {
+            "p": "939 Teile für 38,65 €, Versand inbegriffen. Die Preisempfehlung beträgt 59,99 €, also 36 Prozent weniger."
+          },
+          {
+            "h2": "Mini Pflanzen (10329): etwa 0,05 € pro Teil"
+          },
+          {
+            "p": "758 Teile für 37,19 €, Versand inbegriffen. Die Preisempfehlung beträgt 49,99 €, also 26 Prozent weniger."
+          },
+          {
+            "h2": "Botanicals Rosa Blumenstrauß (10342): etwa 0,06 € pro Teil"
+          },
+          {
+            "p": "749 Teile für 43,31 €, Versand inbegriffen. Die Preisempfehlung beträgt 59,99 €, also 28 Prozent weniger."
+          },
+          {
+            "h2": "Orchidee (10311): etwa 0,06 € pro Teil"
+          },
+          {
+            "p": "608 Teile für 36,96 €, Versand inbegriffen. Die Preisempfehlung beträgt 49,99 €, also 26 Prozent weniger."
+          },
+          {
+            "h2": "Botanicals Sonnenblumenstrauß (11502): etwa 0,06 € pro Teil"
+          },
+          {
+            "p": "686 Teile für 42,61 €, Versand inbegriffen. Die Preisempfehlung beträgt 59,99 €, also 29 Prozent weniger."
+          },
+          {
+            "h2": "Botanicals Blumenwand (11503): etwa 0,06 € pro Teil"
+          },
+          {
+            "p": "879 Teile für 54,99 €, Versand inbegriffen. Die Preisempfehlung beträgt 89,99 €, also 39 Prozent weniger."
+          },
+          {
+            "h2": "So wählst du"
+          },
+          {
+            "ul": [
+              "Für den niedrigsten Preis pro Teil schau dir den Wildblumenstrauß (10313) und die Mini Pflanzen (10329) an.",
+              "Für ein Geschenk rund um eine einzelne Blume ist die Orchidee (10311) das kleinste der sechs Sets.",
+              "Für eine Wand passt die Blumenwand (11503), die auch am weitesten unter ihrer Preisempfehlung liegt."
+            ]
+          },
+          {
+            "p": "Preise ändern sich oft, manchmal innerhalb eines Tages. Alle Beträge stammen aus der Preisprüfung von bol.com/be vom 13. November 2026. Prüf immer den aktuellen Preis im Shop, bevor du bestellst."
+          }
+        ]
+      },
       "en": {
         "slug": "lego-flowers-and-plants-price-per-piece-at-bol",
         "title": "Six LEGO flower and plant sets for adults: price and price per piece at bol",
@@ -1835,6 +2521,47 @@ export const ARTICLES: Article[] = [
           }
         ]
       },
+      de: {
+        "slug": "lego-sets-bei-bol-mindestens-ein-drittel-unter-der-preisempfehlung-16-november",
+        "title": "Acht LEGO-Sets bei bol mindestens ein Drittel unter der Preisempfehlung",
+        "summary": "Am 16. November 2026 liegen acht LEGO-Sets bei bol.com/be mindestens 33 Prozent unter der Preisempfehlung, vom Rennrad bis zur Milchstraße.",
+        "body": [
+          {
+            "p": "Bei der Preisprüfung vom 16. November 2026 lagen viele LEGO-Sets aus unserer Liste deutlich unter der Preisempfehlung, jetzt wo Black Friday näher rückt. Unten stehen acht Sets, die bol.com/be selbst verkauft und die mindestens ein Drittel unter der Preisempfehlung liegen. Sets aus früheren Übersichten lassen wir weg. Bei allen acht ist der Versand inbegriffen, weil jedes Set mehr als 25 € kostet."
+          },
+          {
+            "h2": "Die acht Sets, vom größten zum kleinsten Unterschied"
+          },
+          {
+            "ul": [
+              "Arktis-Forschungszug (60470): 118,99 € bei bol, Preisempfehlung 199,99 €. Das sind 81,00 € weniger, etwa 41 Prozent.",
+              "Passagierflugzeug (60367): 59,99 € bei bol, Preisempfehlung 99,99 €. Das sind 40,00 € weniger, etwa 40 Prozent.",
+              "Rennrad (11380): 74,34 € bei bol, Preisempfehlung 119,99 €. Das sind 45,65 € weniger, etwa 38 Prozent.",
+              "Star Wars ARC-170 Starfighter (75402): 43,47 € bei bol, Preisempfehlung 69,99 €. Das sind 26,52 € weniger, etwa 38 Prozent.",
+              "BMW M4 GT3 Evo Rennwagen (42226): 41,57 € bei bol, Preisempfehlung 64,99 €. Das sind 23,42 € weniger, etwa 36 Prozent.",
+              "E.T. der Außerirdische (21370): 83,24 € bei bol, Preisempfehlung 129,99 €. Das sind 46,75 € weniger, etwa 36 Prozent.",
+              "Der Herr der Ringe: Saurons Helm (11373): 48,99 € bei bol, Preisempfehlung 74,99 €. Das sind 26,00 € weniger, etwa 35 Prozent.",
+              "Die Milchstraße (31212): 134,00 € bei bol, Preisempfehlung 199,99 €. Das sind 65,99 € weniger, etwa 33 Prozent."
+            ]
+          },
+          {
+            "h2": "Was auffällt"
+          },
+          {
+            "ul": [
+              "Der Arktis-Forschungszug (60470) hat den größten Unterschied in Euro: 81,00 € unter der Preisempfehlung.",
+              "Der BMW M4 GT3 Evo Rennwagen (42226) hat mit 41,57 € den niedrigsten Preis dieser Übersicht.",
+              "Die Sets stammen aus ganz unterschiedlichen Themen, von City und Technic bis Star Wars, Icons und Ideas."
+            ]
+          },
+          {
+            "h2": "So liest du diese Preise"
+          },
+          {
+            "p": "Wir vergleichen mit der Preisempfehlung, die bol für das Set zeigt. Das ist nicht immer der niedrigste Preis der letzten Monate. Preise ändern sich oft, manchmal innerhalb eines Tages. Alle Beträge stammen aus unserer Preisprüfung vom 16. November 2026 bei bol.com/be. Prüf immer den aktuellen Preis im Shop, bevor du bestellst."
+          }
+        ]
+      },
       "en": {
         "slug": "lego-sets-at-bol-at-least-a-third-below-recommended-price-16-november",
         "title": "Eight LEGO sets at least a third below the recommended price at bol",
@@ -1980,6 +2707,60 @@ export const ARTICLES: Article[] = [
           },
           {
             "p": "Nous comparons avec le prix conseillé que bol affiche pour le set, qui n’est pas toujours le prix le plus bas des derniers mois. Les prix changent souvent chez bol, parfois en une journée. Tous les montants viennent de notre contrôle du 18 novembre 2026. Vérifiez toujours le prix actuel dans la boutique avant de commander."
+          },
+          {
+            "src": [
+              {
+                "label": "MonsterDealz: LEGO Black Friday 2026",
+                "url": "https://www.monsterdealz.de/magazin/lego-black-friday"
+              }
+            ]
+          }
+        ]
+      },
+      de: {
+        "slug": "lego-fuer-erwachsene-black-friday-2026-bei-bol",
+        "title": "Black Friday 2026: acht LEGO-Sets für Erwachsene schon unter der Preisempfehlung bei bol",
+        "summary": "Acht LEGO-Sets für Erwachsene bei bol.com/be schon vor Black Friday mehr als ein Drittel unter der Preisempfehlung. Preise vom 18.11.2026.",
+        "body": [
+          {
+            "p": "Black Friday fällt dieses Jahr auf Freitag, den 27. November 2026. Hast du ein LEGO-Set für Erwachsene im Auge, kannst du jetzt schon sehen, was bol.com/be verlangt. Unten stehen acht 18+-Sets, die bol selbst verkauft und die in unseren Preisdaten vorrätig sind. Jedes liegt mindestens 33 Prozent unter der Preisempfehlung, die bol zeigt. Sets aus früheren Übersichten lassen wir weg. Alle acht kosten mehr als 25 €, der Versand ist also kostenlos. Alle Preise stammen aus unserer Preisprüfung vom 18. November 2026."
+          },
+          {
+            "h2": "Die acht Sets, vom größten zum kleinsten Unterschied in Prozent"
+          },
+          {
+            "ul": [
+              "Mario Kart™: Luigi und Mach 8 (72050): 109,99 € bei bol, Preisempfehlung 179,99 €. Das sind 70,00 € weniger, etwa 39 Prozent. 2234 Teile.",
+              "Winnie Puuh (43300): 94,99 € bei bol, Preisempfehlung 149,99 €. Das sind 55,00 € weniger, etwa 37 Prozent. 1399 Teile.",
+              "Schloss Hogwarts mit Schlossgelände (76419): 110,00 € bei bol, Preisempfehlung 169,99 €. Das sind 59,99 € weniger, etwa 35 Prozent. 2660 Teile.",
+              "McLaren MCL39 F1 Auto (42228): 150,00 € bei bol, Preisempfehlung 229,99 €. Das sind 79,99 € weniger, etwa 35 Prozent. 1675 Teile.",
+              "Japanischer Ahorn-Bonsai (10348): 38,99 € bei bol, Preisempfehlung 59,99 €. Das sind 21,00 € weniger, etwa 35 Prozent. 474 Teile.",
+              "Williams Racing FW14B und Nigel Mansell (10353): 52,99 € bei bol, Preisempfehlung 79,99 €. Das sind 27,00 € weniger, etwa 34 Prozent. 799 Teile.",
+              "Japanischer Garten (10315): 68,99 € bei bol, Preisempfehlung 104,99 €. Das sind 36,00 € weniger, etwa 34 Prozent. 1363 Teile.",
+              "Disney Pixar Luxo Jr. (21357): 46,99 € bei bol, Preisempfehlung 69,99 €. Das sind 23,00 € weniger, etwa 33 Prozent. 613 Teile."
+            ]
+          },
+          {
+            "h2": "Was wir über Black Friday wissen"
+          },
+          {
+            "ul": [
+              "Black Friday ist am Freitag, 27. November 2026. Eine Quelle, die wir früher gelesen haben, legt die LEGO-Aktion auf Freitag, 27., bis Montag, 30. November, solange der Vorrat reicht. Diese Quelle betrifft den deutschen LEGO Store.",
+              "Zum Zeitpunkt des Schreibens fanden wir nichts Bestätigtes über belgische LEGO-Angebote zum Black Friday. Ob diese Sets noch günstiger werden, wissen wir also nicht."
+            ]
+          },
+          {
+            "h2": "So gehst du vor"
+          },
+          {
+            "p": "Stell die Sets, die du möchtest, mit dem heutigen Preis zusammen. Am Black Friday selbst schaust du dir den Preis bei bol noch einmal an und vergleichst ihn mit den Beträgen oben und mit der Preisempfehlung. Liegt ein Set schon ein Drittel unter der Preisempfehlung und passt dir dieser Preis, musst du nicht warten. So behältst du dein Budget selbst in der Hand."
+          },
+          {
+            "h2": "So liest du diese Preise"
+          },
+          {
+            "p": "Wir vergleichen mit der Preisempfehlung, die bol für das Set zeigt. Das ist nicht immer der niedrigste Preis der letzten Monate. Die Preise bei bol ändern sich oft, manchmal innerhalb eines Tages. Alle Beträge stammen aus unserer Preisprüfung vom 18. November 2026. Prüf immer den aktuellen Preis im Shop, bevor du bestellst."
           },
           {
             "src": [
@@ -2380,6 +3161,170 @@ export const ARTICLES: Article[] = [
           }
         ]
       },
+      de: {
+        "slug": "lego-f1-sets-bei-bol-tagesangebot-20-november",
+        "title": "LEGO-F1-Sets bei bol: das Tagesangebot vom 20. November in Preisen",
+        "summary": "Am 20. November 2026 lagen neunzehn LEGO-F1-Sets bei bol.com/be 30 bis 49 Prozent unter der Preisempfehlung. Alle Preise auf einen Blick, Reihe für Reihe.",
+        "body": [
+          {
+            "p": "Am Freitag, 20. November 2026, hatte bol ein Tagesangebot für LEGO-F1-Sets, als letzter Tag gekennzeichnet. In unseren Preisdaten von diesem Tag lagen neunzehn F1-Sets, die bol.com/be selbst verkauft, deutlich unter der Preisempfehlung. Unten stehen sie nach Reihe sortiert, mit dem bol-Preis, der Preisempfehlung und dem Unterschied. Alle Beträge stammen aus unserer Preisprüfung vom 20. November 2026."
+          },
+          {
+            "go": {
+              "text": "Möchtest du all diese Autos nebeneinander sehen, mit den Preisen aller belgischen Shops?",
+              "label": "Alle LEGO-Autos ansehen",
+              "path": "/onderwerp/autos"
+            }
+          },
+          {
+            "h2": "Speed Champions: sechsmal 17,49 €"
+          },
+          {
+            "sets": [
+              {
+                "set": "77243",
+                "name": "Oracle Red Bull Racing RB20",
+                "text": ": 17,49 € bei bol, Preisempfehlung 26,99 €. Das sind 9,50 € weniger, etwa 35 Prozent. 251 Teile."
+              },
+              {
+                "set": "77245",
+                "name": "Aston Martin Aramco AMR24",
+                "text": ": 17,49 € bei bol, Preisempfehlung 26,99 €. Das sind 9,50 € weniger, etwa 35 Prozent. 269 Teile."
+              },
+              {
+                "set": "77246",
+                "name": "Visa Cash App RB VCARB 01",
+                "text": ": 17,49 € bei bol, Preisempfehlung 26,99 €. Das sind 9,50 € weniger, etwa 35 Prozent. 248 Teile."
+              },
+              {
+                "set": "77248",
+                "name": "BWT Alpine A524",
+                "text": ": 17,49 € bei bol, Preisempfehlung 26,99 €. Das sind 9,50 € weniger, etwa 35 Prozent. 258 Teile."
+              },
+              {
+                "set": "77249",
+                "name": "Williams Racing FW46",
+                "text": ": 17,49 € bei bol, Preisempfehlung 26,99 €. Das sind 9,50 € weniger, etwa 35 Prozent. 263 Teile."
+              },
+              {
+                "set": "77250",
+                "name": "MoneyGram Haas VF-24",
+                "text": ": 17,49 € bei bol, Preisempfehlung 26,99 €. Das sind 9,50 € weniger, etwa 35 Prozent. 242 Teile."
+              },
+              {
+                "set": "77259",
+                "name": "Audi Revolut F1 Team R26",
+                "text": ": 18,99 € bei bol, Preisempfehlung 27,99 €. Das sind 9,00 € weniger, etwa 32 Prozent. 216 Teile."
+              }
+            ]
+          },
+          {
+            "h2": "Icons"
+          },
+          {
+            "sets": [
+              {
+                "set": "10330",
+                "name": "McLaren MP4/4 und Ayrton Senna",
+                "text": ": 45,99 € bei bol, Preisempfehlung 79,99 €. Das sind 34,00 € weniger, etwa 43 Prozent. 693 Teile."
+              },
+              {
+                "set": "10353",
+                "name": "Williams Racing FW14B und Nigel Mansell",
+                "text": ": 48,99 € bei bol, Preisempfehlung 79,99 €. Das sind 31,00 € weniger, etwa 39 Prozent. 799 Teile."
+              },
+              {
+                "set": "11375",
+                "name": "Ferrari F2004 und Michael Schumacher",
+                "text": ": 51,99 € bei bol, Preisempfehlung 89,99 €. Das sind 38,00 € weniger, etwa 42 Prozent. 735 Teile."
+              }
+            ]
+          },
+          {
+            "h2": "Technic"
+          },
+          {
+            "sets": [
+              {
+                "set": "42228",
+                "name": "McLaren MCL39",
+                "text": ": 128,99 € bei bol, Preisempfehlung 229,99 €. Das sind 101,00 € weniger, etwa 44 Prozent. 1675 Teile."
+              },
+              {
+                "set": "42171",
+                "name": "Mercedes-AMG F1 W14 E Performance",
+                "text": ": 129,99 € bei bol, Preisempfehlung 219,99 €. Das sind 90,00 € weniger, etwa 41 Prozent. 1642 Teile."
+              },
+              {
+                "set": "42207",
+                "name": "Ferrari SF-24",
+                "text": ": 129,99 € bei bol, Preisempfehlung 229,99 €. Das sind 100,00 € weniger, etwa 43 Prozent. 1361 Teile."
+              },
+              {
+                "set": "42206",
+                "name": "Oracle Red Bull Racing RB20",
+                "text": ": 131,99 € bei bol, Preisempfehlung 229,99 €. Das sind 98,00 € weniger, etwa 43 Prozent. 1639 Teile."
+              }
+            ]
+          },
+          {
+            "h2": "Helme, City und DUPLO"
+          },
+          {
+            "sets": [
+              {
+                "set": "43023",
+                "name": "McLaren F1 Team: Helm von Lando Norris",
+                "text": ": 45,99 € bei bol, Preisempfehlung 89,99 €. Das sind 44,00 € weniger, etwa 49 Prozent. 793 Teile."
+              },
+              {
+                "set": "43017",
+                "name": "McLaren F1 Team: Helm von Oscar Piastri",
+                "text": ": 45,99 € bei bol, Preisempfehlung 89,99 €. Das sind 44,00 € weniger, etwa 49 Prozent. 793 Teile."
+              },
+              {
+                "set": "60445",
+                "name": "City F1 Truck mit RB20 und AMR24",
+                "text": ": 58,49 € bei bol, Preisempfehlung 99,99 €. Das sind 41,50 € weniger, etwa 42 Prozent. 1086 Teile."
+              },
+              {
+                "set": "10445",
+                "name": "DUPLO F1 Team Rennwagen und Fahrer",
+                "text": ": 27,99 € bei bol, Preisempfehlung 44,99 €. Das sind 17,00 € weniger, etwa 38 Prozent. 70 Teile."
+              },
+              {
+                "set": "60464",
+                "name": "City F1 Rennwagen von Williams Racing und Haas F1",
+                "text": ": 13,99 € bei bol, Preisempfehlung 19,99 €. Das sind 6,00 € weniger, etwa 30 Prozent. 92 Teile."
+              }
+            ]
+          },
+          {
+            "h2": "Was auffällt"
+          },
+          {
+            "ul": [
+              "Die beiden McLaren-Helme (43023 und 43017) hatten den größten Unterschied in Prozent, etwa 49 Prozent.",
+              "Der Technic McLaren MCL39 (42228) hatte den größten Unterschied in Euro: 101,00 €.",
+              "Bei den vier Technic-Autos kostete ein Teil zwischen 7,7 und 9,6 Cent.",
+              "Sechs der sieben Speed-Champions-Autos kosteten genau gleich viel: 17,49 €."
+            ]
+          },
+          {
+            "h2": "So liest du diese Preise"
+          },
+          {
+            "p": "Wir vergleichen mit der Preisempfehlung, die bol für das Set zeigt. Das ist nicht immer der niedrigste Preis der letzten Monate. Die Preise bei bol ändern sich oft, manchmal innerhalb eines Tages, und ein Tagesangebot ist kurz. Alle Beträge stammen aus unserer Preisprüfung vom 20. November 2026 bei bol.com/be. Prüf immer den aktuellen Preis im Shop, bevor du bestellst. Black Friday fällt auf Freitag, den 27. November 2026."
+          },
+          {
+            "go": {
+              "text": "Möchtest du all diese Autos nebeneinander sehen, mit den Preisen aller belgischen Shops?",
+              "label": "Alle LEGO-Autos ansehen",
+              "path": "/onderwerp/autos"
+            }
+          }
+        ]
+      },
       "en": {
         "slug": "lego-f1-sets-at-bol-deal-of-the-day-20-november",
         "title": "LEGO F1 sets at bol: the 20 November deal of the day in prices",
@@ -2643,6 +3588,52 @@ export const ARTICLES: Article[] = [
           }
         ]
       },
+      de: {
+        "slug": "lego-technic-sets-bei-bol-preis-pro-teil-20-november",
+        "title": "LEGO Technic bei bol: fünf Sets von 7 bis 18 Jahren mit Preis pro Teil",
+        "summary": "Fünf LEGO-Technic-Sets bei bol.com/be von 27,99 € bis 139,00 €, mit Teilezahl, Alter und Preis pro Teil. Preise aus der Prüfung vom 20. November 2026.",
+        "body": [
+          {
+            "p": "Mit Nikolaus und Weihnachten vor der Tür stellen wir fünf LEGO-Technic-Sets von klein bis groß vor, jeweils mit dem Alter, das LEGO angibt. bol.com/be verkauft alle fünf selbst. Der Preis pro Teil ist der Setpreis geteilt durch die Teilezahl, ohne Versand. Sets aus unseren früheren Artikeln haben wir weggelassen."
+          },
+          {
+            "h2": "Technic Monster Jam Thunderroarus Truck mit Rückziehmotor (42200): etwa 0,12 € pro Teil"
+          },
+          {
+            "p": "Ein Truck mit 232 Teilen, ab 7 Jahren. Er kostet 27,99 € bei bol, das ist auch die Preisempfehlung. Über 25 € ist der Versand kostenlos."
+          },
+          {
+            "h2": "Technic Ducati Desmo450 MX Factory Motorrad (42238): etwa 0,09 € pro Teil"
+          },
+          {
+            "p": "Ein Motocross-Motorrad mit 457 Teilen, ab 10 Jahren. Es kostet 38,99 € bei bol, Preisempfehlung 49,99 €. Das sind 11,00 € weniger, etwa 22 Prozent."
+          },
+          {
+            "h2": "Technic Ford Bronco SUV (42213): etwa 0,04 € pro Teil"
+          },
+          {
+            "p": "Ein SUV mit 943 Teilen, ab 9 Jahren. Er kostet 41,99 € bei bol, Preisempfehlung 59,99 €. Das sind 18,00 € weniger, etwa 30 Prozent. Er hat den niedrigsten Preis pro Teil der fünf."
+          },
+          {
+            "h2": "Technic Volvo FMX Lkw mit EC230 Electric Raupenbagger (42175): etwa 0,06 € pro Teil"
+          },
+          {
+            "p": "Ein Lkw mit Bagger und 2.274 Teilen, ab 10 Jahren. Er kostet 139,00 € bei bol, Preisempfehlung 199,99 €. Das sind 60,99 € weniger, etwa 30 Prozent."
+          },
+          {
+            "h2": "Technic 2022 Ford GT (42154): etwa 0,06 € pro Teil"
+          },
+          {
+            "p": "Ein Sportwagen mit 1.468 Teilen, ab 18 Jahren. Er kostet 86,31 € bei bol, Preisempfehlung 119,99 €. Das sind 33,68 € weniger, etwa 28 Prozent."
+          },
+          {
+            "h2": "So liest du diese Preise"
+          },
+          {
+            "p": "Wir vergleichen mit der Preisempfehlung, die bol für das Set zeigt. Preise ändern sich oft, manchmal innerhalb eines Tages. Alle Beträge stammen aus unserer Preisprüfung vom 20. November 2026 bei bol.com/be. Prüf immer den aktuellen Preis im Shop, bevor du bestellst."
+          }
+        ]
+      },
       "en": {
         "slug": "lego-technic-sets-at-bol-price-per-brick-20-november",
         "title": "LEGO Technic at bol: five sets from age 7 to 18 with price per brick",
@@ -2902,6 +3893,109 @@ export const ARTICLES: Article[] = [
           }
         ]
       },
+      de: {
+        "slug": "lego-black-friday-2026-welche-preise-wirklich-gut-sind",
+        "title": "LEGO Black Friday 2026: Welche Preise sind wirklich gut?",
+        "summary": "Black Friday ist am 27. November. Zehn LEGO-Sets bei bol schon auf dem tiefsten Preis seit Beginn unserer Messungen, und wie du einen Black-Friday-Preis beurteilst.",
+        "body": [
+          {
+            "p": "Black Friday fällt auf Freitag, den 27. November 2026, und die LEGO-Aktion läuft bis Cyber Monday am 30. November. LEGO hat noch nicht gesagt, welche Sets günstiger werden oder welche Geschenke es zur Bestellung gibt. Willst du clever kaufen, hilft es, schon jetzt zu sehen, welche Preise bei bol wirklich niedrig sind."
+          },
+          {
+            "h2": "Was LEGO bestätigt hat"
+          },
+          {
+            "p": "Laut der Black-Friday-Seite von LEGO läuft die Aktion von Freitag, 27., bis Montag, 30. November, mit Rabatten, Geschenken zum Einkauf und mehr. Das Insiders Weekend mit exklusiven Angeboten für Insiders-Mitglieder findet am 21. und 22. November statt. Letztes Jahr lief die Aktion vom 28. November bis 1. Dezember."
+          },
+          {
+            "h2": "Was unsere Preise schon zeigen"
+          },
+          {
+            "p": "Seit dem 19. Oktober verfolgen wir die Preise von 657 LEGO-Sets bei bol. Am 22. November liegen 55 Sets auf ihrem tiefsten Preis seit Beginn unserer Messungen und mindestens 10 Prozent unter ihrem üblichen Preis. Mit üblichem Preis meinen wir den mittleren Preis aus unseren eigenen Messungen seit dem 19. Oktober. Das ist weder die Preisempfehlung von LEGO noch der durchgestrichene Preis bei bol."
+          },
+          {
+            "h2": "Zehn Sets für den Anfang"
+          },
+          {
+            "sets": [
+              {
+                "set": "21590",
+                "name": "Das Duell mit dem Wither",
+                "text": ": 37,39 € bei bol am 22. November, üblicher Preis 53,99 €. Das sind 31 Prozent weniger."
+              },
+              {
+                "set": "75409",
+                "name": "Jango Fetts Firespray-Raumschiff",
+                "text": ": 210,00 € bei bol am 22. November, üblicher Preis 275,40 €. Das sind 24 Prozent weniger."
+              },
+              {
+                "set": "75440",
+                "name": "AT-AT",
+                "text": ": 37,09 € bei bol am 22. November, üblicher Preis 47,60 €. Das sind 22 Prozent weniger."
+              },
+              {
+                "set": "75452",
+                "name": "BB-8 (Das Erwachen der Macht)",
+                "text": ": 49,69 € bei bol am 22. November, üblicher Preis 63,14 €. Das sind 21 Prozent weniger."
+              },
+              {
+                "set": "21061",
+                "name": "Notre-Dame de Paris",
+                "text": ": 134,99 € bei bol am 22. November, üblicher Preis 169,98 €. Das sind 21 Prozent weniger."
+              },
+              {
+                "set": "76339",
+                "name": "Die Fantastischen Vier: H.E.R.B.I.E.",
+                "text": ": 47,99 € bei bol am 22. November, üblicher Preis 59,95 €. Das sind 20 Prozent weniger."
+              },
+              {
+                "set": "75456",
+                "name": "LEGO Star Wars Adventskalender 2026",
+                "text": ": 21,99 € bei bol am 22. November, üblicher Preis 26,99 €. Das sind 19 Prozent weniger."
+              },
+              {
+                "set": "21060",
+                "name": "Burg Himeji",
+                "text": ": 95,99 € bei bol am 22. November, üblicher Preis 119,00 €. Das sind 19 Prozent weniger."
+              },
+              {
+                "set": "42698",
+                "name": "LEGO Friends Adventskalender 2026",
+                "text": ": 17,99 € bei bol am 22. November, üblicher Preis 21,99 €. Das sind 18 Prozent weniger."
+              },
+              {
+                "set": "75367",
+                "name": "Republikanischer Angriffskreuzer der Venator-Klasse",
+                "text": ": 449,99 € bei bol am 22. November, üblicher Preis 540,60 €. Das sind 17 Prozent weniger."
+              }
+            ]
+          },
+          {
+            "p": "Preise vom 22. November 2026 bei bol.com/be, inklusive MwSt. Sie ändern sich oft, manchmal innerhalb eines Tages. Schau dir immer den aktuellen Preis bei bol an."
+          },
+          {
+            "h2": "So kaufst du am Black Friday clever"
+          },
+          {
+            "p": "Leg die heutige Preisliste neben die Preise vom 27. November. Ein Rabatt ist nur dann ein Rabatt, wenn der Preis niedriger ist als vorher."
+          },
+          {
+            "p": "Liegt ein Set bei bol schon auf seinem tiefsten Preis, muss LEGO am Black Friday etwas extra bieten, um das zu schlagen, zum Beispiel ein Geschenk zur Bestellung. Ohne dieses Extra ist Warten nicht immer die klügste Wahl."
+          },
+          {
+            "src": [
+              {
+                "label": "LEGO: Black Friday 2026",
+                "url": "https://www.lego.com/en-ca/black-friday"
+              },
+              {
+                "label": "LEGO: Insiders Weekend 2026",
+                "url": "https://www.lego.com/en-ca/vip-weekend-deals"
+              }
+            ]
+          }
+        ]
+      },
       "en": {
         "slug": "lego-black-friday-2026-which-prices-are-really-good",
         "title": "LEGO Black Friday 2026: which prices are really good?",
@@ -3094,6 +4188,47 @@ export const ARTICLES: Article[] = [
           }
         ]
       },
+      de: {
+        "slug": "lego-sets-bei-bol-unter-der-preisempfehlung-23-november",
+        "title": "Acht LEGO-Sets bei bol mindestens 41 Prozent unter der Preisempfehlung",
+        "summary": "Acht LEGO-Sets bei bol.com/be liegen mindestens 41 Prozent unter der Preisempfehlung, von Chopper bis zum Iron-Man-Set.",
+        "body": [
+          {
+            "p": "Mit Black Friday in Sicht liegen bei bol.com/be wieder einige LEGO-Sets deutlich unter der Preisempfehlung. Unten stehen acht Sets, die bol.com/be selbst verkauft und die mindestens 41 Prozent unter der Preisempfehlung liegen. Sets aus früheren Übersichten lassen wir weg, ebenso ein Set, das bei der Prüfung nicht vorrätig war. Bei allen acht ist der Versand inbegriffen, weil jedes Set mehr als 25 € kostet."
+          },
+          {
+            "h2": "Die acht Sets, vom größten zum kleinsten Unterschied"
+          },
+          {
+            "ul": [
+              "Opa Bigs Garten und Gewächshaus (10461): 42,49 € bei bol, Preisempfehlung 79,99 €. Das sind 37,50 € weniger, etwa 47 Prozent.",
+              "Star Wars Chopper (C1-10P) Astromech-Droide (75416): 58,99 € bei bol, Preisempfehlung 109,99 €. Das sind 51,00 € weniger, etwa 46 Prozent.",
+              "The Mandalorian: Grogu mit Schwebe-Kinderwagen (75403): 55,99 € bei bol, Preisempfehlung 99,99 €. Das sind 44,00 € weniger, etwa 44 Prozent.",
+              "Star Wars C-3PO (75398): 79,99 € bei bol, Preisempfehlung 139,99 €. Das sind 60,00 € weniger, etwa 43 Prozent.",
+              "Star Wars Anzellanisches Raumschiff (75445): 42,99 € bei bol, Preisempfehlung 74,99 €. Das sind 32,00 € weniger, etwa 43 Prozent.",
+              "Star Wars Millennium Falke (75375): 48,99 € bei bol, Preisempfehlung 84,99 €. Das sind 36,00 € weniger, etwa 42 Prozent.",
+              "Bluey und Familie als Baufiguren (11217): 40,72 € bei bol, Preisempfehlung 69,99 €. Das sind 29,27 € weniger, etwa 42 Prozent.",
+              "Iron Man Mark 3 Sammleredition (76344): 75,99 € bei bol, Preisempfehlung 129,99 €. Das sind 54,00 € weniger, etwa 42 Prozent."
+            ]
+          },
+          {
+            "h2": "Was auffällt"
+          },
+          {
+            "ul": [
+              "Fünf der acht Sets sind Star Wars: Chopper, Grogu mit Schwebe-Kinderwagen, C-3PO, das Anzellanische Raumschiff und der Millennium Falke.",
+              "C-3PO (75398) hat den größten Unterschied in Euro: 60,00 € unter der Preisempfehlung.",
+              "Bluey und Familie als Baufiguren (11217) hat mit 40,72 € den niedrigsten Preis dieser Übersicht."
+            ]
+          },
+          {
+            "h2": "So liest du diese Preise"
+          },
+          {
+            "p": "Wir vergleichen mit der Preisempfehlung, die bol für das Set zeigt. Das ist nicht immer der niedrigste Preis der letzten Monate. Preise ändern sich oft, manchmal innerhalb eines Tages. Prüf immer den aktuellen Preis im Shop, bevor du bestellst."
+          }
+        ]
+      },
       "en": {
         "slug": "lego-sets-at-bol-below-the-recommended-price-23-november",
         "title": "Eight LEGO sets at least 41 percent below the recommended price at bol",
@@ -3234,6 +4369,52 @@ export const ARTICLES: Article[] = [
           }
         ]
       },
+      de: {
+        "slug": "lego-nikolausgeschenke-nach-alter-27-november",
+        "title": "Nikolausgeschenke nach Alter: fünf LEGO-Sets von 5 bis 12 Jahren mit Preis pro Teil",
+        "summary": "Fünf LEGO-Sets bei bol.com/be von 15,00 € bis 64,99 €, eines pro Altersgruppe, mit Preis pro Teil. Preise aus der Prüfung vom 27. November 2026.",
+        "body": [
+          {
+            "p": "Der Nikolaus kommt am 5. und 6. Dezember, und Weihnachten folgt kurz danach. Deshalb hier fünf LEGO-Sets, eines pro Altersgruppe, jeweils mit dem Alter, das LEGO angibt. bol.com/be verkauft alle fünf selbst. Der Preis pro Teil ist der Setpreis geteilt durch die Teilezahl, ohne Versand. Sets aus unseren früheren Artikeln haben wir weggelassen."
+          },
+          {
+            "h2": "Classic Kreative Dinosaurier (11041): etwa 0,05 € pro Teil"
+          },
+          {
+            "p": "Ein Set mit 450 Teilen, ab 5 Jahren. Es kostet 24,68 € bei bol, Preisempfehlung 34,99 €. Das sind 10,31 € weniger, etwa 29 Prozent."
+          },
+          {
+            "h2": "City Schneepflug (60490): etwa 0,06 € pro Teil"
+          },
+          {
+            "p": "Ein Set mit 263 Teilen, ab 6 Jahren. Es kostet 15,00 € bei bol, Preisempfehlung 24,99 €. Das sind 9,99 € weniger, etwa 40 Prozent."
+          },
+          {
+            "h2": "Technic Bugatti Chiron Pur Sport Hypercar (42222): etwa 0,05 € pro Teil"
+          },
+          {
+            "p": "Ein Set mit 771 Teilen, ab 9 Jahren. Es kostet 36,99 € bei bol, Preisempfehlung 64,99 €. Das sind 28,00 € weniger, etwa 43 Prozent."
+          },
+          {
+            "h2": "Technic Erde und Mond im Orbit (42179): etwa 0,09 € pro Teil"
+          },
+          {
+            "p": "Ein Set mit 526 Teilen, ab 10 Jahren. Es kostet 46,99 € bei bol, Preisempfehlung 79,99 €. Das sind 33,00 € weniger, etwa 41 Prozent."
+          },
+          {
+            "h2": "Batman Forever Batmobil (76304): etwa 0,07 € pro Teil"
+          },
+          {
+            "p": "Ein Set mit 909 Teilen, ab 12 Jahren. Es kostet 64,99 € bei bol, Preisempfehlung 99,99 €. Das sind 35,00 € weniger, etwa 35 Prozent."
+          },
+          {
+            "h2": "So liest du diese Preise"
+          },
+          {
+            "p": "Wir vergleichen mit der Preisempfehlung, die bol für das Set zeigt. Preise ändern sich oft, manchmal innerhalb eines Tages. Alle Beträge stammen aus unserer Preisprüfung vom 27. November 2026 bei bol.com/be. Prüf immer den aktuellen Preis im Shop, bevor du bestellst."
+          }
+        ]
+      },
       "en": {
         "slug": "lego-saint-nicholas-gifts-by-age-27-november",
         "title": "Saint Nicholas gifts by age: five LEGO sets from age 5 to 12 with price per brick",
@@ -3358,6 +4539,43 @@ export const ARTICLES: Article[] = [
           },
           {
             "p": "Le prix conseillé est celui que LEGO recommande, tel que la fiche produit l’affiche. Un magasin fixe lui-même son prix et le modifie souvent d’un jour à l’autre. Tous les montants viennent de notre contrôle des prix du 30 novembre 2026 chez bol.com/be. Vérifiez donc toujours le prix actuel dans la boutique avant de commander. Sur buildthatset, vous voyez pour chaque set les prix des boutiques côte à côte."
+          }
+        ]
+      },
+      de: {
+        "slug": "lego-sets-bei-bol-unter-der-preisempfehlung-30-november",
+        "title": "Vier LEGO-Sets bei bol mindestens 37 Prozent unter der Preisempfehlung",
+        "summary": "Am 30. November liegen vier LEGO-Sets bei bol.com/be mindestens 37 Prozent unter der Preisempfehlung, von der Löffelpflanze bis zum Piratenschiff.",
+        "body": [
+          {
+            "p": "Am 30. November 2026 liegen weitere LEGO-Sets bei bol.com/be deutlich unter der Preisempfehlung. Unten stehen vier Sets, die bol selbst verkauft und die mindestens 37 Prozent unter der Preisempfehlung liegen. Sets aus früheren Übersichten haben wir weggelassen, ebenso Sets, die bei der Prüfung nicht vorrätig waren. Bei allen vier ist der Versand inbegriffen, weil jedes Set mehr als 25 € kostet."
+          },
+          {
+            "h2": "Die vier Sets, vom größten zum kleinsten Unterschied"
+          },
+          {
+            "ul": [
+              "Löffelpflanze (11504): 32,99 € bei bol, Preisempfehlung 59,99 €. Das sind 27,00 € weniger, etwa 45 Prozent.",
+              "Disney Pixar WALL-E und EVE (43279): 42,99 € bei bol, Preisempfehlung 69,99 €. Das sind 27,00 € weniger, etwa 39 Prozent.",
+              "Haus des Bürgermeisters: Spukvilla (11383): 67,99 € bei bol, Preisempfehlung 109,99 €. Das sind 42,00 € weniger, etwa 38 Prozent.",
+              "Creator Klassisches Piratenschiff (31387): 62,99 € bei bol, Preisempfehlung 99,99 €. Das sind 37,00 € weniger, etwa 37 Prozent."
+            ]
+          },
+          {
+            "h2": "Was auffällt"
+          },
+          {
+            "ul": [
+              "Die Löffelpflanze und WALL-E und EVE zeigen beide einen Unterschied von 27,00 €.",
+              "Das Haus des Bürgermeisters hat mit 42,00 € den größten Unterschied in Euro. Das sind 38 Prozent, also etwas weniger als bei der Löffelpflanze.",
+              "Das Klassische Piratenschiff ist ein Set für Kinder ab 9 Jahren, die anderen drei sind für Bauer ab 18 Jahren."
+            ]
+          },
+          {
+            "h2": "So liest du diese Preise"
+          },
+          {
+            "p": "Die Preisempfehlung ist der Preis, den LEGO vorschlägt, so wie die Produktseite ihn zeigt. Ein Shop darf frei wählen, was er verlangt, und ändert Preise oft von einem Tag auf den anderen. Alle Beträge stammen aus unserer Preisprüfung vom 30. November 2026 bei bol.com/be. Prüf immer den aktuellen Preis im Shop, bevor du bestellst. Auf buildthatset siehst du bei jedem Set die Preise der Shops nebeneinander."
           }
         ]
       },
@@ -3511,6 +4729,62 @@ export const ARTICLES: Article[] = [
               },
               {
                 "label": "New Elementary : actualités LEGO des 4, 25 et 26 novembre et du 2 décembre 2026",
+                "url": "https://www.newelementary.com/2026/?m=0"
+              }
+            ]
+          }
+        ]
+      },
+      de: {
+        "slug": "neue-lego-sets-dezember-2026-mondneujahr-und-geschenke",
+        "title": "Neue LEGO-Sets im Dezember: Mondneujahr, Mini-Weihnachtssterne und Godzilla",
+        "summary": "Was LEGO im Dezember 2026 laut zwei Quellen neu bringt und welches Set schon in unserer Preisliste steht. Gelesen am 2. Dezember 2026.",
+        "body": [
+          {
+            "p": "Der Dezember ist ein ruhiger Monat für neue LEGO-Sets. Laut New Elementary sind am 1. Dezember keine regulären Sets erschienen. Am 2. Dezember haben wir zwei Quellen gelesen, Stonewars und New Elementary. Keines der Sets unten steht in unserer Preisliste, deshalb nennen wir keinen bol-Preis und keinen Lieferstatus. Möchtest du eines, prüf selbst, was bol oder LEGO verlangt."
+          },
+          {
+            "h2": "Mondneujahr: drei Sets im Dezember"
+          },
+          {
+            "p": "Stonewars nennt drei Sets zum Mondneujahr mit Dezember 2026 als Erscheinungsmonat. Einen genauen Tag gibt es nicht. Die Preise unten sind die europäischen Preisempfehlungen laut Stonewars."
+          },
+          {
+            "ul": [
+              "Glücksbringer Pixiu unter dem Glücksbaum (80122): 879 Teile, 69,99 €.",
+              "Reise zum Frühlingsfest (80123): 1.529 Teile, 99,99 €.",
+              "Löwe des Wohlstands (40976): 411 Teile, 29,99 €."
+            ]
+          },
+          {
+            "h2": "Mini-Weihnachtssterne (40903) gibt es zum Einkauf dazu"
+          },
+          {
+            "p": "Laut New Elementary sind die Mini-Weihnachtssterne (40903) am 2. Dezember als Geschenk zum Einkauf erschienen. Das Set hat 232 Teile. Wie viel du dafür ausgeben musst und ob das Angebot in Belgien gilt, steht nicht dabei. Baust du lieber einen großen Weihnachtsstern, findest du in unserer Liste den Icons Weihnachtsstern (10370) mit 608 Teilen. Bei bol kostet er laut den Preisen vom 2. Dezember 2026 49,99 €."
+          },
+          {
+            "h2": "Godzilla (21375) ist seit dem 27. November erhältlich"
+          },
+          {
+            "p": "In unserem Artikel vom 11. November war Godzilla noch angekündigt. New Elementary schreibt jetzt, dass LEGO Ideas Godzilla am 27. November erschienen ist, am Black Friday, mit 5.363 Teilen. Einen Europreis fanden wir nicht. Zu den ersten Käufen gab es ein Geschenkset, Godzilla Logo & Fußabdruck (40888). New Elementary berichtet auch, dass die Geschenke Retro-Jukebox (40914) und Winterliche Schneekugel (40918) rund um Black Friday zurückkamen."
+          },
+          {
+            "h2": "Was das für dich bedeutet"
+          },
+          {
+            "p": "Neue Sets verkauft anfangs oft nur LEGO selbst. Ob und wann bol sie anbietet, wissen wir nicht. Sobald eines dieser Sets in unserer Preisliste steht, siehst du den Preis von bol auf der Setseite, mit dem Datum der Prüfung. Prüf immer den aktuellen Preis im Shop, bevor du bestellst."
+          },
+          {
+            "h2": "Quellen"
+          },
+          {
+            "src": [
+              {
+                "label": "Stonewars: LEGO 2026 sets",
+                "url": "https://stonewars.com/news/lego-2026/"
+              },
+              {
+                "label": "New Elementary: LEGO news of 4, 25 and 26 November and 2 December 2026",
                 "url": "https://www.newelementary.com/2026/?m=0"
               }
             ]
@@ -3684,6 +4958,58 @@ export const ARTICLES: Article[] = [
           }
         ]
       },
+      de: {
+        "slug": "lego-star-wars-bei-bol-preis-pro-teil-4-dezember",
+        "title": "LEGO Star Wars bei bol: sechs Sets von 44,99 € bis 111,00 € mit Preis pro Teil",
+        "summary": "Sechs LEGO-Star-Wars-Sets bei bol.com/be von 44,99 € bis 111,00 €, mit Teilezahl, Alter und Preis pro Teil. Preise aus der Prüfung vom 4. Dezember 2026.",
+        "body": [
+          {
+            "p": "Mit Nikolaus und Weihnachten in Sicht stellen wir sechs LEGO-Star-Wars-Sets vor, vom niedrigeren zum höheren Preis, jeweils mit dem Alter, das LEGO angibt. bol.com/be verkauft alle sechs selbst. Der Preis pro Teil ist der Setpreis geteilt durch die Teilezahl, ohne Versand. Sets aus unseren früheren Artikeln lassen wir weg."
+          },
+          {
+            "h2": "The Clone Wars: V-19 Torrent Starfighter (75432): etwa 0,08 € pro Teil"
+          },
+          {
+            "p": "Ein Raumjäger mit 567 Teilen, ab 9 Jahren. Er kostet 44,99 € bei bol, Preisempfehlung 64,99 €. Das sind 20,00 € weniger, etwa 31 Prozent."
+          },
+          {
+            "h2": "Andor: U-Wing Starfighter der Rebellen (75399): etwa 0,08 € pro Teil"
+          },
+          {
+            "p": "Ein Raumjäger mit 594 Teilen, ab 8 Jahren. Er kostet 49,99 € bei bol, Preisempfehlung 69,99 €. Das sind 20,00 € weniger, etwa 29 Prozent."
+          },
+          {
+            "h2": "Angriffskreuzer der Venator-Klasse (75441): etwa 0,10 € pro Teil"
+          },
+          {
+            "p": "Ein Angriffskreuzer mit 643 Teilen, ab 18 Jahren. Er kostet 64,95 € bei bol, Preisempfehlung 79,99 €. Das sind 15,04 € weniger, etwa 19 Prozent."
+          },
+          {
+            "h2": "Die Razor Crest (75447): etwa 0,11 € pro Teil"
+          },
+          {
+            "p": "Ein Raumschiff mit 930 Teilen, ab 10 Jahren. Es kostet 97,99 € bei bol, Preisempfehlung 149,99 €. Das sind 52,00 € weniger, etwa 35 Prozent."
+          },
+          {
+            "h2": "AT-AT der imperialen Restflotte (75454): etwa 0,08 € pro Teil"
+          },
+          {
+            "p": "Ein AT-AT mit 1.453 Teilen, ab 10 Jahren. Er kostet 110,87 € bei bol, Preisempfehlung 159,99 €. Das sind 49,12 € weniger, etwa 31 Prozent."
+          },
+          {
+            "h2": "Boba Fett (75455): etwa 0,07 € pro Teil"
+          },
+          {
+            "p": "Eine Boba-Fett-Figur mit 1.544 Teilen, ab 18 Jahren. Sie kostet 111,00 € bei bol, Preisempfehlung 169,99 €. Das sind 58,99 € weniger, etwa 35 Prozent."
+          },
+          {
+            "h2": "So liest du diese Preise"
+          },
+          {
+            "p": "Wir vergleichen mit der Preisempfehlung, die bol für das Set zeigt. Preise ändern sich oft, manchmal innerhalb eines Tages. Alle Beträge stammen aus unserer Preisprüfung vom 4. Dezember 2026 bei bol.com/be. Über 25 € ist der Versand kostenlos. Prüf immer den aktuellen Preis im Shop, bevor du bestellst."
+          }
+        ]
+      },
       "en": {
         "slug": "lego-star-wars-at-bol-price-per-brick-4-december",
         "title": "LEGO Star Wars at bol: six sets from €44.99 to €111.00 with price per brick",
@@ -3814,6 +5140,43 @@ export const ARTICLES: Article[] = [
           },
           {
             "p": "Le prix conseillé est celui que LEGO recommande, tel que la fiche produit l’affiche. Un magasin fixe lui-même son prix et le modifie souvent d’un jour à l’autre. Tous les montants viennent de notre contrôle des prix du 7 décembre 2026 chez bol.com/be. Vérifiez donc toujours le prix actuel dans la boutique avant de commander. Sur buildthatset, vous voyez pour chaque set les prix des boutiques côte à côte."
+          }
+        ]
+      },
+      de: {
+        "slug": "lego-sets-bei-bol-unter-der-preisempfehlung-7-dezember",
+        "title": "Vier LEGO-Sets bei bol mindestens 36 Prozent unter der Preisempfehlung",
+        "summary": "Am 7. Dezember liegen vier LEGO-Sets bei bol.com/be mindestens 36 Prozent unter der Preisempfehlung, von der Spider-Man Heldenfigur bis zu den Seeottern.",
+        "body": [
+          {
+            "p": "Am 7. Dezember 2026 liegen weitere LEGO-Sets bei bol.com/be deutlich unter der Preisempfehlung. Unten stehen vier Sets, die bol selbst verkauft und die mindestens 36 Prozent unter der Preisempfehlung liegen. Sets aus früheren Übersichten haben wir weggelassen, ebenso Sets, die bei der Prüfung nicht vorrätig waren. Bei allen vier ist der Versand inbegriffen, weil jedes Set mehr als 25 € kostet."
+          },
+          {
+            "h2": "Die vier Sets, vom größten zum kleinsten Unterschied in Prozent"
+          },
+          {
+            "ul": [
+              "Spider-Man Heldenfigur (76346): 62,99 € bei bol, Preisempfehlung 99,99 €. Das sind 37,00 € weniger, etwa 37 Prozent.",
+              "Wyldfyres verwandelbarer Drachenmech (71868): 56,99 € bei bol, Preisempfehlung 89,99 €. Das sind 33,00 € weniger, etwa 37 Prozent.",
+              "Ultra-Drachenduell (71872): 127,00 € bei bol, Preisempfehlung 199,99 €. Das sind 72,99 € weniger, etwa 37 Prozent.",
+              "Schwimmende Seeotter (21366): 69,99 € bei bol, Preisempfehlung 109,99 €. Das sind 40,00 € weniger, etwa 36 Prozent."
+            ]
+          },
+          {
+            "h2": "Was auffällt"
+          },
+          {
+            "ul": [
+              "Das Ultra-Drachenduell hat mit 72,99 € den größten Unterschied in Euro. Das sind 37 Prozent, genauso viel wie bei der Spider-Man Heldenfigur.",
+              "Die Spider-Man Heldenfigur und Wyldfyres Drachenmech sind Sets für Kinder ab 12 und ab 9 Jahren.",
+              "Die Schwimmenden Seeotter, ab 18 Jahren, sind das einzige Set der Liste für erwachsene Bauer."
+            ]
+          },
+          {
+            "h2": "So liest du diese Preise"
+          },
+          {
+            "p": "Die Preisempfehlung ist der Preis, den LEGO vorschlägt, so wie die Produktseite ihn zeigt. Ein Shop darf frei wählen, was er verlangt, und ändert Preise oft von einem Tag auf den anderen. Alle Beträge stammen aus unserer Preisprüfung vom 7. Dezember 2026 bei bol.com/be. Prüf immer den aktuellen Preis im Shop, bevor du bestellst. Auf buildthatset siehst du bei jedem Set die Preise der Shops nebeneinander."
           }
         ]
       },
@@ -3991,6 +5354,68 @@ export const ARTICLES: Article[] = [
           }
         ]
       },
+      de: {
+        "slug": "neue-lego-disney-sets-januar-2027",
+        "title": "Neue LEGO-Disney-Sets im Januar 2027: Susi und Strolch, Sulley, Mike & Buh",
+        "summary": "Laut Stonewars starten am 1. Januar 2027 sechs Disney-Sets. Welche, was sie kosten und welche Stitch-Sets es schon bei bol gibt (Preise vom 9. Dezember).",
+        "body": [
+          {
+            "p": "Am 1. Januar 2027 kommt eine neue Welle von LEGO-Disney-Sets. Stonewars zeigt Bilder, die früh durchgesickert sind, und nennt sechs Sets mit diesem Datum, dazu sechs weitere für Januar ohne genauen Tag. Die Beträge unten sind die europäischen Preisempfehlungen laut Stonewars. LEGO hat sie selbst noch nicht bestätigt, Details können sich also noch ändern. Keines dieser Sets steht in unserer Preisliste, deshalb zeigen wir keinen bol-Preis und keine Verfügbarkeit."
+          },
+          {
+            "h2": "Sechs Sets am 1. Januar 2027"
+          },
+          {
+            "ul": [
+              "Sulley, Mike & Buh (43340): 1.052 Teile, 99,99 €.",
+              "Susi und Strolch (43324): 1.044 Teile, 79,99 €.",
+              "Elsas und Nokks Abenteuer (43315): 97 Teile, 19,99 €.",
+              "Auroras Mini-Schloss (43310): 132 Teile, 19,99 €.",
+              "Wirbelnde Olaf & Bruni (43309): 97 Teile, 9,99 €.",
+              "Wirbelnde Elsa & Schneemännchen (43308): 98 Teile, 9,99 €."
+            ]
+          },
+          {
+            "h2": "Später im Januar"
+          },
+          {
+            "p": "Für Januar 2027 nennt Stonewars außerdem Hula-Stitch & Experiment 626 (40993, 333 Teile, 24,99 €), Jasmins Mini-Palast (43311, 116 Teile, 19,99 €), Arielles magischer Unterwasserpalast (43313, 117 Teile, 29,99 €) und Magischer Schlossspaß mit Katzen und Hunden (43314, 283 Teile, 39,99 €). Prinzessin Belle im verzauberten Schloss (11088, 40 Teile) kostet 29,99 € und Annas Besuch am Sandwichstand (30745, 38 Teile) 3,99 €. Für März nennt dieselbe Quelle I-Aah (43325, 1.661 Teile, 149,99 €) und Judy & Nick aus Zoomania (43332, 560 Teile, 59,99 €)."
+          },
+          {
+            "h2": "Star Wars im Januar: noch Gerüchte"
+          },
+          {
+            "p": "Brick Fanatics berichtet unter Berufung auf BrickTap von acht Star-Wars-Sets für Januar 2027, darunter ein X-Wing Microfighter und Duell auf Mustafar. LEGO hat nichts angekündigt und die Teilezahlen fehlen noch. Verlass dich also noch nicht darauf."
+          },
+          {
+            "h2": "Stitch gibt es schon bei bol"
+          },
+          {
+            "p": "Willst du nicht bis Januar warten, stehen in unserer Liste schon zwei Stitch-Sets, die bol selbst verkauft. Stitch und Scrump (43296, 713 Teile, ab 9 Jahren) kostet 50,00 € bei einer Preisempfehlung von 69,99 €. Stitch (43249, 730 Teile, ab 9 Jahren) kostet 39,99 € bei einer Preisempfehlung von 64,99 €. Beide kosten mehr als 25 €, der Versand ist also kostenlos. Das sind die Preise aus der Prüfung vom 9. Dezember 2026."
+          },
+          {
+            "h2": "Was das für dich bedeutet"
+          },
+          {
+            "p": "Neue Sets verkauft anfangs oft nur LEGO. Ob und wann bol sie anbietet, wissen wir nicht. Sobald ein Set in unserer Preisliste steht, siehst du den bol-Preis auf der Setseite, mit dem Datum der Prüfung. Prüf immer den aktuellen Preis im Shop, bevor du bestellst."
+          },
+          {
+            "h2": "Quellen"
+          },
+          {
+            "src": [
+              {
+                "label": "Stonewars: LEGO Disney January 2027 new releases",
+                "url": "https://stonewars.com/news/lego-disney-january-2027-new-sets/"
+              },
+              {
+                "label": "Brick Fanatics: full LEGO Star Wars January 2027 wave rumours",
+                "url": "https://www.brickfanatics.com/full-lego-star-wars-january-2027-wave-rumours"
+              }
+            ]
+          }
+        ]
+      },
       "en": {
         "slug": "new-lego-disney-sets-january-2027",
         "title": "New LEGO Disney sets for January 2027: Lady and the Tramp, Sulley, Mike & Boo",
@@ -4152,6 +5577,52 @@ export const ARTICLES: Article[] = [
           }
         ]
       },
+      de: {
+        "slug": "lego-harry-potter-bei-bol-preis-pro-teil-11-dezember",
+        "title": "LEGO Harry Potter bei bol: fünf Sets von 17,99 € bis 116,00 € mit Preis pro Teil",
+        "summary": "Fünf LEGO-Harry-Potter-Sets bei bol.com/be von 17,99 € bis 116,00 €, mit Teilezahl, Alter und Preis pro Teil. Preise aus der Prüfung vom 11. Dezember 2026.",
+        "body": [
+          {
+            "p": "Harry Potter gehört zu den Lieblingsthemen unter dem Weihnachtsbaum. Deshalb hier fünf LEGO-Harry-Potter-Sets, vom niedrigsten zum höchsten Preis, jeweils mit dem Alter, das LEGO angibt. bol.com/be verkauft alle fünf selbst. Der Preis pro Teil ist der Setpreis geteilt durch die Teilezahl, ohne Versand."
+          },
+          {
+            "h2": "Schloss Hogwarts: Zauberkunstunterricht (76442): etwa 0,09 € pro Teil"
+          },
+          {
+            "p": "Ein Set mit 204 Teilen, ab 8 Jahren. Es kostet 17,99 € bei bol, Preisempfehlung 19,99 €. Das sind 2,00 € weniger, etwa 10 Prozent."
+          },
+          {
+            "h2": "Abenteuer mit dem Fahrenden Ritter (76446): etwa 0,08 € pro Teil"
+          },
+          {
+            "p": "Ein Set mit 499 Teilen, ab 8 Jahren. Es kostet 40,99 € bei bol, Preisempfehlung 49,99 €. Das sind 9,00 € weniger, etwa 18 Prozent."
+          },
+          {
+            "h2": "Zaubertrankkessel: Geheimes Klassenzimmer (76464): etwa 0,08 € pro Teil"
+          },
+          {
+            "p": "Ein Set mit 652 Teilen, ab 10 Jahren. Es kostet 48,99 € bei bol, Preisempfehlung 59,99 €. Das sind 11,00 € weniger, etwa 18 Prozent."
+          },
+          {
+            "h2": "Schloss Hogwarts: Krankenflügel (76463): etwa 0,08 € pro Teil"
+          },
+          {
+            "p": "Ein Set mit 907 Teilen, ab 9 Jahren. Es kostet 68,99 € bei bol, Preisempfehlung 99,99 €. Das sind 31,00 € weniger, etwa 31 Prozent."
+          },
+          {
+            "h2": "Der Stein der Weisen Sammleredition (76466): etwa 0,07 € pro Teil"
+          },
+          {
+            "p": "Ein Set mit 1.571 Teilen, ab 18 Jahren. Es kostet 116,00 € bei bol, Preisempfehlung 159,99 €. Das sind 43,99 € weniger, etwa 27 Prozent."
+          },
+          {
+            "h2": "So liest du diese Preise"
+          },
+          {
+            "p": "Nur das erste Set kostet weniger als 25 €. Dafür rechnet bol 2,99 € Versand. Ab 25 € ist der Versand kostenlos. Wir vergleichen mit der Preisempfehlung, die bol auf der Setseite zeigt. Preise ändern sich oft, manchmal innerhalb eines Tages. Alle Beträge stammen aus unserer Preisprüfung vom 11. Dezember 2026 bei bol.com/be. Prüf immer den aktuellen Preis im Shop, bevor du bestellst."
+          }
+        ]
+      },
       "en": {
         "slug": "lego-harry-potter-at-bol-price-per-piece-11-december",
         "title": "LEGO Harry Potter at bol: five sets from €17.99 to €116.00 with price per piece",
@@ -4278,6 +5749,44 @@ export const ARTICLES: Article[] = [
           },
           {
             "p": "Le prix conseillé est celui que LEGO recommande, tel que la fiche produit l’affiche. Un magasin fixe lui-même son prix et le modifie souvent d’un jour à l’autre. Tous les montants viennent de notre contrôle des prix du 14 décembre 2026 chez bol.com/be. Vérifiez donc toujours le prix actuel dans la boutique avant de commander. Sur buildthatset, vous voyez pour chaque set les prix des boutiques côte à côte."
+          }
+        ]
+      },
+      de: {
+        "slug": "lego-sets-bei-bol-unter-der-preisempfehlung-14-dezember",
+        "title": "Fünf LEGO-Sets bei bol mindestens 36 Prozent unter der Preisempfehlung",
+        "summary": "Am 14. Dezember liegen fünf LEGO-Sets bei bol.com/be mindestens 36 Prozent unter der Preisempfehlung, von der Nokturngasse bis zur Dampflok.",
+        "body": [
+          {
+            "p": "Am 14. Dezember 2026 liegen weitere LEGO-Sets bei bol.com/be deutlich unter der Preisempfehlung. Unten stehen fünf Sets, die bol selbst verkauft und die mindestens 36 Prozent unter der Preisempfehlung liegen. Sets aus früheren Übersichten haben wir weggelassen. Bei allen fünf ist der Versand inbegriffen, weil jedes Set mehr als 25 € kostet."
+          },
+          {
+            "h2": "Die fünf Sets, vom größten zum kleinsten Unterschied in Prozent"
+          },
+          {
+            "ul": [
+              "Nokturngasse™ Zauberläden (76471): 56,99 € bei bol, Preisempfehlung 99,99 €. Das sind 43,00 € weniger, etwa 43 Prozent.",
+              "Peanuts: Snoopys Hundehütte (21368): 49,99 € bei bol, Preisempfehlung 79,99 €. Das sind 30,00 € weniger, etwa 38 Prozent.",
+              "Freundschafts-Baumhaus (42652): 44,99 € bei bol, Preisempfehlung 69,99 €. Das sind 25,00 € weniger, etwa 36 Prozent.",
+              "Nostalgische Dampflok (60511): 57,99 € bei bol, Preisempfehlung 89,99 €. Das sind 32,00 € weniger, etwa 36 Prozent.",
+              "Waldpilze (11505): 50,99 € bei bol, Preisempfehlung 79,99 €. Das sind 29,00 € weniger, etwa 36 Prozent."
+            ]
+          },
+          {
+            "h2": "Was auffällt"
+          },
+          {
+            "ul": [
+              "Die Nokturngasse Zauberläden (76471) haben den größten Unterschied in Euro (43,00 €) und in Prozent.",
+              "Peanuts: Snoopys Hundehütte und die Waldpilze sind Sets für erwachsene Bauer ab 18 Jahren.",
+              "Das Freundschafts-Baumhaus und die Nostalgische Dampflok sind Sets für Kinder ab 8 und ab 7 Jahren."
+            ]
+          },
+          {
+            "h2": "So liest du diese Preise"
+          },
+          {
+            "p": "Die Preisempfehlung ist der Preis, den LEGO vorschlägt, so wie die Produktseite ihn zeigt. Ein Shop darf frei wählen, was er verlangt, und ändert Preise oft von einem Tag auf den anderen. Alle Beträge stammen aus unserer Preisprüfung vom 14. Dezember 2026 bei bol.com/be. Prüf immer den aktuellen Preis im Shop, bevor du bestellst. Auf buildthatset siehst du bei jedem Set die Preise der Shops nebeneinander."
           }
         ]
       },
@@ -4468,6 +5977,74 @@ export const ARTICLES: Article[] = [
           }
         ]
       },
+      de: {
+        "slug": "neue-lego-botanicals-januar-2027",
+        "title": "Neue LEGO Botanicals im Januar 2027: Pfingstrosenstrauß, Kirschblütenzweige und Lovely Plants",
+        "summary": "Neue Blumensets für Januar 2027 laut Stonewars, und drei Botanicals, die es schon mit Preis bei bol gibt (Preise vom 16. Dezember).",
+        "body": [
+          {
+            "p": "Im Januar 2027 bringt LEGO eine neue Reihe von Blumen- und Pflanzensets. Stonewars zeigt sie mit europäischen Preisempfehlungen und nennt für einige den 1. Januar 2027. Brick Fanatics beschrieb dieselbe Reihe früher als Gerüchte eines Leakers auf Instagram. Daten und Teilezahlen können sich also noch ändern. Drei der Sets stehen schon in unserer Preisliste, die anderen nicht. Für diese nennen wir keinen bol-Preis und keine Verfügbarkeit."
+          },
+          {
+            "h2": "Am 1. Januar 2027"
+          },
+          {
+            "ul": [
+              "Lovely Plants (11518): 274 Teile, ab 9 Jahren, 19,99 €.",
+              "Kreative Blumen (11229): 117 Teile, ab 4 Jahren, 14,99 €.",
+              "Kreativer Blumengarten mit Tieren (11046, LEGO Classic): 333 Teile, 24,99 €.",
+              "Herzen der Liebe (40977, Valentinsdeko): 158 Teile, 12,99 €."
+            ]
+          },
+          {
+            "h2": "Später im Januar und im Frühling"
+          },
+          {
+            "p": "Für Januar nennt Stonewars außerdem sechs kleine Blumen zu je 4,99 €: Hahnenfuß (11532), Malve (11533), Glockenblume (11534), Wicke (11535), Kapuzinerkresse (11536) und Wegwarte (11537), mit 56 bis 78 Teilen. Die Wilde Orchidee (11519, 606 Teile, 59,99 €) steht bei Stonewars im Januar, Brick Fanatics nennt März. Der Pastell-Blumenstrauß (11522) folgt im Februar. Im März kommen laut Stonewars der Glyzinien-Bonsai (11521, 774 Teile, 59,99 €) und das Moderne Ikebana-Blumenarrangement (11529, 644 Teile, 49,99 €). Für diese beiden fehlen noch ein Shoplink und ein echtes Bild."
+          },
+          {
+            "h2": "Drei Botanicals gibt es schon bei bol"
+          },
+          {
+            "p": "Drei Sets dieser Reihe stehen schon in unserer Liste. bol verkauft sie selbst, sie sind für Erwachsene gedacht (ab 18 Jahren). Stonewars nennt für alle drei den Betrag unten als Preisempfehlung."
+          },
+          {
+            "ul": [
+              "Pfingstrosenstrauß (11515): 633 Teile, 52,99 € bei bol. Preisempfehlung laut Stonewars: 59,99 €. Kostenloser Versand.",
+              "Pastell-Blumenstrauß (11522): 650 Teile, 52,99 € bei bol, bei einer Preisempfehlung von 59,99 €. Kostenloser Versand.",
+              "Kirschblütenzweige (11516): 405 Teile, 24,99 € bei bol, Preisempfehlung laut Stonewars 29,99 €. Mit 2,99 € Versand kommst du auf 27,98 €, denn bol liefert erst ab 25 € kostenlos."
+            ]
+          },
+          {
+            "p": "Das sind die Preise aus der Prüfung vom 16. Dezember 2026. Ob ein Set sofort lieferbar oder eine Vorbestellung ist, siehst du bei bol selbst."
+          },
+          {
+            "h2": "Was das für dich bedeutet"
+          },
+          {
+            "p": "Möchtest du ein Blumenset für den Valentinstag oder den Frühling, siehst du jetzt schon, was bol verlangt. Die anderen Sets dieser Reihe stehen noch nicht in unserer Liste. Sobald sie dort sind, siehst du den bol-Preis auf der Setseite, mit dem Datum der Prüfung. Prüf immer den aktuellen Preis im Shop, bevor du bestellst."
+          },
+          {
+            "h2": "Quellen"
+          },
+          {
+            "src": [
+              {
+                "label": "Stonewars: LEGO Botanicals 11518 Lovely Plants, 11229 Creative Flowers and more, January 2027",
+                "url": "https://stonewars.com/news/lego-11518-lovely-plants-11229-creative-flowers-botanicals-jan-27/"
+              },
+              {
+                "label": "Stonewars: LEGO 11046 Creative Flower Garden with Animals and 40977 Hearts of Love",
+                "url": "https://stonewars.com/news/lego-11046-flower-garden-40977-hearts-love/"
+              },
+              {
+                "label": "Brick Fanatics: LEGO Botanicals 2027 rumours, 13 new sets reported",
+                "url": "https://www.brickfanatics.com/lego-botanicals-2027-rumours-13-new-sets-reported"
+              }
+            ]
+          }
+        ]
+      },
       "en": {
         "slug": "new-lego-botanicals-january-2027",
         "title": "New LEGO Botanicals for January 2027: Peony Bouquet, Cherry Blossom Branches and Lovely Plants",
@@ -4635,6 +6212,52 @@ export const ARTICLES: Article[] = [
           }
         ]
       },
+      de: {
+        "slug": "lego-speed-champions-bei-bol-preis-pro-teil-18-dezember",
+        "title": "LEGO Speed Champions bei bol: fünf Sets von 20,00 € bis 38,99 € mit Preis pro Teil",
+        "summary": "Fünf LEGO-Speed-Champions-Sets bei bol.com/be von 20,00 € bis 38,99 €, mit Teilezahl, Alter und Preis pro Teil. Preise aus der Prüfung vom 18. Dezember 2026.",
+        "body": [
+          {
+            "p": "Ein Auto zum Selberbauen passt in fast jeden Strumpf und unter jeden Baum. Deshalb hier fünf LEGO-Speed-Champions-Sets nebeneinander, vom niedrigsten zum höchsten Preis, jeweils mit dem Alter, das LEGO angibt. bol.com/be verkauft alle fünf selbst und sie sind vorrätig. Der Preis pro Teil ist der Setpreis geteilt durch die Teilezahl, ohne Versand."
+          },
+          {
+            "h2": "BMW M3 (77263): etwa 0,06 € pro Teil"
+          },
+          {
+            "p": "Ein Set mit 358 Teilen, ab 9 Jahren. Es kostet 20,00 € bei bol, Preisempfehlung 27,99 €. Das sind 7,99 € weniger, etwa 29 Prozent."
+          },
+          {
+            "h2": "Porsche 911 GT3 RS (77239): etwa 0,06 € pro Teil"
+          },
+          {
+            "p": "Ein Set mit 348 Teilen, ab 9 Jahren. Es kostet 20,24 € bei bol, Preisempfehlung 26,99 €. Das sind 6,75 € weniger, etwa 25 Prozent."
+          },
+          {
+            "h2": "Ken Blocks Ford Mustang Hoonicorn von 1965 (77262): etwa 0,06 € pro Teil"
+          },
+          {
+            "p": "Ein Set mit 345 Teilen, ab 9 Jahren. Es kostet 20,99 € bei bol, Preisempfehlung 27,99 €. Das sind 7,00 € weniger, etwa 25 Prozent."
+          },
+          {
+            "h2": "Lamborghini Revuelto und Huracán STO (77238): etwa 0,06 € pro Teil"
+          },
+          {
+            "p": "Ein Set mit 607 Teilen, ab 10 Jahren. Es kostet 36,95 € bei bol, Preisempfehlung 49,99 €. Das sind 13,04 € weniger, etwa 26 Prozent."
+          },
+          {
+            "h2": "Jaguar Project 7 und Land Rover Defender (77264): etwa 0,05 € pro Teil"
+          },
+          {
+            "p": "Ein Set mit 740 Teilen, ab 10 Jahren. Es kostet 38,99 € bei bol, Preisempfehlung 54,99 €. Das sind 16,00 € weniger, etwa 29 Prozent."
+          },
+          {
+            "h2": "So liest du diese Preise"
+          },
+          {
+            "p": "Die ersten drei Sets kosten weniger als 25 €. Dafür rechnet bol 2,99 € Versand. Ab 25 € ist der Versand kostenlos. Wir vergleichen mit der Preisempfehlung, die bol für das Set zeigt. Preise ändern sich oft, manchmal innerhalb eines Tages. Alle Beträge stammen aus unserer Preisprüfung vom 18. Dezember 2026 bei bol.com/be. Prüf immer den aktuellen Preis im Shop, bevor du bestellst."
+          }
+        ]
+      },
       "en": {
         "slug": "lego-speed-champions-at-bol-price-per-piece-18-december",
         "title": "LEGO Speed Champions at bol: five sets from €20.00 to €38.99 with price per piece",
@@ -4761,6 +6384,44 @@ export const ARTICLES: Article[] = [
           },
           {
             "p": "Le prix conseillé est celui que bol affiche sur la fiche du set. Un magasin fixe lui-même son prix et le modifie souvent d’un jour à l’autre. Tous les montants viennent de notre contrôle des prix du 21 décembre 2026 chez bol.com/be. Vérifiez donc toujours le prix actuel dans la boutique avant de commander. Sur buildthatset, vous voyez pour chaque set les prix des boutiques côte à côte."
+          }
+        ]
+      },
+      de: {
+        "slug": "lego-sets-bei-bol-unter-der-preisempfehlung-21-dezember",
+        "title": "Fünf LEGO-Sets bei bol mindestens 43 Prozent unter der Preisempfehlung",
+        "summary": "Am 21. Dezember liegen fünf LEGO-Sets bei bol.com/be mindestens 43 Prozent unter der Preisempfehlung, darunter das Empire State Building.",
+        "body": [
+          {
+            "p": "Am 21. Dezember 2026 liegen weitere LEGO-Sets bei bol.com/be deutlich unter der Preisempfehlung. Unten stehen fünf Sets, die bol selbst verkauft und die mindestens 43 Prozent unter der Preisempfehlung liegen. Sets aus früheren Übersichten haben wir weggelassen. Bei allen fünf ist der Versand inbegriffen, weil jedes Set mehr als 25 € kostet."
+          },
+          {
+            "h2": "Die fünf Sets, vom größten zum kleinsten Unterschied in Prozent"
+          },
+          {
+            "ul": [
+              "McLaren Mastercard F1® Team Helm von Lando Norris (43023): 43,99 € bei bol, Preisempfehlung 89,99 €. Das sind 46,00 € weniger, etwa 51 Prozent.",
+              "Empire State Building (21046): 183,50 € bei bol, Preisempfehlung 357,54 €. Das sind 174,04 € weniger, etwa 49 Prozent.",
+              "Stitch (43249): 34,99 € bei bol, Preisempfehlung 64,99 €. Das sind 30,00 € weniger, etwa 46 Prozent.",
+              "Blumenwand (11503): 49,99 € bei bol, Preisempfehlung 89,99 €. Das sind 40,00 € weniger, etwa 44 Prozent.",
+              "X-1 Ninja Charger zum 15. Jubiläum (71867): 44,99 € bei bol, Preisempfehlung 79,99 €. Das sind 35,00 € weniger, etwa 44 Prozent."
+            ]
+          },
+          {
+            "h2": "Was auffällt"
+          },
+          {
+            "ul": [
+              "Das Empire State Building (21046) hat den größten Unterschied in Euro (174,04 €). Die Preisempfehlung ist hier die von der bol-Seite.",
+              "Die Blumenwand (11503) ist ein Set für erwachsene Bauer ab 18 Jahren.",
+              "Der Helm von Lando Norris (43023) und der X-1 Ninja Charger (71867) sind Sets ab 14 Jahren, Stitch (43249) ist ein Set ab 9 Jahren."
+            ]
+          },
+          {
+            "h2": "So liest du diese Preise"
+          },
+          {
+            "p": "Die Preisempfehlung ist der Preis, den bol auf der Setseite zeigt. Ein Shop darf frei wählen, was er verlangt, und ändert Preise oft von einem Tag auf den anderen. Alle Beträge stammen aus unserer Preisprüfung vom 21. Dezember 2026 bei bol.com/be. Prüf immer den aktuellen Preis im Shop, bevor du bestellst. Auf buildthatset siehst du bei jedem Set die Preise der Shops nebeneinander."
           }
         ]
       },

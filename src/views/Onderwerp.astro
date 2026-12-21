@@ -15,14 +15,15 @@ interface Props { locale: Locale; slug: TopicKey }
 const { locale, slug } = Astro.props;
 const { href } = getI18n(locale, `/onderwerp/${slug}`);
 
-const ALL: Record<Locale, string> = { nl: 'Alle', fr: 'Tous', en: 'All' };
-const otherWord: Record<Locale, string> = { nl: 'Andere onderwerpen', fr: 'Autres sujets', en: 'Other topics' };
+const ALL: Record<Locale, string> = { nl: 'Alle', fr: 'Tous', de: 'Alle', en: 'All' };
+const otherWord: Record<Locale, string> = { nl: 'Andere onderwerpen', fr: 'Autres sujets', de: 'Weitere Themen', en: 'Other topics' };
 const title = (n: string, l: Locale) =>
-  ({ nl: `LEGO ${n}: prijzen vergelijken bij de Belgische webshops`, fr: `LEGO ${n} : comparer les prix dans les boutiques en ligne belges`, en: `LEGO ${n}: compare prices at Belgian web shops` })[l];
+  ({ nl: `LEGO ${n}: prijzen vergelijken bij de Belgische webshops`, fr: `LEGO ${n} : comparer les prix dans les boutiques en ligne belges`, de: `LEGO ${n}: Preise in belgischen Webshops vergleichen`, en: `LEGO ${n}: compare prices at Belgian web shops` })[l];
 const desc = (n: string, c: number, from: string, l: Locale) =>
   ({
     nl: `${c} LEGO-sets rond ${n.toLowerCase()} met de prijzen van de Belgische webshops naast elkaar, vanaf ${from}. Zie meteen waar elke set het goedkoopst is.`,
     fr: `${c} sets LEGO autour du thème « ${n.toLowerCase()} » avec les prix des boutiques en ligne belges côte à côte, dès ${from}. Voyez tout de suite où chaque set est le moins cher.`,
+    de: `${c} LEGO-Sets zum Thema ${n} mit den Preisen der belgischen Webshops nebeneinander, ab ${from}. Sieh sofort, wo jedes Set am günstigsten ist.`,
     en: `${c} LEGO sets about ${n.toLowerCase()} with the prices of the Belgian web shops side by side, from ${from}. See at once where each set is cheapest.`,
   })[l];
 

@@ -1,4 +1,4 @@
-// Maakt src/lib/set-slugs.json uit data/names.json: per setnummer een slug per taal (nl, fr, en).
+// Maakt src/lib/set-slugs.json uit data/names.json: per setnummer een slug per taal, in de volgorde nl, fr, en, de (zie SLUG_ORDER in src/lib/i18n.ts).
 // Draai `node scripts/maak-slugs.mjs` na elke update van data/names.json.
 import { readFileSync, writeFileSync } from 'node:fs';
 
@@ -21,7 +21,7 @@ export function slugify(s) {
 
 const slugs = {};
 for (const [id, n] of Object.entries(names)) {
-  slugs[id] = [slugify(n.nl), slugify(n.fr), slugify(n.en)];
+  slugs[id] = [slugify(n.nl), slugify(n.fr), slugify(n.en), n.de ? slugify(n.de) : ''];
 }
 writeFileSync(new URL('../src/lib/set-slugs.json', import.meta.url), JSON.stringify(slugs));
 console.log(`${Object.keys(slugs).length} sets`);

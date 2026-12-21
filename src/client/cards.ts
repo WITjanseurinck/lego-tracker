@@ -1,7 +1,7 @@
 import { getDict } from '@/lib/dict';
 import { getDict2, themeName } from '@/lib/dict2';
 import { formatEur } from '@/lib/format';
-import { localizePath, type Locale } from '@/lib/i18n';
+import { isLocale, localizePath, type Locale } from '@/lib/i18n';
 import { photoTint } from '@/lib/themes';
 
 /** Een set zoals de pagina's die in de browser nodig hebben (zonder lange beschrijvingen). */
@@ -10,6 +10,7 @@ export interface ClientDeal {
   set: string;
   name: string;
   fr?: string;
+  de?: string;
   en?: string;
   image: string | null;
   offers: ClientOffer[];
@@ -20,7 +21,7 @@ export interface ClientDeal {
 }
 
 /** Naam van de set in de taal van de pagina. */
-export const dealName = (d: ClientDeal, locale: Locale): string => (locale === 'fr' ? d.fr : locale === 'en' ? d.en : undefined) ?? d.name;
+export const dealName = (d: ClientDeal, locale: Locale): string => (locale === 'nl' ? undefined : d[locale]) ?? d.name;
 
 export const esc = (s: string) => s.replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c] as string));
 
@@ -60,5 +61,5 @@ export const numParam = (v: string | null | undefined) => {
 
 export const pageLocale = (): Locale => {
   const l = document.documentElement.lang;
-  return l === 'fr' || l === 'en' ? l : 'nl';
+  return isLocale(l) ? l : 'nl';
 };

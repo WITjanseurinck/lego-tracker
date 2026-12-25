@@ -12480,10 +12480,740 @@
   }
  },
  "9300000035079010": {
-  "status": "geen-match",
-  "tries": 2,
-  "fetchedAt": "2026-12-24T05:43:20.458Z",
-  "title": "Lego Super Mario 71389 Lakitu's Wolkenwereld Uitbreidingsset"
+  "status": "ok",
+  "fetchedAt": "2026-12-25T05:43:19.910Z",
+  "ean": "5702016912616",
+  "nl": {
+   "ean": "5702016912616",
+   "bolProductId": "9300000035079010",
+   "url": "https://www.bol.com/be/nl/p/lego-super-mario-71389-lakitu-s-wolkenwereld-uitbreidingsset/9300000035079010/",
+   "gpc": [
+    {
+     "level": "SEGMENT",
+     "name": "Toys/Games"
+    },
+    {
+     "level": "CHUNK",
+     "name": "Constructiespeelgoed"
+    }
+   ],
+   "title": "Lego Super Mario 71389 Lakitu's Wolkenwereld Uitbreidingsset",
+   "description": "<p> Breid je LEGO® Super Mario™ wereld uit met een leuke uitdaging met deze Uitbreidingsset: Lakitu's wolkenwereld (71389). Het bevat een wolkenplatform dat ronddraait door LEGO® Mario™ en/of LEGO® Luigi™ (figuren niet inbegrepen) naar voren en achteren te schuiven op de schuifregelaars in de vorm van wolken om Lakitu van zijn wolk te gooien. Inclusief Lakitu, Bullet Bill en Fuzzy figuren, plus een tijdblok voor extra tijd in het level. (Let op: je hebt de startset 71360 of 71387 nodig.) </p>\r\n<p> <strong>Werk samen – of juist niet</strong><br />Kinderen kunnen alleen spelen, samenwerken met of het opnemen tegen een vriend of vriendin die ook een LEGO Mario of LEGO Luigi figuur heeft. Bekijk de gratis LEGO Super Mario app voor de bouwinstructies, creatieve inspiratie en meer. </p>\r\n<p> <strong>Eindeloze mogelijkheden</strong><br />LEGO Super Mario speelgoedsets brengen populaire Super Mario personages tot leven in de echte wereld en zijn ideale cadeaus. Met de startsets, uitbreidingssets en power-uppakketten kunnen fans hun eigen, unieke levels bouwen. </p>\r\n<h3>Producteigenschappen:</h3>\r\n<ul>\r\n<li>Met deze Uitbreidingsset: Lakitu's wolkenwereld (71389) kunnen kinderen digitale munten verdienen en wolken laten ronddraaien. Zo voegen ze nieuwe uitdagingen toe aan hun zelfgebouwde LEGO® Super Mario™ wereld.</li>\r\n<li>Inclusief LEGO® speelgoedfiguren van 3 beroemde Super Mario™ vijanden – Lakitu, een Bullet Bill en een Fuzzy, plus een tijdblok waarmee spelers extra tijd kunnen verdienen om het level te voltooien.</li>\r\n<li>De set bevat een wolkenplatform dat spelers kunnen ronddraaien door LEGO® Mario™ en/of LEGO® Luigi™ (figuren niet inbegrepen) naar voren en achteren te bewegen op de schuifregelaars in de vorm van wolken.</li>\r\n<li>Deze 484-delige speelgoedset is een superleuk cadeau voor een verjaardag of de feestdagen voor kinderen vanaf 7 jaar die al een LEGO® Super Mario™ startset (71360 of 71387) hebben. Die is vereist om met deze set te kunnen spelen.</li>\r\n<li>Leuk om alleen mee te spelen, maar je kunt ook via bluetooth verbinding maken met de LEGO® Mario™ of LEGO® Luigi™ figuur van een vriend of vriendin (extra figuren zijn niet inbegrepen), zodat je bonusmunten kunt verdienen door samen te werken.</li>\r\n<li>Deze module is ca. 15 cm hoog, 35 cm breed en 27 cm diep in de basisopstelling en kan op verschillende manieren worden omgebouwd en gecombineerd met andere LEGO® Super Mario™ sets.</li>\r\n<li>In de gratis LEGO® Super Mario™ app vind je de bouwinstructies, een veilige omgeving waar kinderen hun ideeën kunnen delen en nog veel meer. Ga naar LEGO.com/devicecheck voor een lijst met compatibele Android- en iOS-apparaten.</li>\r\n<li>LEGO® Super Mario™ speelgoed om te verzamelen laat een geliefd personage tot leven komen in de echte wereld. Het biedt fans onbegrensde leuke en creatieve mogelijkheden om hun eigen, unieke levels te bedenken, aan te passen en uit te breiden.</li>\r\n<li>LEGO® onderdelen voldoen al sinds 1958 aan strikte industrienormen, waardoor ze elke keer weer consistent en compatibel zijn en goed op elkaar passen.</li>\r\n<li>LEGO® bouwstenen worden tot het uiterste getest om ervoor te zorgen dat ze voldoen aan hoge wereldwijde veiligheidsnormen.</li>\r\n</ul>",
+   "image": {
+    "width": 550,
+    "height": 323,
+    "url": "https://media.s-bol.com/9VY5Grv8KgMz/WPGN194/550x323.jpg",
+    "mimeType": "image/jpeg"
+   },
+   "rating": 4.8,
+   "offer": {
+    "price": 54.99,
+    "deliveryDescription": "6 dagen"
+   },
+   "specificationGroups": [
+    {
+     "title": "Informatie over de fabrikant",
+     "specifications": [
+      {
+       "key": "Manufacturer Name",
+       "name": "Fabrikant Naam",
+       "values": [
+        "LEGO System A/S,Aastvej 1,7190 Billund, Denmark"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Overige kenmerken",
+     "specifications": [
+      {
+       "key": "Recommended Maximal Age",
+       "name": "Aanbevolen maximum leeftijd",
+       "values": [
+        "99 jaar"
+       ]
+      },
+      {
+       "key": "Recommended Minimal Age",
+       "name": "Aanbevolen minimum leeftijd",
+       "values": [
+        "7 jaar"
+       ]
+      },
+      {
+       "key": "Number of Batteries Required",
+       "name": "Aantal benodigde accu's/batterijen",
+       "values": [
+        "0"
+       ]
+      },
+      {
+       "key": "Number of Included Batteries",
+       "name": "Aantal meegeleverde accu's/batterijen",
+       "values": [
+        "0"
+       ]
+      },
+      {
+       "key": "Number of Mini Figures",
+       "name": "Aantal minifiguren",
+       "values": [
+        "Geen"
+       ]
+      },
+      {
+       "key": "Number of Parts",
+       "name": "Aantal onderdelen",
+       "values": [
+        "484"
+       ]
+      },
+      {
+       "key": "Battery Code",
+       "name": "Accu/batterij code",
+       "values": [
+        "Geen batterij"
+       ]
+      },
+      {
+       "key": "App Required for Full Functionality",
+       "name": "App vereist voor volledige functionaliteit",
+       "values": [
+        "Nee"
+       ]
+      },
+      {
+       "key": "App Works on Operating System",
+       "name": "App werkt op besturingssyteem",
+       "values": [
+        "Niet van toepassing"
+       ]
+      },
+      {
+       "key": "Paid Services Required",
+       "name": "Betaalde diensten vereist",
+       "values": [
+        "Niet van toepassing"
+       ]
+      },
+      {
+       "key": "Bluetooth Required",
+       "name": "Bluetooth vereist",
+       "values": [
+        "Niet van toepassing"
+       ]
+      },
+      {
+       "key": "CE Marking",
+       "name": "CE markering",
+       "values": [
+        "Zichtbaar"
+       ]
+      },
+      {
+       "key": "Sharing User Data Required",
+       "name": "Delen van gebruikersgegevens vereist",
+       "values": [
+        "Niet van toepassing"
+       ]
+      },
+      {
+       "key": "Target Audience",
+       "name": "Doelgroep",
+       "values": [
+        "Kinderen en volwassenen"
+       ]
+      },
+      {
+       "key": "Fan Merchandise",
+       "name": "Fan Merchandise",
+       "values": [
+        "Nee"
+       ]
+      },
+      {
+       "key": "Gender",
+       "name": "Geslacht",
+       "values": [
+        "Jongens en meisjes"
+       ]
+      },
+      {
+       "key": "Original Year of Publication",
+       "name": "Jaar van uitgave",
+       "values": [
+        "2021"
+       ]
+      },
+      {
+       "key": "Compatible to Connect",
+       "name": "Kan gekoppeld worden met",
+       "values": [
+        "Informatie niet beschikbaar"
+       ]
+      },
+      {
+       "key": "Colour",
+       "name": "Kleur",
+       "values": [
+        "Meerkleurig"
+       ]
+      },
+      {
+       "key": "Quality Label",
+       "name": "Kwaliteitslabel",
+       "values": [
+        "CE"
+       ]
+      },
+      {
+       "key": "Mpn",
+       "name": "MPN (Manufacturer Part Number)",
+       "values": [
+        "71389"
+       ]
+      },
+      {
+       "key": "Way of Building",
+       "name": "Manier van bouwen",
+       "values": [
+        "Bouwstenen"
+       ]
+      },
+      {
+       "key": "Material",
+       "name": "Materiaal",
+       "values": [
+        "Kunststof"
+       ]
+      },
+      {
+       "key": "Mobile Data Connection Possible",
+       "name": "Mobiele data verbinding mogelijk",
+       "values": [
+        "Informatie niet beschikbaar"
+       ]
+      },
+      {
+       "key": "Support with Updates",
+       "name": "Ondersteuning met updates",
+       "values": [
+        "Niet van toepassing"
+       ]
+      },
+      {
+       "key": "Character",
+       "name": "Personage",
+       "values": [
+        "Super Mario"
+       ]
+      },
+      {
+       "key": "Character applicable",
+       "name": "Personage van toepassing",
+       "values": [
+        "Ja"
+       ]
+      },
+      {
+       "key": "Product Width",
+       "name": "Product breedte",
+       "values": [
+        "35 cm"
+       ]
+      },
+      {
+       "key": "Product Height",
+       "name": "Product hoogte",
+       "values": [
+        "150 cm"
+       ]
+      },
+      {
+       "key": "Product Length",
+       "name": "Product lengte",
+       "values": [
+        "270 cm"
+       ]
+      },
+      {
+       "key": "Toys Theme",
+       "name": "Speelgoedthema",
+       "values": [
+        "Fantasy",
+        "Film, TV en Muziek"
+       ]
+      },
+      {
+       "key": "Toys Theme Applicable",
+       "name": "Speelgoedthema van toepassing",
+       "values": [
+        "Ja"
+       ]
+      },
+      {
+       "key": "Language Instructions",
+       "name": "Taal handleiding",
+       "values": [
+        "Universeel"
+       ]
+      },
+      {
+       "key": "Type Of STEM-Toy",
+       "name": "Type STEM-speelgoed",
+       "values": [
+        "Technology",
+        "Engineering"
+       ]
+      },
+      {
+       "key": "Kind of Construction Toy",
+       "name": "Type constructiespeelgoed",
+       "values": [
+        "Bouwset"
+       ]
+      },
+      {
+       "key": "Type of Merchandise",
+       "name": "Type merchandise",
+       "values": [
+        "Games merchandise"
+       ]
+      },
+      {
+       "key": "Safety Warnings",
+       "name": "Veiligheidswaarschuwingen",
+       "values": [
+        "Niet geschikt voor kinderen onder 36 maanden."
+       ]
+      },
+      {
+       "key": "Processing Data",
+       "name": "Verkrijgt of genereert dan wel verzamelt data",
+       "values": [
+        "Nee"
+       ]
+      },
+      {
+       "key": "Width",
+       "name": "Verpakking breedte",
+       "values": [
+        "190 mm"
+       ]
+      },
+      {
+       "key": "Height",
+       "name": "Verpakking hoogte",
+       "values": [
+        "73 mm"
+       ]
+      },
+      {
+       "key": "Length",
+       "name": "Verpakking lengte",
+       "values": [
+        "353 mm"
+       ]
+      },
+      {
+       "key": "Weight",
+       "name": "Verpakkingsgewicht",
+       "values": [
+        "0.48 kg"
+       ]
+      },
+      {
+       "key": "Power Source Used",
+       "name": "Voedingstype",
+       "values": [
+        "Geen voedingstype"
+       ]
+      },
+      {
+       "key": "WiFi Required",
+       "name": "Wifi vereist",
+       "values": [
+        "Niet van toepassing"
+       ]
+      },
+      {
+       "key": "eWaste",
+       "name": "eWaste",
+       "values": [
+        "Nee"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "EAN",
+     "specifications": [
+      {
+       "key": "EAN",
+       "name": "EAN",
+       "values": [
+        "5702016912616"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "fr": {
+   "ean": "5702016912616",
+   "bolProductId": "9300000035079010",
+   "url": "https://www.bol.com/be/fr/p/lego-super-mario-extension-le-monde-du-ciel-de-lakitu-71389/9300000035079010/",
+   "gpc": [
+    {
+     "level": "SEGMENT",
+     "name": "Toys/Games"
+    },
+    {
+     "level": "CHUNK",
+     "name": "Jouets de construction"
+    }
+   ],
+   "title": "LEGO Super Mario Extension Le Monde du Ciel de Lakitu - 71389",
+   "description": "Permettez aux enfants d'ajouter un nouveau défi à leur univers de construction grâce à cet ensemble LEGO Super Mario Extension Le Monde du Ciel de Lakitu (71388). Ce jouet de construction comprend une plateforme qui tourne avec les figurines LEGO Mario et/ou Luigi (non incluses) glissant sur les nuages en dessous pour essayer de faire tomber Lakitu. Ce set LEGO inclut les figurines de Lakitu, Bullet Bill et Fuzzy ainsi qu'un Bloc de temps qui offre du temps supplémentaire pour le niveau. (Remarque : le pack de démarrage 71360 ou 71387 est requis pour un jeu interactif.) <br /> <br />Les enfants peuvent jouer seuls, en équipe ou contre un ami qui possède une figurine LEGO Mario ou Luigi. Découvrez l'application LEGO Super Mario gratuite, qui possède des instructions pour la construction ainsi que des idées inspirantes et plus encore. Pour une liste des appareils Android et iOS compatibles, rendez-vous sur LEGO.com/devicecheck. <br /> <br />Les ensembles de briques LEGO à collectionner Super Mario donnent vie aux personnages de Super Mario et constituent une idée de cadeau d'anniversaire idéale pour les enfants au fait des tendances. Les packs de démarrage, les ensembles d'extension et les packs de puissance permettent aux fans de créer des niveaux uniques. <br /> <br />Il mesure plus de 15 cm de haut, 35 cm de large et 27 cm de profondeur. <br /> <br />Contient 484 pièces.",
+   "image": {
+    "width": 550,
+    "height": 323,
+    "url": "https://media.s-bol.com/9VY5Grv8KgMz/WPGN194/550x323.jpg",
+    "mimeType": "image/jpeg"
+   },
+   "rating": 4.8,
+   "offer": {
+    "price": 54.99,
+    "deliveryDescription": "6 jours"
+   },
+   "specificationGroups": [
+    {
+     "title": "Informations sur le fabricant",
+     "specifications": [
+      {
+       "key": "Manufacturer Name",
+       "name": "Nom du fabricant",
+       "values": [
+        "LEGO System A/S,Aastvej 1,7190 Billund, Denmark"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Autres spécifications",
+     "specifications": [
+      {
+       "key": "Original Year of Publication",
+       "name": "Année de publication",
+       "values": [
+        "2021"
+       ]
+      },
+      {
+       "key": "App Required for Full Functionality",
+       "name": "Application requise pour une fonctionnalité complète",
+       "values": [
+        "Non"
+       ]
+      },
+      {
+       "key": "Support with Updates",
+       "name": "Assistance avec mises à jour",
+       "values": [
+        "Non applicable"
+       ]
+      },
+      {
+       "key": "Safety Warnings",
+       "name": "Avertissements de sécurité",
+       "values": [
+        "Ne convient pas aux enfants de moins de 36 mois"
+       ]
+      },
+      {
+       "key": "Bluetooth Required",
+       "name": "Bluetooth requis",
+       "values": [
+        "Non applicable"
+       ]
+      },
+      {
+       "key": "Character",
+       "name": "Caractère",
+       "values": [
+        "Super Mario"
+       ]
+      },
+      {
+       "key": "Character applicable",
+       "name": "Caractère applicable",
+       "values": [
+        "Oui"
+       ]
+      },
+      {
+       "key": "Battery Code",
+       "name": "Code de la pile/batterie",
+       "values": [
+        "Geen batterij"
+       ]
+      },
+      {
+       "key": "Mobile Data Connection Possible",
+       "name": "Connexion de données mobiles possible",
+       "values": [
+        "Information non disponible"
+       ]
+      },
+      {
+       "key": "Colour",
+       "name": "Couleur",
+       "values": [
+        "Multi couleur"
+       ]
+      },
+      {
+       "key": "Target Audience",
+       "name": "Groupe cible",
+       "values": [
+        "Enfants et adultes"
+       ]
+      },
+      {
+       "key": "Height",
+       "name": "Hauteur de l'emballage",
+       "values": [
+        "73 mm"
+       ]
+      },
+      {
+       "key": "Product Height",
+       "name": "Hauteur du produit",
+       "values": [
+        "150 cm"
+       ]
+      },
+      {
+       "key": "App Works on Operating System",
+       "name": "L'application fonctionne sur le système d'exploitation",
+       "values": [
+        "Ne s'applique pas"
+       ]
+      },
+      {
+       "key": "Quality Label",
+       "name": "Label de qualité",
+       "values": [
+        "CE"
+       ]
+      },
+      {
+       "key": "Language Instructions",
+       "name": "Langue du guide d'utilisation",
+       "values": [
+        "Universel"
+       ]
+      },
+      {
+       "key": "Width",
+       "name": "Largeur d'emballage",
+       "values": [
+        "190 mm"
+       ]
+      },
+      {
+       "key": "Product Width",
+       "name": "Largeur du produit",
+       "values": [
+        "35 cm"
+       ]
+      },
+      {
+       "key": "Length",
+       "name": "Longueur d'emballage",
+       "values": [
+        "353 mm"
+       ]
+      },
+      {
+       "key": "Product Length",
+       "name": "Longueur du produit",
+       "values": [
+        "270 cm"
+       ]
+      },
+      {
+       "key": "CE Marking",
+       "name": "Marquage de CE",
+       "values": [
+        "Visible"
+       ]
+      },
+      {
+       "key": "Material",
+       "name": "Matériel",
+       "values": [
+        "Plastique"
+       ]
+      },
+      {
+       "key": "Fan Merchandise",
+       "name": "Merchandise les fans",
+       "values": [
+        "Non"
+       ]
+      },
+      {
+       "key": "Way of Building",
+       "name": "Mode de construction",
+       "values": [
+        "Blocs de construction"
+       ]
+      },
+      {
+       "key": "Mpn",
+       "name": "NPP (numéro de pièce du fabricant)",
+       "values": [
+        "71389"
+       ]
+      },
+      {
+       "key": "Number of Mini Figures",
+       "name": "Nombre de figurines",
+       "values": [
+        "Pas"
+       ]
+      },
+      {
+       "key": "Number of Included Batteries",
+       "name": "Nombre de piles/batteries fournies",
+       "values": [
+        "0"
+       ]
+      },
+      {
+       "key": "Number of Batteries Required",
+       "name": "Nombre de piles/batteries nécessaires",
+       "values": [
+        "0"
+       ]
+      },
+      {
+       "key": "Number of Parts",
+       "name": "Nombre de pièces",
+       "values": [
+        "484"
+       ]
+      },
+      {
+       "key": "Sharing User Data Required",
+       "name": "Nécessite le partage des données utilisateur",
+       "values": [
+        "Non applicable"
+       ]
+      },
+      {
+       "key": "Processing Data",
+       "name": "Obtenir ou générer et collecter des données",
+       "values": [
+        "Non"
+       ]
+      },
+      {
+       "key": "Weight",
+       "name": "Poids de l'emballage",
+       "values": [
+        "0.48 kg"
+       ]
+      },
+      {
+       "key": "Paid Services Required",
+       "name": "Services payants requis",
+       "values": [
+        "Non applicable"
+       ]
+      },
+      {
+       "key": "Gender",
+       "name": "Sex",
+       "values": [
+        "Garçons et filles"
+       ]
+      },
+      {
+       "key": "Toys Theme",
+       "name": "Thème de jouet",
+       "values": [
+        "Fantaisie",
+        "Cinéma, télévision et musique"
+       ]
+      },
+      {
+       "key": "Power Source Used",
+       "name": "Type d'alimentation",
+       "values": [
+        "Pas de type d'alimentation"
+       ]
+      },
+      {
+       "key": "Type Of STEM-Toy",
+       "name": "Type de jouet STEM",
+       "values": [
+        "Technology",
+        "Engineering"
+       ]
+      },
+      {
+       "key": "Kind of Construction Toy",
+       "name": "Type de jouets de construction",
+       "values": [
+        "Ensemble de construction"
+       ]
+      },
+      {
+       "key": "WiFi Required",
+       "name": "Wifi requis",
+       "values": [
+        "Non applicable"
+       ]
+      },
+      {
+       "key": "eWaste",
+       "name": "eWaste",
+       "values": [
+        "Non"
+       ]
+      },
+      {
+       "key": "Recommended Minimal Age",
+       "name": "Âge conseillé",
+       "values": [
+        "7 an"
+       ]
+      },
+      {
+       "key": "Recommended Maximal Age",
+       "name": "Âge maximal recommandé",
+       "values": [
+        "99 an"
+       ]
+      }
+     ]
+    },
+    {
+     "title": "EAN",
+     "specifications": [
+      {
+       "key": "EAN",
+       "name": "EAN",
+       "values": [
+        "5702016912616"
+       ]
+      }
+     ]
+    }
+   ]
+  }
  },
  "9300000035079013": {
   "status": "ok",

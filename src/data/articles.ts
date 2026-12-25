@@ -4804,4 +4804,149 @@ export const ARTICLES: Article[] = [
       }
     }
   },
+  {
+    "id": "ideas-2026-12-25",
+    "published": "2026-12-25T08:01:00.000Z",
+    "updated": "2026-12-25T08:01:00.000Z",
+    "text": {
+      "nl": {
+        "slug": "lego-ideas-bij-bol-prijs-per-steen-25-december",
+        "title": "LEGO Ideas bij bol: vijf sets van € 53,95 tot € 93,99 met prijs per steen",
+        "summary": "Vijf LEGO Ideas-sets bij bol.com/be van € 53,95 tot € 93,99, met stenen, leeftijd en prijs per steen. Prijzen van 25 december 2026.",
+        "body": [
+          {
+            "p": "Na kerst blijft er soms een cadeaubon of een vrije middag over, en dan is een set uit de reeks LEGO Ideas een mooie bouwklus. Daarom zetten we vijf LEGO Ideas-sets op een rij, van de laagste naar de hoogste prijs per steen, met de leeftijd die LEGO erbij vermeldt. Bol.com/be verkoopt ze alle vijf zelf en ze staan op voorraad. De prijs per steen is de setprijs gedeeld door het aantal stenen, zonder verzending."
+          },
+          {
+            "h2": "Peanuts: Snoopy's hondenhok (21368): ongeveer € 0,06 per steen"
+          },
+          {
+            "p": "Een set van 964 stenen, vanaf 18 jaar. Hij kost € 54,99 bij bol, adviesprijs € 79,99. Dat is € 25,00 lager, ongeveer 31 procent."
+          },
+          {
+            "h2": "Drijvende zeeotters (21366): ongeveer € 0,06 per steen"
+          },
+          {
+            "p": "Een set van 1.234 stenen, vanaf 18 jaar. Hij kost € 73,99 bij bol, adviesprijs € 109,99. Dat is € 36,00 lager, ongeveer 33 procent."
+          },
+          {
+            "h2": "La Catrina (21372): ongeveer € 0,07 per steen"
+          },
+          {
+            "p": "Een set van 1.212 stenen, vanaf 18 jaar. Hij kost € 85,44 bij bol, adviesprijs € 119,99. Dat is € 34,55 lager, ongeveer 29 procent."
+          },
+          {
+            "h2": "E.T. the Extra-Terrestrial (21370): ongeveer € 0,08 per steen"
+          },
+          {
+            "p": "Een set van 1.226 stenen, vanaf 18 jaar. Hij kost € 93,99 bij bol, adviesprijs € 129,99. Dat is € 36,00 lager, ongeveer 28 procent."
+          },
+          {
+            "h2": "Disney Pixar Luxo Jr. (21357): ongeveer € 0,09 per steen"
+          },
+          {
+            "p": "Een set van 613 stenen, vanaf 18 jaar. Hij kost € 53,95 bij bol, adviesprijs € 69,99. Dat is € 16,04 lager, ongeveer 23 procent."
+          },
+          {
+            "h2": "Zo lees je deze prijzen"
+          },
+          {
+            "p": "Alle vijf staan boven € 25, dus de verzending bij bol is gratis. We vergelijken met de adviesprijs die bol bij de set toont. Prijzen veranderen vaak, soms binnen een dag. Alle bedragen komen uit onze prijscontrole van 25 december 2026 bij bol.com/be. Kijk de actuele prijs altijd na bij de winkel voor je bestelt."
+          }
+        ]
+      },
+      "fr": {
+        "slug": "sets-lego-ideas-chez-bol-prix-par-brique-25-decembre",
+        "title": "LEGO Ideas chez bol : cinq sets de 53,95 € à 93,99 € avec prix par brique",
+        "summary": "Cinq sets LEGO Ideas chez bol.com/be de 53,95 € à 93,99 €, avec briques, âge et prix par brique. Prix du contrôle du 25 décembre 2026.",
+        "body": [
+          {
+            "p": "Après Noël, il reste parfois un bon d’achat ou un après-midi libre, et un set de la gamme LEGO Ideas est un beau chantier de construction. Nous avons donc mis cinq sets LEGO Ideas côte à côte, du prix par brique le plus bas au plus élevé, avec l’âge indiqué par LEGO. Bol.com/be les vend tous les cinq lui-même et ils sont en stock. Le prix par brique est le prix du set divisé par le nombre de briques, sans livraison."
+          },
+          {
+            "h2": "Peanuts : la niche de Snoopy (21368) : environ 0,06 € par brique"
+          },
+          {
+            "p": "Un set de 964 briques, dès 18 ans. Il coûte 54,99 € chez bol, prix conseillé 79,99 €. Soit 25,00 € de moins, environ 31 %."
+          },
+          {
+            "h2": "Les loutres câlines (21366) : environ 0,06 € par brique"
+          },
+          {
+            "p": "Un set de 1 234 briques, dès 18 ans. Il coûte 73,99 € chez bol, prix conseillé 109,99 €. Soit 36,00 € de moins, environ 33 %."
+          },
+          {
+            "h2": "La Catrina (21372) : environ 0,07 € par brique"
+          },
+          {
+            "p": "Un set de 1 212 briques, dès 18 ans. Il coûte 85,44 € chez bol, prix conseillé 119,99 €. Soit 34,55 € de moins, environ 29 %."
+          },
+          {
+            "h2": "E.T. the Extra-Terrestrial (21370) : environ 0,08 € par brique"
+          },
+          {
+            "p": "Un set de 1 226 briques, dès 18 ans. Il coûte 93,99 € chez bol, prix conseillé 129,99 €. Soit 36,00 € de moins, environ 28 %."
+          },
+          {
+            "h2": "Disney Pixar Luxo Jr. (21357) : environ 0,09 € par brique"
+          },
+          {
+            "p": "Un set de 613 briques, dès 18 ans. Il coûte 53,95 € chez bol, prix conseillé 69,99 €. Soit 16,04 € de moins, environ 23 %."
+          },
+          {
+            "h2": "Comment lire ces prix"
+          },
+          {
+            "p": "Les cinq dépassent 25 €, la livraison chez bol est donc gratuite. Nous comparons avec le prix conseillé que bol affiche pour le set. Les prix changent souvent, parfois en une journée. Tous les montants proviennent de notre contrôle du 25 décembre 2026 chez bol.com/be. Vérifiez toujours le prix actuel en magasin avant de commander."
+          }
+        ]
+      },
+      "en": {
+        "slug": "lego-ideas-at-bol-price-per-piece-25-december",
+        "title": "LEGO Ideas at bol: five sets from €53.95 to €93.99 with price per piece",
+        "summary": "Five LEGO Ideas sets at bol.com/be from €53.95 to €93.99, with pieces, age and price per piece. Prices from the check of 25 December 2026.",
+        "body": [
+          {
+            "p": "After Christmas there is sometimes a gift card or a free afternoon left over, and a set from the LEGO Ideas range makes a good building project. So we put five LEGO Ideas sets side by side, from the lowest to the highest price per piece, with the age LEGO lists. Bol.com/be sells all five itself and they are in stock. The price per piece is the set price divided by the number of pieces, without shipping."
+          },
+          {
+            "h2": "Peanuts: Snoopy's Doghouse (21368): about €0.06 per piece"
+          },
+          {
+            "p": "A set of 964 pieces, ages 18 and up. It costs €54.99 at bol, recommended price €79.99. That is €25.00 lower, about 31 percent."
+          },
+          {
+            "h2": "Floating Sea Otters (21366): about €0.06 per piece"
+          },
+          {
+            "p": "A set of 1,234 pieces, ages 18 and up. It costs €73.99 at bol, recommended price €109.99. That is €36.00 lower, about 33 percent."
+          },
+          {
+            "h2": "La Catrina (21372): about €0.07 per piece"
+          },
+          {
+            "p": "A set of 1,212 pieces, ages 18 and up. It costs €85.44 at bol, recommended price €119.99. That is €34.55 lower, about 29 percent."
+          },
+          {
+            "h2": "E.T. the Extra-Terrestrial (21370): about €0.08 per piece"
+          },
+          {
+            "p": "A set of 1,226 pieces, ages 18 and up. It costs €93.99 at bol, recommended price €129.99. That is €36.00 lower, about 28 percent."
+          },
+          {
+            "h2": "Disney Pixar Luxo Jr. (21357): about €0.09 per piece"
+          },
+          {
+            "p": "A set of 613 pieces, ages 18 and up. It costs €53.95 at bol, recommended price €69.99. That is €16.04 lower, about 23 percent."
+          },
+          {
+            "h2": "How to read these prices"
+          },
+          {
+            "p": "All five are above €25, so shipping at bol is free. We compare with the recommended price bol shows on the set page. Prices change often, sometimes within a day. All amounts come from our price check of 25 December 2026 at bol.com/be. Always check the current price at the shop before you order."
+          }
+        ]
+      }
+    }
+  },
 ];

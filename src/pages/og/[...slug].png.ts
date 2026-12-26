@@ -12,6 +12,7 @@ import { setName } from '@/lib/setnames';
 const giftLines = {
   nl: ['Drie voorstellen per leeftijd', 'Laagste prijs in België'],
   fr: ['Trois idées par âge', 'Meilleur prix en Belgique'],
+  de: ['Drei Vorschläge pro Alter', 'Niedrigster Preis in Belgien'],
   en: ['Three ideas per age', 'Lowest price in Belgium'],
 } as const;
 

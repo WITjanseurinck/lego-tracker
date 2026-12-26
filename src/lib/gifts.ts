@@ -9,19 +9,20 @@ type L3<T> = Record<Locale, T>;
 
 /** Leeftijdsgroepen volgens de leeftijd die op de set staat. */
 export const AGE_GROUPS = [
-  { v: '3', lo: 0, hi: 3, label: { nl: 'Tot 3 jaar', fr: 'Jusqu’à 3 ans', en: 'Up to 3 years' } },
-  { v: '6', lo: 4, hi: 6, label: { nl: '4 tot 6 jaar', fr: '4 à 6 ans', en: '4 to 6 years' } },
-  { v: '8', lo: 7, hi: 8, label: { nl: '7 tot 8 jaar', fr: '7 à 8 ans', en: '7 to 8 years' } },
-  { v: '10', lo: 9, hi: 10, label: { nl: '9 tot 10 jaar', fr: '9 à 10 ans', en: '9 to 10 years' } },
-  { v: '13', lo: 11, hi: 13, label: { nl: '11 tot 13 jaar', fr: '11 à 13 ans', en: '11 to 13 years' } },
-  { v: '17', lo: 14, hi: 17, label: { nl: '14 tot 17 jaar', fr: '14 à 17 ans', en: '14 to 17 years' } },
-  { v: '18', lo: 18, hi: 99, label: { nl: 'Volwassene', fr: 'Adulte', en: 'Adult' } },
+  { v: '3', lo: 0, hi: 3, label: { nl: 'Tot 3 jaar', fr: 'Jusqu’à 3 ans', de: 'Bis 3 Jahre', en: 'Up to 3 years' } },
+  { v: '6', lo: 4, hi: 6, label: { nl: '4 tot 6 jaar', fr: '4 à 6 ans', de: '4 bis 6 Jahre', en: '4 to 6 years' } },
+  { v: '8', lo: 7, hi: 8, label: { nl: '7 tot 8 jaar', fr: '7 à 8 ans', de: '7 bis 8 Jahre', en: '7 to 8 years' } },
+  { v: '10', lo: 9, hi: 10, label: { nl: '9 tot 10 jaar', fr: '9 à 10 ans', de: '9 bis 10 Jahre', en: '9 to 10 years' } },
+  { v: '13', lo: 11, hi: 13, label: { nl: '11 tot 13 jaar', fr: '11 à 13 ans', de: '11 bis 13 Jahre', en: '11 to 13 years' } },
+  { v: '17', lo: 14, hi: 17, label: { nl: '14 tot 17 jaar', fr: '14 à 17 ans', de: '14 bis 17 Jahre', en: '14 to 17 years' } },
+  { v: '18', lo: 18, hi: 99, label: { nl: 'Volwassene', fr: 'Adulte', de: 'Erwachsene', en: 'Adult' } },
 ] as const;
 export type AgeGroup = (typeof AGE_GROUPS)[number];
 
 export const TIER_LABELS: L3<[string, string, string]> = {
   nl: ['Een kleine verrassing', 'Het mooie cadeau', 'De grote droom'],
   fr: ['Une petite surprise', 'Le beau cadeau', 'Le grand rêve'],
+  de: ['Eine kleine Überraschung', 'Das schöne Geschenk', 'Der große Traum'],
   en: ['A small surprise', 'The nice gift', 'The big dream'],
 };
 
@@ -80,6 +81,21 @@ export const GIFTS: Record<GiftSlug, GiftDef> = {
         endTitle: 'Prêt pour la nuit du 5 décembre',
         endText: 'Les prix changent souvent, surtout autour des fêtes. Rendez-vous dans la boutique pour le prix actuel et le délai de livraison. Commandez à temps : un colis encore en route le 5 décembre n’arrivera plus dans la chaussure.',
       },
+      de: {
+        nav: 'Nikolaus',
+        title: 'LEGO zum Nikolaus: Welches Set kann der Nikolaus bringen?',
+        desc: 'Wähle das Alter und bekomm drei LEGO Vorschläge zum Nikolaus, mit dem niedrigsten Preis aus belgischen Webshops.',
+        h1: 'Welches LEGO® Set kann der Nikolaus bringen?',
+        lead: 'Am 6. Dezember kommt der Nikolaus. Am Abend davor stellst du den Schuh bereit.',
+        intro: 'Ein LEGO Set passt in jeden Schuh, solange es kein großer Schuh sein muss. Wähle unten das Alter des Kindes, das auf den Nikolaus wartet. Du bekommst drei Vorschläge: eine kleine Überraschung, ein schönes Geschenk und einen großen Traum. Die Preise stammen aus belgischen Webshops, der günstigste steht jeweils vorne.',
+        ageTitle: 'Wie alt ist das Kind, das auf den Nikolaus wartet?',
+        ageHelp: 'Wähle das Alter der Person, die das Set bekommt.',
+        picksTitle: (a) => `Drei Vorschläge für ${a}`,
+        midTitle: 'Hat der Nikolaus schon eine Idee?',
+        midText: 'Vielleicht weißt du schon, dass es etwas mit Autos sein soll, oder das Budget steht fest. Gib ein, was du weißt, und du bekommst drei andere Vorschläge. Alle Felder sind freiwillig.',
+        endTitle: 'Bereit für den Abend des 5. Dezember',
+        endText: 'Die Preise ändern sich oft, vor allem rund um die Feiertage. Klick dich zum Shop durch, dort siehst du den aktuellen Preis und die Lieferzeit. Bestell rechtzeitig: Ein Paket, das am 5. Dezember noch unterwegs ist, schafft es nicht mehr in den Schuh.',
+      },
       en: {
         nav: 'Sinterklaas',
         title: 'LEGO for Sinterklaas: which set can the Saint bring?',
@@ -130,6 +146,21 @@ export const GIFTS: Record<GiftSlug, GiftDef> = {
         endTitle: 'Cadeau trouvé',
         endText: 'Vérifiez le prix dans la boutique et regardez tout de suite le délai de livraison, pour que le colis arrive avant la fête. Si le set choisi est épuisé, l’aide au choix vous guide vers une autre idée.',
       },
+      de: {
+        nav: 'Geburtstag',
+        title: 'LEGO zum Geburtstag: Welches Set passt zum Geburtstagskind?',
+        desc: 'Wähle das Alter und bekomm drei LEGO Vorschläge als Geburtstagsgeschenk, mit dem niedrigsten Preis aus belgischen Webshops.',
+        h1: 'Welches LEGO® Set passt zum Geburtstag?',
+        lead: 'Ein Geburtstagsgeschenk soll ins Schwarze treffen.',
+        intro: 'Ein LEGO Set schenkt zuerst einen Nachmittag Bauspaß und danach ein Modell, das stehen bleibt. Wähle unten das Alter des Geburtstagskindes. Du bekommst drei Vorschläge: eine kleine Überraschung, ein schönes Geschenk und einen großen Traum. Die Preise stammen aus belgischen Webshops, der günstigste steht jeweils vorne.',
+        ageTitle: 'Wie alt wird das Geburtstagskind?',
+        ageHelp: 'Wähle das Alter der Person, die das Set bekommt.',
+        picksTitle: (a) => `Drei Vorschläge für ${a}`,
+        midTitle: 'Weißt du schon, was gefällt?',
+        midText: 'Dann findest du schneller das Passende. Gib ein, was du weißt, etwa ein Thema, einen Suchbegriff oder ein Budget, und du bekommst drei andere Vorschläge. Alle Felder sind freiwillig.',
+        endTitle: 'Geschenk gefunden',
+        endText: 'Prüf den Preis im Shop und schau dir gleich die Lieferzeit an, damit das Paket vor dem großen Tag ankommt. Ist das gewählte Set ausverkauft, hilft dir der Set-Finder weiter.',
+      },
       en: {
         nav: 'Birthday',
         title: 'LEGO as a birthday gift: which set suits the birthday child?',
@@ -179,6 +210,21 @@ export const GIFTS: Record<GiftSlug, GiftDef> = {
         midText: 'Vous savez peut-être déjà que ce sera une voiture, ou que le budget est fixé. Indiquez ce que vous savez et vous recevez trois autres propositions. Tous les champs sont facultatifs.',
         endTitle: 'Le paquet est presque prêt',
         endText: 'Un set ne se monte pas en une heure, et les vacances de Noël laissent le temps. Commandez à temps, pour que le paquet soit là avant les fêtes et puisse encore être emballé. Les prix changent souvent : vérifiez-les dans la boutique.',
+      },
+      de: {
+        nav: 'Weihnachten',
+        title: 'LEGO unter dem Weihnachtsbaum: Welches Set passt ins Paket?',
+        desc: 'Wähle das Alter und bekomm drei LEGO Vorschläge für ein Paket unter dem Weihnachtsbaum, mit dem niedrigsten Preis aus belgischen Webshops.',
+        h1: 'Welches LEGO® Set liegt unter dem Weihnachtsbaum?',
+        lead: 'Ein großes Paket unter dem Baum ist oft ein Set.',
+        intro: 'Wähle unten das Alter der Person, die das Paket bekommt. Du bekommst drei Vorschläge: eine kleine Überraschung, ein schönes Geschenk und einen großen Traum. Die Preise stammen aus belgischen Webshops, der günstigste steht jeweils vorne.',
+        ageTitle: 'Für wen ist das Paket?',
+        ageHelp: 'Wähle das Alter der Person, die das Set bekommt.',
+        picksTitle: (a) => `Drei Vorschläge für ${a}`,
+        midTitle: 'Hast du schon eine Idee?',
+        midText: 'Vielleicht weißt du schon, dass es ein Auto werden soll, oder das Budget steht fest. Gib ein, was du weißt, und du bekommst drei andere Vorschläge. Alle Felder sind freiwillig.',
+        endTitle: 'Das Paket ist fast fertig',
+        endText: 'Ein Set baut man nicht in einer Stunde, und in den Weihnachtsferien ist Zeit dafür. Bestell rechtzeitig, damit das Paket vor den Feiertagen da ist und noch eingepackt werden kann. Die Preise ändern sich oft, prüf sie also im Shop.',
       },
       en: {
         nav: 'Christmas',

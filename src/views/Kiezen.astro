@@ -117,7 +117,7 @@ const ageOptions = [3, 6, 8, 10, 12, 14, 18];
           if (byTime) near = { text: f.nearTime(range[locale], eur(price(byTime))), deal: byTime };
           if (byBudget) {
             const h = Math.max(1, Math.round(hrs(byBudget)));
-            near2 = { text: f.nearBudget(eur(budget), `${h} ${locale === 'fr' ? 'h' : locale === 'en' ? (h === 1 ? 'hour' : 'hours') : 'uur'}`), deal: byBudget };
+            near2 = { text: f.nearBudget(eur(budget), `${h} ${locale === 'fr' ? 'h' : locale === 'de' ? (h === 1 ? 'Stunde' : 'Stunden') : locale === 'en' ? (h === 1 ? 'hour' : 'hours') : 'uur'}`), deal: byBudget };
           }
         }
         const status = document.getElementById('finder-status')!;

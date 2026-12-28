@@ -100,6 +100,26 @@ const robots = NOINDEX || head.noindex
         </div>
       </div>
     </footer>
+    <script is:inline>
+      // Geeft bij een klik naar bol de pagina mee in de subid: setnummer-taal-pagina, bv. 75646-fr-theme-friends.
+      // Een setpagina wordt set-<setnummer>. Zonder JavaScript blijft het setnummer alleen staan.
+      (function () {
+        function tag(e) {
+          var a = e.target && e.target.closest && e.target.closest('a[href^="https://partner.bol.com/"]');
+          if (!a) return;
+          var u = new URL(a.href);
+          var set = (u.searchParams.get('subid') || '').split('-')[0];
+          var parts = location.pathname.toLowerCase().split('/').filter(Boolean);
+          var lang = /^[a-z]{2}$/.test(parts[0] || '') ? parts.shift() : 'nl';
+          var nr = parts[0] === 'set' && /(\d{4,6})$/.exec(parts[1] || '');
+          var page = nr ? 'set-' + nr[1] : parts.join('-') || 'home';
+          var sub = (set + '-' + lang + '-' + page).replace(/[^a-z0-9-]/g, '').slice(0, 45);
+          a.href = a.href.replace(/([?&]subid=)[^&]*/, '$1' + sub);
+        }
+        // click: gewone klik en Enter; auxclick: middelste knop; contextmenu: openen in een nieuw tabblad.
+        ['click', 'auxclick', 'contextmenu'].forEach(function (n) { document.addEventListener(n, tag, true); });
+      })();
+    </script>
     {gtmId ? <noscript><iframe src={`https://www.googletagmanager.com/ns.html?id=${gtmId}`} height="0" width="0" style="display:none;visibility:hidden" title="gtm"></iframe></noscript> : null}
     {(gtmId || gaId) ? (
       <div id="consent" class="consent" role="dialog" aria-label="Cookies voor statistieken" hidden>

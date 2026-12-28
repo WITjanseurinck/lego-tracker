@@ -4949,4 +4949,125 @@ export const ARTICLES: Article[] = [
       }
     }
   },
+  {
+    "id": "bol-below-rrp-2026-12-28",
+    "published": "2026-12-28T08:01:00.000Z",
+    "updated": "2026-12-28T08:01:00.000Z",
+    "text": {
+      "nl": {
+        "slug": "lego-sets-bij-bol-onder-de-adviesprijs-28-december",
+        "title": "Vijf LEGO-sets die bij bol ruim een derde onder de adviesprijs staan",
+        "summary": "Vijf LEGO-sets staan op 28 december bij bol.com/be ruim een derde onder de adviesprijs, van Kasteel Zweinstein Oostvleugel tot een Aston Martin F1.",
+        "body": [
+          {
+            "p": "Op 28 december 2026 staan er opnieuw LEGO-sets ruim onder de adviesprijs bij bol.com/be. Hieronder staan vijf sets die bol zelf verkoopt, die in onze data op voorraad zijn en die ruim een derde onder de adviesprijs staan. Sets uit eerdere overzichten laten we weg. De verzending is bij alle vijf inbegrepen, want elke set kost meer dan € 25."
+          },
+          {
+            "h2": "De vijf sets, van groot naar klein verschil in procent"
+          },
+          {
+            "ul": [
+              "Slag bij kasteel Drum (75645): € 63,99 bij bol, adviesprijs € 99,99. Dat is € 36,00 lager, ongeveer 36 procent.",
+              "Kasteel Zweinstein Oostvleugel (76473): € 160,00 bij bol, adviesprijs € 249,99. Dat is € 89,99 lager, ongeveer 36 procent.",
+              "Klassieke strandtram (60506): € 44,99 bij bol, adviesprijs € 69,99. Dat is € 25,00 lager, ongeveer 36 procent.",
+              "Aston Martin Aramco AMR25 F1 Auto (42240): € 149,00 bij bol, adviesprijs € 229,99. Dat is € 80,99 lager, ongeveer 35 procent.",
+              "15-jarig jubileum: Lloyds reusachtige mecha (71860): € 84,99 bij bol, adviesprijs € 129,99. Dat is € 45,00 lager, ongeveer 35 procent."
+            ]
+          },
+          {
+            "h2": "Wat opvalt"
+          },
+          {
+            "ul": [
+              "Het Kasteel Zweinstein Oostvleugel (76473) heeft met € 89,99 het grootste verschil in euro.",
+              "De Aston Martin Aramco AMR25 F1 Auto (42240) is een set vanaf 18 jaar, de Klassieke strandtram (60506) vanaf 7 jaar.",
+              "De andere drie sets zijn vanaf 9, 10 en 14 jaar: Slag bij kasteel Drum, Kasteel Zweinstein Oostvleugel en de mecha van Lloyd."
+            ]
+          },
+          {
+            "h2": "Zo lees je deze prijzen"
+          },
+          {
+            "p": "De adviesprijs is de prijs die bol bij de set toont. Een winkel mag zelf kiezen wat hij vraagt en past prijzen vaak van dag tot dag aan. Alle bedragen komen uit onze prijscontrole van 28 december 2026 bij bol.com/be. Kijk de actuele prijs dus altijd na bij de winkel voor je bestelt. Op buildthatset zie je per set de prijzen van de shops naast elkaar."
+          }
+        ]
+      },
+      "fr": {
+        "slug": "sets-lego-chez-bol-sous-le-prix-conseille-28-decembre",
+        "title": "Cinq sets LEGO plus d’un tiers sous le prix conseillé chez bol",
+        "summary": "Le 28 décembre, cinq sets LEGO sont plus d’un tiers sous le prix conseillé chez bol.com/be, du château de Poudlard, aile est, à une Aston Martin F1.",
+        "body": [
+          {
+            "p": "Le 28 décembre 2026, plusieurs sets LEGO sont de nouveau nettement sous le prix conseillé chez bol.com/be. Voici cinq sets que bol vend lui-même, qui sont en stock dans nos données et qui sont plus d’un tiers sous le prix conseillé. Nous avons écarté les sets d’aperçus précédents. La livraison est comprise pour les cinq, car chaque set coûte plus de 25 €."
+          },
+          {
+            "h2": "Les cinq sets, de l’écart le plus fort au plus faible en pourcentage"
+          },
+          {
+            "ul": [
+              "Bataille du château de Drum (75645) : 63,99 € chez bol, prix conseillé 99,99 €. Soit 36,00 € de moins, environ 36 %.",
+              "Château de Poudlard, aile est (76473) : 160,00 € chez bol, prix conseillé 249,99 €. Soit 89,99 € de moins, environ 36 %.",
+              "Tramway de plage classique (60506) : 44,99 € chez bol, prix conseillé 69,99 €. Soit 25,00 € de moins, environ 36 %.",
+              "Voiture de F1 Aston Martin Aramco AMR25 (42240) : 149,00 € chez bol, prix conseillé 229,99 €. Soit 80,99 € de moins, environ 35 %.",
+              "15e anniversaire : le méga-robot de Lloyd (71860) : 84,99 € chez bol, prix conseillé 129,99 €. Soit 45,00 € de moins, environ 35 %."
+            ]
+          },
+          {
+            "h2": "Ce qui ressort"
+          },
+          {
+            "ul": [
+              "Le château de Poudlard, aile est (76473) affiche le plus grand écart en euros : 89,99 €.",
+              "La voiture de F1 Aston Martin Aramco AMR25 (42240) est un set à partir de 18 ans, le tramway de plage classique (60506) à partir de 7 ans.",
+              "Les trois autres sets s’adressent aux enfants à partir de 9, 10 et 14 ans : la bataille du château de Drum, le château de Poudlard, aile est, et le méga-robot de Lloyd."
+            ]
+          },
+          {
+            "h2": "Comment lire ces prix"
+          },
+          {
+            "p": "Le prix conseillé est celui que bol affiche pour le set. Un magasin fixe lui-même son prix et le modifie souvent d’un jour à l’autre. Tous les montants viennent de notre contrôle des prix du 28 décembre 2026 chez bol.com/be. Vérifiez donc toujours le prix actuel dans la boutique avant de commander. Sur buildthatset, vous voyez pour chaque set les prix des boutiques côte à côte."
+          }
+        ]
+      },
+      "en": {
+        "slug": "lego-sets-at-bol-below-the-recommended-price-28-december",
+        "title": "Five LEGO sets priced more than a third below the recommended price at bol",
+        "summary": "On 28 December, five LEGO sets at bol.com/be sit more than a third below the recommended price, from Hogwarts Castle East Wing to an Aston Martin F1 car.",
+        "body": [
+          {
+            "p": "On 28 December 2026, a number of LEGO sets at bol.com/be again sit well below the recommended price. Below are five sets that bol itself sells, that are in stock in our data and that sit more than a third below the recommended price. We leave out sets from earlier overviews. Shipping is included for all five, because every set costs more than €25."
+          },
+          {
+            "h2": "The five sets, from biggest to smallest difference in percent"
+          },
+          {
+            "ul": [
+              "Battle at Drum Castle (75645): €63.99 at bol, recommended price €99.99. That is €36.00 lower, about 36 percent.",
+              "Hogwarts Castle East Wing (76473): €160.00 at bol, recommended price €249.99. That is €89.99 lower, about 36 percent.",
+              "Classic Beach Tram (60506): €44.99 at bol, recommended price €69.99. That is €25.00 lower, about 36 percent.",
+              "Aston Martin Aramco AMR25 F1 Car (42240): €149.00 at bol, recommended price €229.99. That is €80.99 lower, about 35 percent.",
+              "15th Anniversary: Lloyd’s Giant Mech (71860): €84.99 at bol, recommended price €129.99. That is €45.00 lower, about 35 percent."
+            ]
+          },
+          {
+            "h2": "What stands out"
+          },
+          {
+            "ul": [
+              "The Hogwarts Castle East Wing (76473) has the biggest difference in euros: €89.99.",
+              "The Aston Martin Aramco AMR25 F1 Car (42240) is a set for ages 18 and up, the Classic Beach Tram (60506) for ages 7 and up.",
+              "The other three sets are for ages 9, 10 and 14 and up: Battle at Drum Castle, Hogwarts Castle East Wing and Lloyd’s Giant Mech."
+            ]
+          },
+          {
+            "h2": "How to read these prices"
+          },
+          {
+            "p": "The recommended price is the one bol shows for the set. A shop is free to choose what it charges and often changes prices from one day to the next. All amounts come from our price check of 28 December 2026 at bol.com/be. Always check the current price in the shop before you order. On buildthatset you see the shop prices for each set side by side."
+          }
+        ]
+      }
+    }
+  },
 ];

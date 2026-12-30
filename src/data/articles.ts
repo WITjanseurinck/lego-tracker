@@ -26,6 +26,9 @@ export const SOURCES = {
   BRICKFANATICS_SW_JAN27: { label: 'Brick Fanatics: full LEGO Star Wars January 2027 wave rumours', url: 'https://www.brickfanatics.com/full-lego-star-wars-january-2027-wave-rumours' },
   STONEWARS_BOTANICALS_JAN27: { label: 'Stonewars: LEGO Botanicals January 2027', url: 'https://stonewars.com/news/lego-11518-lovely-plants-11229-creative-flowers-botanicals-jan-27/' },
   STONEWARS_FLOWERGARDEN_JAN27: { label: 'Stonewars: 11046 Creative Flower Garden and 40977 Hearts of Love', url: 'https://stonewars.com/news/lego-11046-flower-garden-40977-hearts-love/' },
+  STONEWARS_SW_ANNIV_JAN27: { label: 'Stonewars: LEGO Star Wars January 2027, anniversary sets', url: 'https://stonewars.com/news/lego-star-wars-january-2027-anniversary-sets/' },
+  STONEWARS_SW_MORE_JAN27: { label: 'Stonewars: LEGO Star Wars January 2027, two more sets', url: 'https://stonewars.com/news/lego-star-wars-january-2027-two-more-sets/' },
+  NOTEBOOKCHECK_SW_JAN27: { label: 'Notebookcheck: New LEGO Star Wars sets scheduled for January 2027 have been unveiled', url: 'https://www.notebookcheck.net/New-LEGO-Star-Wars-sets-scheduled-for-January-2027-have-been-unveiled.1448763.0.html' },
   BRICKFANATICS_BOTANICALS_2027: { label: 'Brick Fanatics: LEGO Botanicals 2027 rumours', url: 'https://www.brickfanatics.com/lego-botanicals-2027-rumours-13-new-sets-reported' },
 };
 
@@ -5065,6 +5068,205 @@ export const ARTICLES: Article[] = [
           },
           {
             "p": "The recommended price is the one bol shows for the set. A shop is free to choose what it charges and often changes prices from one day to the next. All amounts come from our price check of 28 December 2026 at bol.com/be. Always check the current price in the shop before you order. On buildthatset you see the shop prices for each set side by side."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "new-sets-star-wars-january-2027",
+    "published": "2026-12-30T08:03:30.000Z",
+    "updated": "2026-12-30T08:03:30.000Z",
+    "text": {
+      "nl": {
+        "slug": "nieuwe-lego-star-wars-sets-januari-2027",
+        "title": "Nieuwe LEGO Star Wars-sets van januari 2027: Rebel Y-Wing, Duel on Bespin en de A New Hope-poster",
+        "summary": "Negen nieuwe Star Wars-sets van begin januari 2027 met adviesprijs en leeftijd. Ze staan nog niet in onze prijslijst, dus zonder bolprijs.",
+        "body": [
+          {
+            "p": "Begin januari 2027 komt er een nieuwe reeks LEGO Star Wars, rond de 50e verjaardag van de films. Stonewars noemt 1 januari 2027 als datum en geeft de Europese adviesprijzen. Notebookcheck schrijft dat alleen de A New Hope-poster pas op 4 januari verschijnt. Een exacte dag kan dus nog verschuiven. Geen van deze sets staat al in onze prijslijst, dus we noemen hier geen bolprijs en geen leverstatus."
+          },
+          {
+            "h2": "Zeven sets voor oudere bouwers"
+          },
+          {
+            "ul": [
+              "Rebel Y-Wing Starfighter (75478): 676 onderdelen, vanaf 8 jaar, € 79,99.",
+              "Duel on Bespin (75480): 718 onderdelen, vanaf 9 jaar, € 79,99.",
+              "Mustafar Duel (75470): 372 onderdelen, vanaf 9 jaar, € 39,99.",
+              "Up-Scaled Luke Skywalker Minifigure (75482): 981 onderdelen, vanaf 10 jaar, € 99,99.",
+              "Stormtrooper (Concept Art) Helmet (75495): 832 onderdelen, vanaf 18 jaar, € 79,99.",
+              "Darth Vader 2 in 1 Wall Art (75466): 628 onderdelen, vanaf 18 jaar, € 69,99.",
+              "A New Hope Movie Poster (75467): 3.209 onderdelen, vanaf 18 jaar, € 299,99."
+            ]
+          },
+          {
+            "p": "De namen zijn de Engelse titels van de bron. Nederlandse titels van LEGO kunnen anders luiden."
+          },
+          {
+            "h2": "Twee kleinere sets"
+          },
+          {
+            "ul": [
+              "Luke Skywalker's X-Wing Microfighter (75463): 120 onderdelen, vanaf 6 jaar, € 14,99.",
+              "Endor Battle Pack (75476): 168 onderdelen, vanaf 6 jaar, € 29,99."
+            ]
+          },
+          {
+            "p": "Stonewars noemt voor 2027 nog meer Star Wars-sets, onder meer voor april. Voor die sets zijn namen en bedragen nog gerucht, dus laten we ze hier weg."
+          },
+          {
+            "h2": "Wat dit voor jou betekent"
+          },
+          {
+            "p": "Wie op de Y-Wing of Duel on Bespin mikt, kan de adviesprijs van € 79,99 als vergelijkingspunt gebruiken. Zodra bol een set in de lijst zet, zie je de prijs met de datum van de controle op de setpagina. Wil je nu al zien welke Star Wars-sets bij bol staan, bekijk dan het thema op buildthatset. Prijzen van de controle van 30 december 2026; kijk de actuele prijs altijd na bij de winkel voor je bestelt."
+          },
+          {
+            "h2": "Bronnen"
+          },
+          {
+            "src": [
+              {
+                "label": "Stonewars: LEGO Star Wars January 2027, anniversary sets",
+                "url": "https://stonewars.com/news/lego-star-wars-january-2027-anniversary-sets/"
+              },
+              {
+                "label": "Stonewars: LEGO Star Wars January 2027, two more sets",
+                "url": "https://stonewars.com/news/lego-star-wars-january-2027-two-more-sets/"
+              },
+              {
+                "label": "Notebookcheck: New LEGO Star Wars sets scheduled for January 2027 have been unveiled",
+                "url": "https://www.notebookcheck.net/New-LEGO-Star-Wars-sets-scheduled-for-January-2027-have-been-unveiled.1448763.0.html"
+              }
+            ]
+          }
+        ]
+      },
+      "fr": {
+        "slug": "nouveaux-sets-lego-star-wars-janvier-2027",
+        "title": "Nouveaux sets LEGO Star Wars de janvier 2027 : Rebel Y-Wing, Duel on Bespin et l'affiche A New Hope",
+        "summary": "Neuf nouveaux sets Star Wars du début janvier 2027 avec prix conseillé et âge. Pas encore dans notre liste, donc sans prix bol.",
+        "body": [
+          {
+            "p": "Début janvier 2027, LEGO lance une nouvelle série Star Wars à l'occasion des 50 ans de la saga. Stonewars indique le 1er janvier 2027 et donne les prix conseillés européens. Notebookcheck écrit que seule l'affiche A New Hope sort le 4 janvier. La date exacte peut donc encore bouger. Aucun de ces sets ne figure déjà dans notre liste de prix : nous n'indiquons ni prix bol ni disponibilité."
+          },
+          {
+            "h2": "Sept sets pour les plus grands"
+          },
+          {
+            "ul": [
+              "Rebel Y-Wing Starfighter (75478) : 676 pièces, dès 8 ans, 79,99 €.",
+              "Duel on Bespin (75480) : 718 pièces, dès 9 ans, 79,99 €.",
+              "Mustafar Duel (75470) : 372 pièces, dès 9 ans, 39,99 €.",
+              "Up-Scaled Luke Skywalker Minifigure (75482) : 981 pièces, dès 10 ans, 99,99 €.",
+              "Stormtrooper (Concept Art) Helmet (75495) : 832 pièces, dès 18 ans, 79,99 €.",
+              "Darth Vader 2 in 1 Wall Art (75466) : 628 pièces, dès 18 ans, 69,99 €.",
+              "A New Hope Movie Poster (75467) : 3 209 pièces, dès 18 ans, 299,99 €."
+            ]
+          },
+          {
+            "p": "Les noms sont les titres anglais de la source. Les titres français officiels de LEGO peuvent différer."
+          },
+          {
+            "h2": "Deux petits sets en plus"
+          },
+          {
+            "ul": [
+              "Luke Skywalker's X-Wing Microfighter (75463) : 120 pièces, dès 6 ans, 14,99 €.",
+              "Endor Battle Pack (75476) : 168 pièces, dès 6 ans, 29,99 €."
+            ]
+          },
+          {
+            "p": "Stonewars cite encore d'autres sets Star Wars pour 2027, notamment en avril. Leurs noms et montants relèvent pour l'instant de la rumeur, nous les laissons donc de côté."
+          },
+          {
+            "h2": "Ce que cela change pour vous"
+          },
+          {
+            "p": "Si vous visez le Y-Wing ou Duel on Bespin, le prix conseillé de 79,99 € sert de repère. Dès que bol ajoute un set à notre liste, vous voyez son prix avec la date du relevé sur la page du set. Prix du relevé du 30 décembre 2026 ; vérifiez toujours le prix actuel en boutique avant de commander."
+          },
+          {
+            "h2": "Sources"
+          },
+          {
+            "src": [
+              {
+                "label": "Stonewars: LEGO Star Wars January 2027, anniversary sets",
+                "url": "https://stonewars.com/news/lego-star-wars-january-2027-anniversary-sets/"
+              },
+              {
+                "label": "Stonewars: LEGO Star Wars January 2027, two more sets",
+                "url": "https://stonewars.com/news/lego-star-wars-january-2027-two-more-sets/"
+              },
+              {
+                "label": "Notebookcheck: New LEGO Star Wars sets scheduled for January 2027 have been unveiled",
+                "url": "https://www.notebookcheck.net/New-LEGO-Star-Wars-sets-scheduled-for-January-2027-have-been-unveiled.1448763.0.html"
+              }
+            ]
+          }
+        ]
+      },
+      "en": {
+        "slug": "new-lego-star-wars-sets-january-2027",
+        "title": "New LEGO Star Wars sets of January 2027: Rebel Y-Wing, Duel on Bespin and the A New Hope poster",
+        "summary": "Nine new Star Wars sets from early January 2027 with retail price and age. They are not in our price list yet, so no bol price is shown.",
+        "body": [
+          {
+            "p": "In early January 2027 LEGO brings a new Star Wars wave around the 50th anniversary of the films. Stonewars gives 1 January 2027 as the date and lists the European retail prices. Notebookcheck writes that only the A New Hope poster arrives on 4 January. The exact day can still shift. None of these sets is in our price list yet, so we show no bol price and no availability."
+          },
+          {
+            "h2": "Seven sets for older builders"
+          },
+          {
+            "ul": [
+              "Rebel Y-Wing Starfighter (75478): 676 pieces, ages 8+, €79.99.",
+              "Duel on Bespin (75480): 718 pieces, ages 9+, €79.99.",
+              "Mustafar Duel (75470): 372 pieces, ages 9+, €39.99.",
+              "Up-Scaled Luke Skywalker Minifigure (75482): 981 pieces, ages 10+, €99.99.",
+              "Stormtrooper (Concept Art) Helmet (75495): 832 pieces, ages 18+, €79.99.",
+              "Darth Vader 2 in 1 Wall Art (75466): 628 pieces, ages 18+, €69.99.",
+              "A New Hope Movie Poster (75467): 3,209 pieces, ages 18+, €299.99."
+            ]
+          },
+          {
+            "p": "The names are the English titles from the source. LEGO's titles in other languages may differ."
+          },
+          {
+            "h2": "Two smaller sets"
+          },
+          {
+            "ul": [
+              "Luke Skywalker's X-Wing Microfighter (75463): 120 pieces, ages 6+, €14.99.",
+              "Endor Battle Pack (75476): 168 pieces, ages 6+, €29.99."
+            ]
+          },
+          {
+            "p": "Stonewars lists more Star Wars sets for 2027, among them April releases. Their names and amounts are still rumours, so we leave them out."
+          },
+          {
+            "h2": "What this means for you"
+          },
+          {
+            "p": "If you have your eye on the Y-Wing or Duel on Bespin, the retail price of €79.99 gives you a yardstick. As soon as bol lists a set in our comparison, you see its price with the date of the check on the set page. Prices of the check of 30 December 2026; always check the current price in the shop before you order."
+          },
+          {
+            "h2": "Sources"
+          },
+          {
+            "src": [
+              {
+                "label": "Stonewars: LEGO Star Wars January 2027, anniversary sets",
+                "url": "https://stonewars.com/news/lego-star-wars-january-2027-anniversary-sets/"
+              },
+              {
+                "label": "Stonewars: LEGO Star Wars January 2027, two more sets",
+                "url": "https://stonewars.com/news/lego-star-wars-january-2027-two-more-sets/"
+              },
+              {
+                "label": "Notebookcheck: New LEGO Star Wars sets scheduled for January 2027 have been unveiled",
+                "url": "https://www.notebookcheck.net/New-LEGO-Star-Wars-sets-scheduled-for-January-2027-have-been-unveiled.1448763.0.html"
+              }
+            ]
           }
         ]
       }

@@ -5272,4 +5272,149 @@ export const ARTICLES: Article[] = [
       }
     }
   },
+  {
+    "id": "icons-2027-01-01",
+    "published": "2027-01-01T08:07:24.000Z",
+    "updated": "2027-01-01T08:07:24.000Z",
+    "text": {
+      "nl": {
+        "slug": "lego-icons-bij-bol-prijs-per-steen-1-januari",
+        "title": "LEGO Icons bij bol: vijf sets voor volwassenen van € 69,99 tot € 129,99 met prijs per steen",
+        "summary": "Vijf LEGO Icons-sets bij bol.com/be van € 69,99 tot € 129,99, met stenen, adviesprijs en prijs per steen. Prijzen van 1 januari 2027.",
+        "body": [
+          {
+            "p": "Een groot bouwproject is een fijn begin van het nieuwe jaar. In de LEGO Icons-reeks, gemaakt voor volwassen bouwers, zetten we vijf sets op een rij, gesorteerd op prijs per steen. Bol.com/be verkoopt ze alle vijf zelf en ze staan op voorraad. De prijs per steen is de setprijs gedeeld door het aantal stenen, zonder verzending. Alle vijf staan boven € 25, dus de verzending is gratis."
+          },
+          {
+            "h2": "Burgemeestershuis: griezelig landhuis (11383): ongeveer € 0,06 per steen"
+          },
+          {
+            "p": "Een set van 1.420 stenen, vanaf 18 jaar. Hij kost € 78,90 bij bol, adviesprijs € 109,99. Dat is € 31,09 lager, ongeveer 28 procent."
+          },
+          {
+            "h2": "Herfsttuin met Cottage (11372): ongeveer € 0,06 per steen"
+          },
+          {
+            "p": "Een set van 1.102 stenen, vanaf 18 jaar. Hij kost € 69,99 bij bol, adviesprijs € 109,99. Dat is € 40,00 lager, ongeveer 36 procent."
+          },
+          {
+            "h2": "Dragon Ball: Shenron & Goku (11390): ongeveer € 0,07 per steen"
+          },
+          {
+            "p": "Een set van 1.764 stenen, vanaf 18 jaar. Hij kost € 129,99 bij bol, adviesprijs € 139,99. Dat is € 10,00 lager, ongeveer 7 procent."
+          },
+          {
+            "h2": "Ruimtetelescoop Hubble (11382): ongeveer € 0,08 per steen"
+          },
+          {
+            "p": "Een set van 1.252 stenen, vanaf 18 jaar. Hij kost € 98,00 bij bol, adviesprijs € 129,99. Dat is € 31,99 lager, ongeveer 25 procent."
+          },
+          {
+            "h2": "Racefiets (11380): ongeveer € 0,08 per steen"
+          },
+          {
+            "p": "Een set van 1.015 stenen, vanaf 18 jaar. Hij kost € 84,99 bij bol, adviesprijs € 119,99. Dat is € 35,00 lager, ongeveer 29 procent."
+          },
+          {
+            "h2": "Zo lees je deze prijzen"
+          },
+          {
+            "p": "We vergelijken met de adviesprijs die bol bij de set toont. Bij de Dragon Ball-set is het verschil het kleinst, bij de Herfsttuin het grootst. De prijs per steen helpt om sets van verschillende grootte te vergelijken. Prijzen veranderen vaak, soms binnen een dag. Alle bedragen komen uit onze prijscontrole van 1 januari 2027 bij bol.com/be. Kijk de actuele prijs altijd na bij de winkel voor je bestelt."
+          }
+        ]
+      },
+      "fr": {
+        "slug": "sets-lego-icons-chez-bol-prix-par-brique-1-janvier",
+        "title": "LEGO Icons chez bol : cinq sets pour adultes de 69,99 € à 129,99 € avec prix par brique",
+        "summary": "Cinq sets LEGO Icons chez bol.com/be de 69,99 € à 129,99 €, avec briques, prix conseillé et prix par brique. Prix du contrôle du 1er janvier 2027.",
+        "body": [
+          {
+            "p": "Un grand projet de construction est un bon début d’année. Dans la gamme LEGO Icons, conçue pour les constructeurs adultes, nous mettons cinq sets côte à côte, classés par prix par brique. Bol.com/be les vend tous les cinq lui-même et ils sont en stock. Le prix par brique est le prix du set divisé par le nombre de briques, sans livraison. Les cinq dépassent 25 €, la livraison est donc gratuite."
+          },
+          {
+            "h2": "Burgemeestershuis: griezelig landhuis (11383) : environ 0,06 € par brique"
+          },
+          {
+            "p": "Un set de 1 420 briques, dès 18 ans. Il coûte 78,90 € chez bol, prix conseillé 109,99 €. Soit 31,09 € de moins, environ 28 %."
+          },
+          {
+            "h2": "Herfsttuin met Cottage (11372) : environ 0,06 € par brique"
+          },
+          {
+            "p": "Un set de 1 102 briques, dès 18 ans. Il coûte 69,99 € chez bol, prix conseillé 109,99 €. Soit 40,00 € de moins, environ 36 %."
+          },
+          {
+            "h2": "Dragon Ball: Shenron & Goku (11390) : environ 0,07 € par brique"
+          },
+          {
+            "p": "Un set de 1 764 briques, dès 18 ans. Il coûte 129,99 € chez bol, prix conseillé 139,99 €. Soit 10,00 € de moins, environ 7 %."
+          },
+          {
+            "h2": "Ruimtetelescoop Hubble (11382) : environ 0,08 € par brique"
+          },
+          {
+            "p": "Un set de 1 252 briques, dès 18 ans. Il coûte 98,00 € chez bol, prix conseillé 129,99 €. Soit 31,99 € de moins, environ 25 %."
+          },
+          {
+            "h2": "Racefiets (11380) : environ 0,08 € par brique"
+          },
+          {
+            "p": "Un set de 1 015 briques, dès 18 ans. Il coûte 84,99 € chez bol, prix conseillé 119,99 €. Soit 35,00 € de moins, environ 29 %."
+          },
+          {
+            "h2": "Comment lire ces prix"
+          },
+          {
+            "p": "Nous comparons avec le prix conseillé que bol affiche pour le set. L’écart est le plus faible pour le set Dragon Ball et le plus grand pour le Herfsttuin. Le prix par brique aide à comparer des sets de tailles différentes. Les prix changent souvent, parfois en une journée. Tous les montants proviennent de notre contrôle du 1er janvier 2027 chez bol.com/be. Vérifiez toujours le prix actuel en boutique avant de commander."
+          }
+        ]
+      },
+      "en": {
+        "slug": "lego-icons-at-bol-price-per-piece-1-january",
+        "title": "LEGO Icons at bol: five sets for adults from €69.99 to €129.99 with price per piece",
+        "summary": "Five LEGO Icons sets at bol.com/be from €69.99 to €129.99, with pieces, recommended price and price per piece. Prices of 1 January 2027.",
+        "body": [
+          {
+            "p": "A big build is a good way to start the new year. In the LEGO Icons range, made for adult builders, we line up five sets, ordered by price per piece. Bol.com/be sells all five itself and they are in stock. The price per piece is the set price divided by the number of pieces, without shipping. All five are over €25, so shipping is free."
+          },
+          {
+            "h2": "Burgemeestershuis: griezelig landhuis (11383): about €0.06 per piece"
+          },
+          {
+            "p": "A set of 1,420 pieces, ages 18 and up. It costs €78.90 at bol, recommended price €109.99. That is €31.09 lower, about 28 percent."
+          },
+          {
+            "h2": "Herfsttuin met Cottage (11372): about €0.06 per piece"
+          },
+          {
+            "p": "A set of 1,102 pieces, ages 18 and up. It costs €69.99 at bol, recommended price €109.99. That is €40.00 lower, about 36 percent."
+          },
+          {
+            "h2": "Dragon Ball: Shenron & Goku (11390): about €0.07 per piece"
+          },
+          {
+            "p": "A set of 1,764 pieces, ages 18 and up. It costs €129.99 at bol, recommended price €139.99. That is €10.00 lower, about 7 percent."
+          },
+          {
+            "h2": "Ruimtetelescoop Hubble (11382): about €0.08 per piece"
+          },
+          {
+            "p": "A set of 1,252 pieces, ages 18 and up. It costs €98.00 at bol, recommended price €129.99. That is €31.99 lower, about 25 percent."
+          },
+          {
+            "h2": "Racefiets (11380): about €0.08 per piece"
+          },
+          {
+            "p": "A set of 1,015 pieces, ages 18 and up. It costs €84.99 at bol, recommended price €119.99. That is €35.00 lower, about 29 percent."
+          },
+          {
+            "h2": "How to read these prices"
+          },
+          {
+            "p": "We compare with the recommended price bol shows for the set. The gap is smallest for the Dragon Ball set and largest for the Autumn garden. The price per piece helps you compare sets of different sizes. Prices change often, sometimes within a day. All amounts come from our price check of 1 January 2027 at bol.com/be. Always check the current price in the shop before you order."
+          }
+        ]
+      }
+    }
+  }
 ];

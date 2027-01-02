@@ -27,7 +27,7 @@ const name = `LEGO ${deal.set} ${setName(deal.set, locale, deal.name)}`;
 const url = `${SITE_URL}${localizePath(locale, `/set/${deal.set}`)}`;
 const related = relatedByPrice(deal);
 const history = priceHistory(deal.set);
-const chartTitle = { nl: 'Prijsverloop bij bol', fr: 'Évolution du prix chez bol', en: 'Price history at bol' }[locale];
+const chartTitle = { nl: 'Prijsverloop bij bol', fr: 'Évolution du prix chez bol', de: 'Preisverlauf bei bol', en: 'Price history at bol' }[locale];
 const t2 = getDict2(locale);
 const shops = deal.offers.map((o) => o.shop).join(` ${t.set.and} `);
 const head = pageMeta({

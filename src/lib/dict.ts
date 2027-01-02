@@ -326,12 +326,120 @@ const en: Dict = {
   },
 };
 
-const DICTS: Record<Locale, Dict> = { nl, fr, en };
+const de: Dict = {
+  tagline: 'LEGO-Preise vergleichen und clever kaufen',
+  description: 'Vergleiche die Preise von LEGO-Sets in den belgischen Webshops und kaufe clever. Bei jedem Set siehst du sofort den günstigsten Shop und wie viel du sparst.',
+  country: 'Belgien',
+  nav: { main: 'Hauptmenü', deals: 'Preise vergleichen', guides: 'Ratgeber', search: 'Suche', language: 'Sprache' },
+  homeAria: (site: string) => `${site}, zur Startseite`,
+  footer: [
+    'Die Preise sind eine Momentaufnahme und können sich inzwischen geändert haben. Prüfe immer den aktuellen Preis im Shop. Einige Links sind Affiliate-Links: Du zahlst nichts extra, wir erhalten eine kleine Provision.',
+    'buildthatset ist eine unabhängige Website. LEGO® und andere genannte Markennamen sind Marken der LEGO Gruppe, die diese Website weder sponsert noch genehmigt oder unterstützt.',
+  ],
+  og: {
+    kicker: 'Preisvergleich in Belgien',
+    title: 'LEGO-Sets in den belgischen Webshops nebeneinander',
+    lines: ['Günstigster Shop pro Set', 'Clever kaufen'],
+    fallbackTitle: 'LEGO-Preise vergleichen',
+    alt: 'LEGO-Preise in Belgien vergleichen',
+  },
+  home: {
+    metaTitle: 'LEGO-Preise in Belgien vergleichen',
+    metaDesc: 'Vergleiche die Preise von LEGO-Sets in den belgischen Webshops. Bei jedem Set siehst du sofort den günstigsten Shop und wie viel du sparst.',
+    ogDesc: 'Jedes LEGO-Set in den belgischen Webshops nebeneinander, der niedrigste Preis zuerst.',
+    h1: 'LEGO®-Preise in Belgien vergleichen: die Webshops nebeneinander',
+    kicker: 'Ausgewählter Vergleich',
+    viewAt: (shop: string) => `Bei ${shop} ansehen`,
+    searchCta: 'Set suchen',
+    sectionTitle: 'LEGO-Sets im Vergleich',
+    sectionLead: (d: string) =>
+      `Dasselbe Set in den belgischen Webshops nebeneinander, das günstigste oben. So weißt du, wo du am besten bestellst. Preise vom ${d}: Prüfe den aktuellen Preis im Shop.`,
+    disclosure: 'Werbung: Dies sind Affiliate-Links. Kaufst du über einen Link, erhalten wir vom Shop eine Provision. Für dich ändert sich der Preis nicht.',
+    bandTitle: 'Clever kaufen beginnt mit Vergleichen',
+    bandText: 'Dasselbe Set kann von Shop zu Shop unterschiedlich viel kosten. Wir stellen die Preise nebeneinander, du entscheidest, wo du bestellst.',
+    bandButton: 'Unsere Ratgeber lesen',
+    guidesTitle: 'Ratgeber für den cleveren Kauf',
+    allGuides: 'Alle Ratgeber',
+    itemListName: 'LEGO-Sets im Vergleich in den belgischen Webshops',
+  },
+  card: {
+    see: 'Ansehen',
+    aria: (n: string) => `${n}, Preise vergleichen`,
+    same: (a: string, b: string) => `Gleicher Preis bei ${a} und ${b}.`,
+    cheaper: (best: string, save: string, second: string) => `Am günstigsten bei ${best}, ${save} weniger als bei ${second}.`,
+    only: (s: string) => `Nur bei ${s} gefunden.`,
+  },
+  set: {
+    notFound: 'Set nicht gefunden',
+    heading: (n: string) => `${n}: Preise vergleichen`,
+    desc: (n: string, price: string, shop: string, shops: string) =>
+      `${n} gibt es ab ${price} bei ${shop}. Vergleiche den Preis bei ${shops} in Belgien und klick dich zum günstigsten Shop durch.`,
+    and: 'und',
+    crumbAria: 'Brotkrümelnavigation',
+    crumbAll: 'Alle Sets',
+    leadA: 'Ab ',
+    leadB: (shop: string) => ` bei ${shop}`,
+    tailSame: (s: string) => `, gleicher Preis bei ${s}.`,
+    tailDiff: (diff: string, s: string) => `, ${diff} günstiger als bei ${s}.`,
+    tailNone: '.',
+    discount: (pct: number) => ` Das sind ${pct} % unter dem durchgestrichenen Preis.`,
+    caption: (n: string) => `Preise von ${n} pro Shop`,
+    thShop: 'Shop',
+    thPrice: 'Preis',
+    thStrike: 'Durchgestrichener Preis',
+    thLink: 'Link',
+    cheapest: 'Am günstigsten',
+    viewAt: (shop: string) => `Bei ${shop} ansehen`,
+    note: (d: string) =>
+      `Preise vom ${d}, sie können sich inzwischen geändert haben. Prüfe den aktuellen Preis im Shop. Werbung: Dies sind Affiliate-Links. Kaufst du über einen Link, erhalten wir vom Shop eine Provision. Für dich ändert sich der Preis nicht.`,
+    related: 'Weitere LEGO-Sets vergleichen',
+    from: (p: string) => `ab ${p}`,
+  },
+  search: {
+    title: 'Suche',
+    h1: 'Set suchen',
+    label: 'Set suchen',
+    placeholder: 'Setnummer oder Name, z. B. 31387',
+    button: 'Suchen',
+    none: (t: string) => `Nichts gefunden für „${t}“. Versuch es mit einer Setnummer oder einem Teil des Namens.`,
+    hint: 'Suche nach Setnummer oder Name und sieh sofort, wo das Set am günstigsten ist.',
+    count: (n: number) => `${n} ${n === 1 ? 'Set' : 'Sets'} gefunden`,
+  },
+  guides: {
+    metaTitle: 'Ratgeber: LEGO clever kaufen',
+    metaDesc: 'Verständliche Erklärungen zu LEGO-Preisen, Shops und Rabatten in Belgien, damit du weißt, wo und wann du am besten kaufst.',
+    h1: 'Ratgeber: LEGO® clever kaufen',
+    lead: 'Verständliche Erklärungen zu Preisen, Shops und Rabatten, damit du weißt, wo und wann du am besten kaufst.',
+    empty: 'Noch keine Ratgeber.',
+    published: (d: string) => `Veröffentlicht am ${d}`,
+    updated: (d: string) => ` · aktualisiert am ${d}`,
+    ctaTitle: 'Vergleiche selbst',
+    ctaText: 'Sieh dir LEGO-Sets in den belgischen Webshops nebeneinander an und finde heraus, wo du am günstigsten bestellst.',
+    ctaButton: 'Zum Preisvergleich',
+    crumbAria: 'Brotkrümelnavigation',
+    crumb: 'Ratgeber',
+    sources: 'Quellen',
+  },
+  notFound: { title: 'Seite nicht gefunden', text: 'Diese Seite gibt es nicht (mehr).', back: 'Zurück zum Preisvergleich' },
+  privacy: {
+    title: 'Datenschutz und Cookies',
+    intro: 'Wer hinter buildthatset steht, welche Cookies wir verwenden und welche Rechte du hast.',
+    blocks: [
+      ['Wer steht hinter buildthatset', 'buildthatset ist ein Projekt der WIT bv, Villastraat 32, 3120 Tremelo, Belgien, MwSt. BE0666972295. Hast du eine Frage zu dieser Seite, schreib an info@buildthatset.com.'],
+      ['Cookies für Statistiken', 'Wir verwenden Google Analytics, um zu sehen, welche Sets und Seiten gut funktionieren, aber erst, wenn du über den Cookie-Hinweis unten auf der Website zustimmst. Lehnst du ab, setzen wir keine Analyse-Cookies.'],
+      ['Links zu Shops', 'Klickst du zu bol.com, Amazon oder LEGO.com weiter, setzt dieser Shop eigene Cookies, um den Kauf buildthatset zuzuordnen. Dafür erhalten wir eine kleine Provision, dein Preis bleibt gleich. Was der Shop mit deinen Daten macht, steht in seiner eigenen Datenschutzerklärung.'],
+      ['Deine Rechte', 'Du kannst jederzeit fragen, welche Daten wir über dich speichern, und sie korrigieren oder löschen lassen. buildthatset hat keine Konten, wir speichern also kaum Daten: nur deine Cookie-Wahl, in deinem eigenen Browser.'],
+      ['Kontakt', 'Fragen zu Datenschutz oder Cookies auf buildthatset schickst du an info@buildthatset.com.'],
+    ],
+  },
+};
+
+const DICTS: Record<Locale, Dict> = { nl, fr, de, en };
 export const getDict = (locale: Locale): Dict => DICTS[locale];
 
 /** "18 oktober 2026" of, als de shops een andere datum hebben, "… (bol) en … (Amazon)". */
 export function shopDates(locale: Locale, bol: string, amazon: string): string {
   if (bol === amazon) return bol;
-  const and = { nl: 'en', fr: 'et', en: 'and' }[locale];
+  const and = { nl: 'en', fr: 'et', de: 'und', en: 'and' }[locale];
   return `${bol} (bol) ${and} ${amazon} (Amazon)`;
 }

@@ -1,5 +1,5 @@
 import { ARTICLES } from '@/data/articles';
-import type { Locale } from '@/lib/i18n';
+import { LOCALES, type Locale } from '@/lib/i18n';
 
 export type Block = { h2: string } | { p: string } | { ul: string[] } | { sets: { set: string; name: string; text: string }[] } | { go: { text: string; label: string; path: string } } | { src: { label: string; url: string }[] };
 
@@ -29,7 +29,7 @@ export const findArticleBySlug = (locale: Locale, slug: string) =>
 
 /** Interne paden van een artikel per taal, voor hreflang en de taalkiezer. */
 export function articlePaths(a: Article): Record<Locale, string> {
-  return { nl: `/gids/${a.text.nl.slug}`, fr: `/gids/${a.text.fr.slug}`, en: `/gids/${a.text.en.slug}` };
+  return Object.fromEntries(LOCALES.map((l) => [l, `/gids/${a.text[l].slug}`])) as Record<Locale, string>;
 }
 
 /** Set waarvan de productfoto bij een gids hoort. De foto komt uit de prijsdata, dus hij volgt mee als die wisselt. */
